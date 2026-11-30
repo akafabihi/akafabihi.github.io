@@ -1,6 +1,50 @@
 {
-  "updated": "2026-11-29T14:40:25Z",
+  "updated": "2026-11-30T17:38:09Z",
   "papers": [
+    {
+      "id": "a57e692fc9",
+      "title": "Highlights from ESMO Congress 2026",
+      "link": "https://www.nature.com/articles/s43018-026-01298-w",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Vincenzo Giacco",
+      "summary": "Nature Cancer, Published online: 30 November 2026; doi:10.1038/s43018-026-01298-w The ESMO Congress 2026, held in Madrid from 23 to 27 October, brought together approximately 40,000 oncology professionals and featured more than 4,000 abstracts across 250 scientific sessions. During the opening session, Fabrice André…",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
+      "id": "fd0c696450",
+      "title": "Lipocalin 2 + mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation",
+      "link": "https://www.nature.com/articles/s43018-026-01278-0",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Faya Liang, Lin Wang, Qidong Xia, Jianhui Jiang, Aiwei Bi, Xiaoqing Yan, Ziqi Huang, Taolang Li, Xinxin Zhong, Yeqing Liu, Ping Han, Pan Song, Yubo Zhang, Xiue Cai, Chunping Wei…",
+      "summary": "Nature Cancer, Published online: 30 November 2026; doi:10.1038/s43018-026-01278-0 Liang et al. show that mast cells interact with metastatic cells upon their arrival in the lymph nodes, supporting tumor dissemination through a lipocalin 2-mediated increase in MOTS-c that activates the stemness-related factor TFCP2L1…",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
+      "id": "2f6d0f7e06",
+      "title": "IgA: guardian of both the microbiota and the epithelium",
+      "link": "https://www.nature.com/articles/s41577-026-01381-4",
+      "journal": "Nature Reviews Immunology",
+      "category": "Review Article",
+      "authors": "Lucy Bird",
+      "summary": "Nature Reviews Immunology, Published online: 30 November 2026; doi:10.1038/s41577-026-01381-4 Beyond controlling the microbiota, IgA directly restrains intestinal epithelial proliferation through DMBT1, revealing an unexpected mechanism that protects against colorectal cancer.",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
+      "id": "ea52088811",
+      "title": "Targeting Interleukin-10 as a novel tumor microenvironment antigen for cancer immunotherapy",
+      "link": "https://www.nature.com/articles/s41423-026-01498-5",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Lucía Lara de la Torre, Josephine Hallundbæk Ruders, Marc Nihøj Klausen, Hannah Jorinde Glöckner, María Pérez Penco, Sarah Rosenberg Asmussen, Rasmus Erik Johansson Mortensen…",
+      "summary": "Cellular & Molecular Immunology, Published online: 29 November 2026; doi:10.1038/s41423-026-01498-5 Targeting Interleukin-10 as a novel tumor microenvironment antigen for cancer immunotherapy",
+      "date": "2026-11-29T00:00:00Z",
+      "date_display": "29 Nov 2026"
+    },
     {
       "id": "4d83608a03",
       "title": "An epithelium-intrinsic zinc sensor maintains gut homeostasis by regulating Paneth and tuft cell differentiation",
@@ -541,28 +585,6 @@
       "date_display": "18 Nov 2026"
     },
     {
-      "id": "845eff65f8",
-      "title": "Author Correction: The pro-oncogenic noncanonical activity of a RAS•GTP:RanGAP1 complex facilitates nuclear protein export",
-      "link": "https://www.nature.com/articles/s43018-026-01308-x",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Brajendra K. Tripathi, Nicole H. Hirsh, Xiaolan Qian, Marian E. Durkin, Dunrui Wang, Alex G. Papageorge, Ross Lake, Yvonne A. Evrard, Adam I. Marcus, Suresh S. Ramalingam, Mary…",
-      "summary": "Nature Cancer, Published online: 17 November 2026; doi:10.1038/s43018-026-01308-x Author Correction: The pro-oncogenic noncanonical activity of a RAS•GTP:RanGAP1 complex facilitates nuclear protein export",
-      "date": "2026-11-17T00:00:00Z",
-      "date_display": "17 Nov 2026"
-    },
-    {
-      "id": "9ccb88340d",
-      "title": "Author Correction: Recapitulating the adenoma–carcinoma sequence by selection of four spontaneous oncogenic mutations in mismatch-repair-deficient human colon organoids",
-      "link": "https://www.nature.com/articles/s43018-026-01307-y",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Tomohiro Mizutani, Matteo Boretto, Sangho Lim, Jarno Drost, Diego Montiel González, Rurika Oka, Maarten H. Geurts, Harry Begthel, Jeroen Korving, Johan H. van Es, Ruben van…",
-      "summary": "Nature Cancer, Published online: 17 November 2026; doi:10.1038/s43018-026-01307-y Author Correction: Recapitulating the adenoma–carcinoma sequence by selection of four spontaneous oncogenic mutations in mismatch-repair-deficient human colon organoids",
-      "date": "2026-11-17T00:00:00Z",
-      "date_display": "17 Nov 2026"
-    },
-    {
       "id": "83e5f438fb",
       "title": "A Practical Guide to Choosing Multiple-Comparison Tests for Efficacy Analysis in Small-Sample Patient-Derived Xenograft Studies",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2669/789981/A-Practical-Guide-to-Choosing-Multiple-Comparison",
@@ -871,17 +893,6 @@
       "date_display": "6 Nov 2026"
     },
     {
-      "id": "f8a2af1761",
-      "title": "Autoantibodies tip the balance towards preterm birth",
-      "link": "https://www.nature.com/articles/s41577-026-01374-3",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Lucy Bird",
-      "summary": "Nature Reviews Immunology, Published online: 06 November 2026; doi:10.1038/s41577-026-01374-3 Large-scale autoantibody profiling reveals pathogenic anti-IL-1RA autoantibodies that disrupt placental vascular integrity and are associated with preterm birth, linking maternal humoral immunity to inflammatory pregnancy…",
-      "date": "2026-11-06T00:00:00Z",
-      "date_display": "6 Nov 2026"
-    },
-    {
       "id": "cf20ffff9b",
       "title": "Cancer Cell CD73 Loss Promotes a Dual Inflammatory and Immunosuppressive Microenvironment in Endometrial Carcinoma",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2602/789844/Cancer-Cell-CD73-Loss-Promotes-a-Dual-Inflammatory",
@@ -891,17 +902,6 @@
       "summary": "Abstract CD73 is an emerging immunotherapy target that is overexpressed in many tumors and generates an adenosine-rich microenvironment to suppress antitumor immunity. In low-grade endometrial carcinoma, CD73 expression varies, and its impact on tumor immunobiology is unknown. Using two microsatellite-stable, grade 2…",
       "date": "2026-11-05T00:00:00Z",
       "date_display": "5 Nov 2026"
-    },
-    {
-      "id": "ba66803f5d",
-      "title": "Deubiquitinases at the crossroads of T-cell immunity and tumor immune evasion",
-      "link": "https://www.nature.com/articles/s41423-026-01487-8",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Radhika Iyer, Amy Y. Tang, Deyu Fang",
-      "summary": "Cellular & Molecular Immunology, Published online: 04 November 2026; doi:10.1038/s41423-026-01487-8 Deubiquitinases at the crossroads of T-cell immunity and tumor immune evasion",
-      "date": "2026-11-04T00:00:00Z",
-      "date_display": "4 Nov 2026"
     },
     {
       "id": "b08653b3db",
