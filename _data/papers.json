@@ -1,6 +1,50 @@
 {
-  "updated": "2026-11-30T17:38:09Z",
+  "updated": "2026-12-02T00:36:25Z",
   "papers": [
+    {
+      "id": "257708cd83",
+      "title": "AI guides metabolite discovery; evidence defines it",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00489-4?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Allison A. Vieira, Gary Siuzdak",
+      "summary": "In this issue of Cell Metabolism, Yang et al. use a language model and chemical filtering to narrow over half a million candidate bile acid structures to 3,900, then evaluate candidates experimentally. They annotate 144 in human feces, support 67 assignments with reference or pseudo-reference standards, and resolve…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "400dd0e799",
+      "title": "Breastmilk as a messenger of maternal mental health",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00492-4?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Michael S. Patton, Brayan Campos-Salazar, Staci D. Bilbo",
+      "summary": "Wei and colleagues show that maternal stress shapes offspring cognition through breastmilk-derived small extracellular vesicles (sEVs). These sEVs deliver microRNAs that disrupt hippocampal neuron maturation and circuit integration. The authors’ findings identify lactation as a sensitive window for brain development…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "e37ec913b1",
+      "title": "Digital metabolism: A mechanism- and data-integrated framework for predictive and personalized energy homeostasis",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00452-3?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Guanlin Wang, Tong-Jin Zhao, Peng Li",
+      "summary": "Wang et al. propose “digital metabolism,” a six-layer framework that combines mechanistic knowledge with artificial intelligence to connect metabolism from molecules to whole-body physiology. They outline how this approach could advance the understanding of metabolic disease and guide the development of personalized…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "f4005faac9",
+      "title": "METTL1 meets its match",
+      "link": "https://www.nature.com/articles/s41568-026-01008-9",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Daniela Senft",
+      "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
     {
       "id": "a57e692fc9",
       "title": "Highlights from ESMO Congress 2026",
@@ -24,6 +68,17 @@
       "date_display": "30 Nov 2026"
     },
     {
+      "id": "310f1adfcb",
+      "title": "Social Vulnerability Index Associates with Chronic Lymphocytic Leukemia Survival Rates in the Detroit Tri-County Area",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2768/790206/Social-Vulnerability-Index-Associates-with-Chronic",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Diana Duque, Julie Ruterbusch, E. Fernanda Tapia, Abhinav Deol, Felicity W.K. Harper",
+      "summary": "Abstract The social vulnerability index (SVI) identifies communities that may be vulnerable to health issues and need additional support. Studies have explored the incidence and mortality of many common cancers using the SVI, but not chronic lymphocytic leukemia (CLL). This study aimed to assess the relationship…",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
       "id": "2f6d0f7e06",
       "title": "IgA: guardian of both the microbiota and the epithelium",
       "link": "https://www.nature.com/articles/s41577-026-01381-4",
@@ -31,6 +86,28 @@
       "category": "Review Article",
       "authors": "Lucy Bird",
       "summary": "Nature Reviews Immunology, Published online: 30 November 2026; doi:10.1038/s41577-026-01381-4 Beyond controlling the microbiota, IgA directly restrains intestinal epithelial proliferation through DMBT1, revealing an unexpected mechanism that protects against colorectal cancer.",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
+      "id": "a1d007b274",
+      "title": "How to choose the wrong mentor",
+      "link": "https://www.nature.com/articles/s41568-026-01010-1",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Itai Yanai",
+      "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-01010-1 Choosing a mentor is one of the most consequential decisions a young scientist can make. In this Comment, Itai Yanai outlines common ways scientists choose a mentor, why these criteria can be misleading and what qualities may…",
+      "date": "2026-11-30T00:00:00Z",
+      "date_display": "30 Nov 2026"
+    },
+    {
+      "id": "11f76800e6",
+      "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
+      "link": "https://www.nature.com/articles/s41568-026-00999-9",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Alexander I. Salter, Crystal L. Mackall",
+      "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-00999-9 CAR T cell persistence is a key determinant of durable clinical benefit in some haematological malignancies and may represent a major barrier to efficacy in solid tumours. Here, Salter and Mackall explore the biological…",
       "date": "2026-11-30T00:00:00Z",
       "date_display": "30 Nov 2026"
     },
@@ -541,17 +618,6 @@
       "date_display": "19 Nov 2026"
     },
     {
-      "id": "c4a4cbb58a",
-      "title": "Flexible strategy for purine supply in tumours",
-      "link": "https://www.nature.com/articles/s41568-026-01001-2",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Chien-Han Kao, Ruey-Hwa Chen",
-      "summary": "Nature Reviews Cancer, Published online: 19 November 2026; doi:10.1038/s41568-026-01001-2 In this Journal Club, Chien-Han Kao and Ruey-Hwa Chen discuss a study showing that tumours use both de novo purine biosynthesis and purine salvage pathways to sustain nucleotide pools, revealing unexpected metabolic flexibility…",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
       "id": "8b6d1a3cf1",
       "title": "Publisher Correction: Reframing cancer therapy through tumor plasticity",
       "link": "https://www.nature.com/articles/s43018-026-01312-1",
@@ -574,6 +640,28 @@
       "date_display": "18 Nov 2026"
     },
     {
+      "id": "872272ee5a",
+      "title": "Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00455-9?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Kyle S. Burger, Grace E. Shearrer, Afroditi Papantoni, Jennifer R. Sadler, Jeanette Mumford, Dana M. Small, Russell A. Poldrack, Emily S. Finn",
+      "summary": "Burger et al. report that daily sugar-sweetened beverage consumption increases behavioral motivation toward an associated cue without changing beverage preference. The link between motivation and brain response to the cue differs from that of those who consumed a control beverage. Regular sugar intake may give…",
+      "date": "2026-11-18T00:00:00Z",
+      "date_display": "18 Nov 2026"
+    },
+    {
+      "id": "c58ecf16a3",
+      "title": "Macronutrient composition and genetic background determine the response to a ketogenic diet in mice",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00454-7?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Zhaoyue Zhang, Alexandre Moura-Assis, Shanshan Liu, Alon Millet, Jordan Shaked, Divya Rajan, Katelin Chen, Anduena Toci, Chloe Schaefer, Ijeoma Obi, Sebastian Carrasco, Sandra…",
+      "summary": "Zhang et al. show that dietary protein and genetic background shape ketogenic diet response. Unlike other strains, C57BL/6J mice eat less and lose weight on a low-protein KD. NNT and NLRP12 mutations, in combination with the diet, activate a stress and inflammation response to induce GDF15 and LCN2, which reduce food…",
+      "date": "2026-11-18T00:00:00Z",
+      "date_display": "18 Nov 2026"
+    },
+    {
       "id": "097f82c619",
       "title": "A Phase I Trial of Low-Dose Gemcitabine Combined with ATR Inhibitor Elimusertib for Advanced Solid Tumors",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2679/790000/A-Phase-I-Trial-of-Low-Dose-Gemcitabine-Combined",
@@ -583,6 +671,39 @@
       "summary": "Abstract Purpose: Preclinical data suggest that the anticancer efficacy of Ataxia telangiectasia and Rad3-related protein (ATR) inhibitors can be synergistically enhanced by low-dose gemcitabine. To test the clinical feasibility of this regimen, we conducted a phase I trial of low-dose gemcitabine combined with the…",
       "date": "2026-11-18T00:00:00Z",
       "date_display": "18 Nov 2026"
+    },
+    {
+      "id": "8fd8dac872",
+      "title": "Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00449-3?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Sheng Zhang, Yunkai Zhang, Xuewen Duan, Yong Tan, Bo Wang, Diwei Du, Ying Xia, Lijie Ma, Tong Li, Jun Pu, Xingguang Liu, Qiang Xia, Zhenzhen Zhan",
+      "summary": "Zhang et al. identify hepatic injury-associated memory imprinting as a key risk factor for myocardial infarction (MI). This inflammatory memory is driven by liver-derived palmitic acid and AP-1-dependent epigenetic reprogramming in myeloid progenitors and cardiac macrophages, and targeting it may improve post-MI…",
+      "date": "2026-11-17T00:00:00Z",
+      "date_display": "17 Nov 2026"
+    },
+    {
+      "id": "8655a3013c",
+      "title": "Microglial SUCNR1 senses metabolic state to regulate whole-body homeostasis",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00450-X?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Maria Repollés-de-Dalmau, Evridiki Asimakidou, Grzegorz Krzak, Andi Munteanu, Anna Marsal-Beltran, Carlos Castaño, Francisco J. Osuna-Prieto, Maria Llambrich, Catalina Núñez-Roa…",
+      "summary": "Repollés-de-Dalmau et al. reveal a microglial succinate-sensing pathway that couples peripheral metabolic state to hypothalamic energy control. Microglial succinate receptor 1 gates leptin-responsive fasting-refeeding adaptations but drives diet-induced metabolic dysfunction, positioning this pathway as a…",
+      "date": "2026-11-17T00:00:00Z",
+      "date_display": "17 Nov 2026"
+    },
+    {
+      "id": "280a0e2fa7",
+      "title": "Diet-microbiome interaction shapes stress susceptibility via a gut-brain neurometabolic circuit",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00451-1?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Youying Zhang, Ruizhe Nie, Zixin Chen, Xuanyao Li, Zemin Li, Yuanlong Hou, Chunyu Li, Guangbo Kang, Ying Shan, Yunqian Xu, Tong Zhang, Jiajie Li, Siqi Yu, Xuanshuang Zhang…",
+      "summary": "How does food influence our mood, especially under chronic stress? Zhang et al. reveal that a high-fat diet dynamically modulates gut microbial metabolism, altering a gut-brain neurometabolic signaling that shapes stress resilience. Their findings delineate a connection between dietary patterns, microbial metabolism…",
+      "date": "2026-11-17T00:00:00Z",
+      "date_display": "17 Nov 2026"
     },
     {
       "id": "83e5f438fb",
@@ -605,6 +726,17 @@
       "summary": "Nature Reviews Immunology, Published online: 17 November 2026; doi:10.1038/s41577-026-01367-2 This Review discusses the different strategies microbial pathogens use to target inhibitory immune receptors. By exploiting inhibitory immune receptors, microbes can promote cell entry, suppress innate and adaptive immune…",
       "date": "2026-11-17T00:00:00Z",
       "date_display": "17 Nov 2026"
+    },
+    {
+      "id": "2ee3dd9337",
+      "title": "Microbial bile acid deconjugation counters metabolic decline in aging",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00453-5?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Ana Carolina Dantas Machado, Wuling Zhong, Anand R. Saran, Baylee J. Russell, Erica Maissy, Stephany Flores Ramos, Antonio F.M. Pinto, Juan Pablo Zuniga-Hertz, R. Alexander…",
+      "summary": "Dantas Machado et al. show that aged mice and human centenarians share a signature of increased microbial bile acid deconjugation. Enhancing this activity using engineered native bacteria improves metabolic health in aged mice, suggesting that deconjugation may represent a protective adaptation that can be harnessed…",
+      "date": "2026-11-16T00:00:00Z",
+      "date_display": "16 Nov 2026"
     },
     {
       "id": "a58b997a78",
@@ -651,17 +783,6 @@
       "date_display": "13 Nov 2026"
     },
     {
-      "id": "646a818ae6",
-      "title": "The antioxidant addiction of cancer",
-      "link": "https://www.nature.com/articles/s41568-026-00997-x",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Navdeep S. Chandel",
-      "summary": "Nature Reviews Cancer, Published online: 13 November 2026; doi:10.1038/s41568-026-00997-x Antioxidant pathways support tumour growth, metastasis and therapy resistance while protecting cancer cells from ferroptosis. In this Perspective, Navdeep Chandel explores how stage-specific antioxidant dependencies can be…",
-      "date": "2026-11-13T00:00:00Z",
-      "date_display": "13 Nov 2026"
-    },
-    {
       "id": "c31beea088",
       "title": "Comparative Analysis of Ovarian Cancer Tumor-Infiltrating T Cells with Those in Melanoma and before and after PD-1 Blockade",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2655/789918/Comparative-Analysis-of-Ovarian-Cancer-Tumor",
@@ -673,15 +794,15 @@
       "date_display": "12 Nov 2026"
     },
     {
-      "id": "7bef0ab73c",
-      "title": "Beyond the tumour: circulating extracellular matrix fragments as next-generation cancer biomarkers",
-      "link": "https://www.nature.com/articles/s41568-026-00991-3",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Alejandro E. Mayorca-Guiliani, Dasol Yoo, Morten A. Karsdal, Nicholas Willumsen, Cecilie Bager, Thomas R. Cox",
-      "summary": "Nature Reviews Cancer, Published online: 12 November 2026; doi:10.1038/s41568-026-00991-3 Through the action of proteases, the tumour-derived extracellular matrix (ECM) generates circulating ECM fragments that reflect dynamic tumour microenvironment remodelling in real time. In this Perspective article, the authors…",
-      "date": "2026-11-12T00:00:00Z",
-      "date_display": "12 Nov 2026"
+      "id": "e3c696dc72",
+      "title": "16-h fasting optimizes cancer immunotherapy in mice and humans",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00490-0?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Sheng Chen, Tianyi Hu, Kaixiang Zhu, Yue Liu, Yidong Yang, Xiangyuan Li, Jinjie He, Wenyu Cui, Zhexu Chi, Weiwei Yu, Duojiao Chen, Zhen Wang, Jian Zhang, Ruya Sun, Dehang Yang…",
+      "summary": "(Cell Metabolism 38, 944–962.e1–e14; May 5, 2026)",
+      "date": "2026-11-11T00:00:00Z",
+      "date_display": "11 Nov 2026"
     },
     {
       "id": "4c69371b31",
@@ -893,6 +1014,17 @@
       "date_display": "6 Nov 2026"
     },
     {
+      "id": "7f5c44918b",
+      "title": "Xylulose 5-phosphate fosters sustained antitumor activity of progenitor-like exhausted SLC35E2+ CD8+ T effector cells",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00488-2?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Tiezhu Shi, Jialiang Shao, Yufeng Ding, Hong Tang, Xiangyin Tan, Sisi Zhou, Shaoqing Yu, Xiang Wang, Guanzhen Yu, Ninghan Feng, Xiongjun Wang",
+      "summary": "(Cell Metabolism 37, 1–17.e1–e10; September 2, 2025)",
+      "date": "2026-11-05T00:00:00Z",
+      "date_display": "5 Nov 2026"
+    },
+    {
       "id": "cf20ffff9b",
       "title": "Cancer Cell CD73 Loss Promotes a Dual Inflammatory and Immunosuppressive Microenvironment in Endometrial Carcinoma",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2602/789844/Cancer-Cell-CD73-Loss-Promotes-a-Dual-Inflammatory",
@@ -915,79 +1047,24 @@
       "date_display": "4 Nov 2026"
     },
     {
-      "id": "8ea6ef7df4",
-      "title": "Lipid organization in health and disease",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00387-6?rss=yes",
+      "id": "6a34ab411b",
+      "title": "From liver to L-cell: Clinical considerations for translating hepatic ALP signaling",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00446-8?rss=yes",
       "journal": "Cell Metabolism",
       "category": "Original Article",
-      "authors": "Gökhan S. Hotamışlıgil, Douglas G. Mashek, Tara TeSlaa, Leigh Goedeke, Li-Huei Tsai, John P. Kennelly, Peter Tontonoz, Jennifer M. Bomberger, Sumeet A. Khetarpal, Mireille Ouimet…",
-      "summary": "Lipids are spatially and dynamically organized—within organelles, across cell types and organs, and in response to microbial and dietary inputs. Disruption of this organization is a shared mechanism underlying pathological states, including neurodegeneration, cardiovascular disease, and inflammation. In this Voices…",
+      "authors": "Cong Xie, Weikun Huang, Domenico Tricò, Michael Nauck, Karen L. Jones, Michael Horowitz, Christopher Rayner, Tongzhi Wu",
+      "summary": "We read with great interest the study by Ye et al. describing a hitherto unappreciated hepatocyte-to-intestinal stem cell communication pathway in which liver-derived alkaline phosphatase (ALP) suppresses the differentiation of intestinal stem cells into glucagon-like peptide-1 (GLP-1)- and peptide YY (PYY)- producing…",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
     },
     {
-      "id": "86afd6742f",
-      "title": "Beyond bacteria: A fungal metabolite drives liver cancer from within",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00441-9?rss=yes",
+      "id": "41ca6c0815",
+      "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00445-6?rss=yes",
       "journal": "Cell Metabolism",
       "category": "Original Article",
-      "authors": "Soon Kyu Lee, Sung Won Lee",
-      "summary": "Gut bacteria are established drivers of steatotic liver disease and liver cancer—gut fungi, much less so. Zhou et al. show that Rhizopus arrhizus promotes MASLD-associated liver cancer through kynurenic acid, a metabolite that bypasses its own surface receptors to engage the cytoplasmic scaffold IQGAP1.",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "3384df8b61",
-      "title": "Metformin-supportive nutrition: When gut microbes eat drugs",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00394-3?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Chenghao Guo, Changtao Jiang",
-      "summary": "Metformin is a first-line treatment for type 2 diabetes in adults and children, but its efficacy varies significantly among patients. Zhao et al. identify microbial AdhE as a metformin-degrading enzyme in metformin low-responders and propose enzyme-based microbiome intervention as a strategy to rescue therapy.",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "f32e468491",
-      "title": "Lactate charging of tRNAs “brakes” the ribosome",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00438-9?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Hyo Min Cho, Raul Mostoslavsky",
-      "summary": "Lactate has been recast from a waste product to a fuel and signaling molecule, yet why aggressive tumors invest so heavily in exporting it has remained unexplained. In a recent study in Molecular Cell, Wang et al. show that upon excess lactate production, AARS1 charges lactate onto tRNAs, generating dead-end…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "6a2c0a49eb",
-      "title": "Fueling the failing heart: SGLT2i directly activates the hidden PANK1",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00382-7?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Cechuan Deng, Xiaoqiang Tang",
-      "summary": "Sodium-glucose cotransporter 2 inhibitors (SGLT2i) are rising stars for treating heart failure as first-line drugs, but the mechanism remains elusive. In a recent issue of Science, Forelli and colleagues show that SGLT2i bind directly to cardiac pantothenate kinase 1, boosting coenzyme A biosynthesis to support energy…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "d2fbc51c65",
-      "title": "Leveraging induced cell states for cancer therapy: The case for dynamic synthetic lethality",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00369-4?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Christina Mayerhofer, David T. Scadden",
-      "summary": "Metabolic differences between cancer and normal cells are accentuated by the selection pressure of therapy. Persisting cells enter a therapy-induced state of heightened, time-limited metabolic dependency. We argue that this interval can be exploited with metabolic modifiers to achieve persister cell death and improve…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "31e013dfe7",
-      "title": "Beyond singular effectors: The futile creatine cycle from molecular mechanism to integrated adipocyte thermogenesis",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00442-0?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Mohammed Faiz Hussain, Mina Ersin, Maria Delgado-Martin, Lawrence Kazak",
-      "summary": "Heat production in adipocytes can draw on parallel mechanisms. Hussain et al. examine how the futile creatine cycle operates alongside UCP1, connecting its molecular machinery and regulation to physiological thermogenesis. They discuss how this partnership informs efforts to understand and therapeutically recruit…",
+      "authors": "Qianyi Wan, Jinbao Ye, Xingzhu Liu, Yawen Deng, Zehong Zhang, Haiou Chen, Yi Chen, Haiyang Chen",
+      "summary": "We thank Xie and colleagues for discussing our Cell Metabolism study in their letter “From liver to L-cell: Clinical considerations for translating hepatic ALP signaling.” In their secondary analyses of clinical studies, the authors question whether fasting plasma glucagon-like peptide-1 (GLP-1) reflects L-cell…",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
     },
@@ -1012,6 +1089,17 @@
       "summary": "Mediterranean diet (MedDiet) and fasting may improve health and reduce inflammation, but disentangling diet composition from weight loss is difficult, as MedDiet often induces the latter. In a controlled-feeding trial, Warmbrunn et al. report energy deficit-driven weight loss has a greater effect than diet alone on…",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
+    },
+    {
+      "id": "d436612309",
+      "title": "Diabetic retinopathy is a ceramidopathy reversible by anti-ceramide immunotherapy",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00448-1?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Tim F. Dorweiler, Arjun Singh, Aditya Ganju, Todd A. Lydic, Louis C. Glazer, Richard N. Kolesnick, Julia V. Busik",
+      "summary": "(Cell Metabolism 36, 1521–1533.e1–e5; July 2, 2024)",
+      "date": "2026-11-02T00:00:00Z",
+      "date_display": "2 Nov 2026"
     },
     {
       "id": "41cb617ff8",
@@ -1232,94 +1320,6 @@
       "summary": "PD-L1 is generally considered to suppress immune responses. However, Akama-Garren et al. reveal an immunogenic role for PD-L1 in germinal centers. Expressed on B cell zone reticular cells, including follicular dendritic cells, PD-L1 promotes humoral immunity by restraining a subset of T follicular helper cells that…",
       "date": "2026-10-28T00:00:00Z",
       "date_display": "28 Oct 2026"
-    },
-    {
-      "id": "cf6ec69f67",
-      "title": "T cell cross-priming by PD-L1+ type 1 conventional dendritic cells mediates the antitumor efficacy of a PD-L1×4-1BB bispecific antibody",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00428-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Carlos Luri-Rey, Inmaculada Rodríguez, Saioa Arrieta-Aranzueque, David Ruiz Guillamón, Enric Vercher, Nekane Soria, Paula Molero-Glez, Raquel Cuesta, Gabriel Gomis, Arantza…",
-      "summary": "Bispecific PD-L1×4-1BB antibodies under clinical development enhance antitumor T cell responses. Luri-Rey et al. find that the efficacy of PD-L1×4-1BB antibodies relies on PD-L1-expressing type 1 conventional dendritic cells, which integrate antigen cross-presentation, IL-12, and 4-1BB costimulation to promote…",
-      "date": "2026-10-28T00:00:00Z",
-      "date_display": "28 Oct 2026"
-    },
-    {
-      "id": "89fb2eccb6",
-      "title": "Antibiotics and outcomes of cancer immunotherapy: An updated meta-analysis and clinical applications",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00431-9?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Serena Porcari, Laura A. Bolte, Johannes R. Björk, Arielle Elkrief, Lisa Derosa, Margherita Ferrari, Angelo Maria Pezzullo, Andrea Severino, William Fusco, Meriem Messaoudene…",
-      "summary": "Antibiotic-induced dysbiosis is increasingly recognized as a driver of resistance to immune checkpoint inhibitors, yet its clinical impact across cancer immunotherapy has lacked a comprehensive, up-to-date assessment. Porcari et al. report an updated meta-analysis of 116 cohorts and nearly 98,000 ICI-treated patients…",
-      "date": "2026-10-27T00:00:00Z",
-      "date_display": "27 Oct 2026"
-    },
-    {
-      "id": "04da728df0",
-      "title": "Finding MES: A hidden cell state in neuroblastoma",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00434-4?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Madeline N. Hayes, Meredith S. Irwin",
-      "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in…",
-      "date": "2026-10-26T00:00:00Z",
-      "date_display": "26 Oct 2026"
-    },
-    {
-      "id": "e30f2ce1b5",
-      "title": "The neoantigen quality model: Is closer to self more non-self?",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00432-0?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Vinod P. Balachandran, Zachary Sethna, Benjamin D. Greenbaum",
-      "summary": "T cells recognize antigens from pathogens and transformed cells. Yet what antigen is “ideal”? We propose a theoretical framework in which recognition is governed by T cell selection maximized near, not far from, self. Genomic errors generate antigens closer to self that paradoxically overlap with pathogen antigens and…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "c72f2b5655",
-      "title": "How far are we from multi-omics states to therapeutic targets in microsatellite-stable colorectal cancer?",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00398-3?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Yan-Xing Chen, Jiaying Chen, Feng Wang",
-      "summary": "In this issue of Cancer Cell, Sadanandam et al. integrate multi-omics profiling of microsatellite-stable colorectal cancer with patient-derived models, identifying focal adhesion kinase and phosphoinositide-dependent kinase 1 as promising therapeutic targets. The study advances multi-omics discoveries toward…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "ecf3f865ba",
-      "title": "Lung neuroendocrine cancer induces immunosuppressive macrophages via serotonin to drive resistance to the T cell engager tarlatamab",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00435-6?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Kotaro Nomura, Tomoyo Fukami, Shinichiro Kato, Shunya Tanaka, Akito Fukuda, Yuki Koike, Masaki Kondo, Kazuhiro Kumagai, Takuma Irie, Genki Okumura, Tetsuro Taki, Shingo Sakashita…",
-      "summary": "Nomura et al. identify a neuroimmune mechanism of resistance to DLL3 × CD3-directed T cell engager and ICB therapy in SCLCs and LCNECs. They show that tumor-derived serotonin programs immunosuppressive macrophages through HTR7 signaling, dampening antitumor T cell responses and limiting immunotherapy efficacy, while…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "51a21130ba",
-      "title": "Multiomic characterization of microsatellite-stable colorectal cancer reveals distinct biology and targetable vulnerabilities",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00433-2?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Anguraj Sadanandam, Alice C. O’Farrell, Ian S. Miller, P.S. Hari, Adrian Lärkeryd, Tom Venken, Ingrid Arijs, Eugenia R. Zanella, Francesca Cottino, Marika Pinnelli, Valentina…",
-      "summary": "Sadanandam et al. integrate multiomic, single-cell, and clinical data from ∼2,000 CRC tumors (∼4,500 multiomic profiles including 195,246 cells/nuclei) to define microsatellite stable (MSS) CRC complexity. Analyses identify replication stress, right-sidedness, glutaminolysis, and MYC-E2F-associated epigenetic programs…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "62273e695b",
-      "title": "On the interpretation of diet-specific metabolic effects following weight loss",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00385-2?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Faidon Magkos",
-      "summary": "I read with great interest the recent paper by Petersen et al. from Klein’s group on the effects of weight loss induced by diets of differing macronutrient composition on metabolic function in individuals with metabolically unhealthy obesity.1 I would like to commend the authors for their meticulous and well-executed…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
     }
   ]
 }
