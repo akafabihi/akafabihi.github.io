@@ -1,6 +1,138 @@
 {
-  "updated": "2026-12-02T00:36:25Z",
+  "updated": "2026-12-03T05:47:06Z",
   "papers": [
+    {
+      "id": "2ee8216b81",
+      "title": "CDK12 regulates protein translation independent of kinase activity and its degradation sensitizes colorectal cancer to mTOR inhibition",
+      "link": "https://www.nature.com/articles/s43018-026-01284-2",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Kailin Li, Jiawen Hu, Wenyi Zhao, Xinyi Zhou, Tian Niu, Danni Chen, Xiangxing Kong, Li Jiang, Meidan Ying, Zhan Zhou, Chengliang Zhu, Qiaojun He, Jun Li, Bo Yang, Ji Cao",
+      "summary": "Nature Cancer, Published online: 02 December 2026; doi:10.1038/s43018-026-01284-2 Li et al. identify a kinase-independent role of CDK12 regulating ribosome biogenesis via FBL and NPM1. CDK12 degradation and mTOR inhibition synergistically repress the translation of oncogenes in colorectal cancer and reduce tumor…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "cbfe473999",
+      "title": "Author Correction: Phase I study of CAR-T cells with PD-1 and TCR disruption in mesothelin-positive solid tumors",
+      "link": "https://www.nature.com/articles/s41423-026-01478-9",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Zhenguang Wang, Na Li, Kaichao Feng, Meixia Chen, Yan Zhang, Yang Liu, Qingming Yang, Jing Nie, Na Tang, Xingying Zhang, Chen Cheng, Lianjun Shen, Jiaping He, Xun Ye, Wei Cao…",
+      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01478-9 Author Correction: Phase I study of CAR-T cells with PD-1 and TCR disruption in mesothelin-positive solid tumors",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "4cc9974d10",
+      "title": "p38α is a posttranslational switch that links dendritic cell development to functional competence",
+      "link": "https://www.nature.com/articles/s41423-026-01485-w",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Cheng Qian, Xuetao Cao",
+      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01485-w p38α is a posttranslational switch that links dendritic cell development to functional competence",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "4b879bbc80",
+      "title": "Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX -deleted neuroblastoma",
+      "link": "https://www.nature.com/articles/s41423-026-01476-x",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Magdalena Rados, Sara Wernig-Zorc, Eva Bozsaky, Celine Prakash, Miriam Abele, Michelle C. Buri, Viktoria Humhal-Zeller, Ines Neuwirth, Faith O. David, Maaike Bos, Eva Maria Putz…",
+      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01476-x Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX -deleted neuroblastoma",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "f86d1c37f4",
+      "title": "Cardiopulmonary Fitness and Neurocognitive Function in Long-term Childhood Hodgkin Lymphoma Survivors",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2788/790297/Cardiopulmonary-Fitness-and-Neurocognitive",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Matthew Wogksch, Daniel A. Mulrooney, Kirsten K. Ness, Melissa M. Hudson, Tara Henderson, Noah D. Sabin, Marwan Al Sharman, Zachary T. Wooten, Kevin R. Krull, Nicholas S. Phillips",
+      "summary": "Abstract Survivors of childhood Hodgkin lymphoma are at risk of cardiopulmonary morbidity, which can affect physical fitness and neurocognitive outcomes. This cross-sectional analysis examined whether poor cardiopulmonary fitness is associated with neurocognitive impairment. Aerobic fitness tests [metabolic…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "00708d8fb0",
+      "title": "SGLT2-Mediated Glucose Uptake Defines Early Metabolic Reprogramming in Lung Adenocarcinoma",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/701/790065/SGLT2-Mediated-Glucose-Uptake-Defines-Early",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Abstract The metabolic reprogramming taking place during early lung adenocarcinoma progression remains poorly understood. Although early-stage lung adenocarcinoma frequently demonstrates low 2[ 18 F]fluoro-2-deoxy-D-glucose ( 18 FDG) uptake on positron emission tomography (PET), it is unclear whether this reflects…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "08355dff48",
+      "title": "Long-term Endoscopic Surveillance in Hereditary Diffuse Gastric Cancer Syndrome",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/675/790064/Long-term-Endoscopic-Surveillance-in-Hereditary",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Abstract Hereditary diffuse gastric cancer (HDGC) syndrome arises from a germline variant in CDH1 and is characterized by a high risk of gastric signet-ring cell carcinoma (SRCC). Total gastrectomy is the most definitive strategy for cancer risk reduction but carries high morbidity. Endoscopic surveillance is an…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "631992a992",
+      "title": "The Association between Metabolic Syndrome and Lung Cancer: A Systematic Review and Meta-analyses",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/681/790063/The-Association-between-Metabolic-Syndrome-and",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "Rebecca Mattson, Mary Barger, Arjan van der Star, Sai Tejasri Yerramsetti, Uduak Z. George",
+      "summary": "Abstract Lung cancer has a 29% survival rate, with nearly half detected at stage 4. Survival increases to 65% with early-stage diagnosis, yet only 28.1% are diagnosed early. Cardiovascular and respiratory comorbidities coexist with lung cancer and may affect detection and prognosis. Metabolic syndrome (MetS)…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "5c30a88368",
+      "title": "Editors’ Selections from Relevant Scientific Publications",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/661/790062/Editors-Selections-from-Relevant-Scientific",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "7d56b8cd3c",
+      "title": "Barriers to Diagnostic Colonoscopy after a Positive Stool-Based Screening Test: A Scoping Review",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/663/790061/Barriers-to-Diagnostic-Colonoscopy-after-a",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "Manali Patel, Paul Gerardo Yeh, Thomas F. Imperiale, Victoria L. Champion, David R. Lairson",
+      "summary": "Abstract Noninvasive stool-based colorectal cancer screening [e.g., fecal immunochemical test (FIT), guaiac fecal occult blood test (gFOBT), and multitarget stool DNA test (mt-sDNA)] reduces colorectal cancer mortality only when a positive result is followed by timely diagnostic colonoscopy. We synthesized barriers…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "f44d6ced14",
+      "title": "Occupation and Lymphoma Risk by Cell of Origin: A Nationwide Matched Case–Control Study in Thailand",
+      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/691/790060/Occupation-and-Lymphoma-Risk-by-Cell-of-Origin-A",
+      "journal": "Cancer Immunology Research",
+      "category": "Original Article",
+      "authors": "Chatchai Ekpanyaskul, Suleeporn Sangrajrang, Qing Lan, Nathaniel Rothman",
+      "summary": "Abstract Lymphoma constitutes a substantial and increasing burden of hematologic malignancy in Thailand and globally, whereas its etiology remains incompletely characterized. Occupational factors have been implicated in lymphomagenesis; however, evidence from developing countries remains limited, particularly with…",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
+    {
+      "id": "020d92c4f1",
+      "title": "Circadian profiling of circulating tumour-derived extracellular vesicles with ctEV-CLOCK",
+      "link": "https://www.nature.com/articles/s41568-026-01009-8",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Mingying Chen",
+      "summary": "Nature Reviews Cancer, Published online: 02 December 2026; doi:10.1038/s41568-026-01009-8 In this Tools of the Trade article, Mingying Chen describes the development of ctEV-CLOCK, a strategy for characterizing circulating tumour-derived extracellular vesicles with 12-h temporal resolution in mouse tumour models.",
+      "date": "2026-12-02T00:00:00Z",
+      "date_display": "2 Dec 2026"
+    },
     {
       "id": "257708cd83",
       "title": "AI guides metabolite discovery; evidence defines it",
@@ -35,6 +167,17 @@
       "date_display": "1 Dec 2026"
     },
     {
+      "id": "149d6100a8",
+      "title": "TRPM4 Promotes ErSO-Mediated Oncosis-like Cell Death in Prostate Cancer Cells",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2776/790283/TRPM4-Promotes-ErSO-Mediated-Oncosis-like-Cell",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Abstract Advanced and treatment-refractory prostate cancer remains a major clinical challenge and requires new therapeutic strategies. The calcium-activated monovalent cation channel transient receptor potential melastatin-4 (TRPM4) regulates cell volume and has been implicated in cancer progression. TRPM4 was…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
       "id": "f4005faac9",
       "title": "METTL1 meets its match",
       "link": "https://www.nature.com/articles/s41568-026-01008-9",
@@ -64,17 +207,6 @@
       "category": "Original Article",
       "authors": "Faya Liang, Lin Wang, Qidong Xia, Jianhui Jiang, Aiwei Bi, Xiaoqing Yan, Ziqi Huang, Taolang Li, Xinxin Zhong, Yeqing Liu, Ping Han, Pan Song, Yubo Zhang, Xiue Cai, Chunping Wei…",
       "summary": "Nature Cancer, Published online: 30 November 2026; doi:10.1038/s43018-026-01278-0 Liang et al. show that mast cells interact with metastatic cells upon their arrival in the lymph nodes, supporting tumor dissemination through a lipocalin 2-mediated increase in MOTS-c that activates the stemness-related factor TFCP2L1…",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
-      "id": "310f1adfcb",
-      "title": "Social Vulnerability Index Associates with Chronic Lymphocytic Leukemia Survival Rates in the Detroit Tri-County Area",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2768/790206/Social-Vulnerability-Index-Associates-with-Chronic",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Diana Duque, Julie Ruterbusch, E. Fernanda Tapia, Abhinav Deol, Felicity W.K. Harper",
-      "summary": "Abstract The social vulnerability index (SVI) identifies communities that may be vulnerable to health issues and need additional support. Studies have explored the incidence and mortality of many common cancers using the SVI, but not chronic lymphocytic leukemia (CLL). This study aimed to assess the relationship…",
       "date": "2026-11-30T00:00:00Z",
       "date_display": "30 Nov 2026"
     },
@@ -189,17 +321,6 @@
       "date_display": "27 Nov 2026"
     },
     {
-      "id": "53eb637cea",
-      "title": "Irradiation Induces an Epigenetically Plastic CD44 low Persister Cell Population Associated with Tumor Regrowth in Colorectal Cancer",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2752/790205/Irradiation-Induces-an-Epigenetically-Plastic",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Abstract Radiotherapy is clinically established for rectal cancer and is also used in selected colon cancer settings. However, treatment resistance and post-irradiation tumor regrowth remain major clinical challenges, and the residual cellular states that survive irradiation and later drive tumor regrowth remain…",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
       "id": "5ea02cc037",
       "title": "The immune system reads and remembers the nutritional environment",
       "link": "https://www.nature.com/articles/s41577-026-01383-2",
@@ -277,17 +398,6 @@
       "date_display": "25 Nov 2026"
     },
     {
-      "id": "1205ed63c4",
-      "title": "Combination Therapy with AKT and MEK Inhibitors Is Effective in Patient-Derived Models of Adrenocortical Carcinoma",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2740/790161/Combination-Therapy-with-AKT-and-MEK-Inhibitors-Is",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Suresh Kumar, Yoo Sun Kim, Nai-Yun Sun, George Karadimov, Yasuhiro Arakawa, Briana N. Cortez, Diana Varghese, Arnulfo Mendoza, Katja Kiseljak-Vassiliades, Margaret E. Wierman…",
-      "summary": "Abstract Adrenocortical carcinoma (ACC) is a rare, aggressive, chemoresistant malignancy with limited effective systemic therapies and few recurrent actionable oncogenic drivers. Although insulin-like growth factor 2 (IGF-2) is overexpressed in approximately 80% of ACCs, clinical inhibition of the insulin-like growth…",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
       "id": "44477641fb",
       "title": "I like the way you MoVe",
       "link": "https://www.nature.com/articles/s41568-026-01006-x",
@@ -321,17 +431,6 @@
       "date_display": "25 Nov 2026"
     },
     {
-      "id": "9992b0decb",
-      "title": "Spiny mice as a model for uncovering tumour-resistance mechanisms",
-      "link": "https://www.nature.com/articles/s41568-026-01002-1",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Gustavo Tiscornia, Ashley W. Seifert, Wolfgang Link",
-      "summary": "Nature Reviews Cancer, Published online: 25 November 2026; doi:10.1038/s41568-026-01002-1 Spiny mice have emerged as a mammalian model of enhanced regeneration with a remarkably low incidence of cancer, challenging the conventional view that increased proliferation necessarily elevates cancer risk. In this Comment…",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
       "id": "8d20710262",
       "title": "Progressive SLAMF7 downregulation is associated with terminal CD8 T-cell exhaustion and aggressive disease in renal cell carcinoma",
       "link": "https://www.nature.com/articles/s41423-026-01491-y",
@@ -361,17 +460,6 @@
       "category": "Original Article",
       "authors": "Yun Xing, Pengyuan Zhao, Huankai Shou, Yifan Guo, Zhiqiang Wang, Jingbo Qie, Baichao Yu, Zhou Lu, Yuchen Zhang, Peng Chen, Yawei Wang, Mengxia Jiao, Kameina Zhuma, Zihe Pan, Luman…",
       "summary": "Cellular & Molecular Immunology, Published online: 24 November 2026; doi:10.1038/s41423-026-01484-x Lactate-induced PRDX1 lactylation increases the number of IgA plasma cells to confer exercise-mimicking protection against IBD",
-      "date": "2026-11-24T00:00:00Z",
-      "date_display": "24 Nov 2026"
-    },
-    {
-      "id": "b05d378c4d",
-      "title": "Primary Mediastinal Large B-cell Lymphoma Genomic Profiling Demonstrates Thymic B-cell Identity and Frequent Aberrant Somatic Hypermutation",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2728/790121/Primary-Mediastinal-Large-B-cell-Lymphoma-Genomic",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Rebecca J. Leeman-Neill, Leonardo P.A. Biral, Devang Thakkar, Chee Leong Cheng, Shin Yeu Ong, Sarah L. Ondrejka, Eric Hsi, Jean L. Koff, David L. Jaye, Matthew S. McKinney, Chad…",
-      "summary": "Abstract Primary mediastinal large B-cell lymphoma (PMBL) is a subtype of non–Hodgkin B-cell lymphoma (B-NHL) that most frequently occurs in young adults and is thought to reflect neoplastic transformation of thymic medullary B cells. We characterized 59 PMBL cases from the Atlas of Blood Cancer Genomes Project. The…",
       "date": "2026-11-24T00:00:00Z",
       "date_display": "24 Nov 2026"
     },
@@ -453,17 +541,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "0f915b49e8",
-      "title": "MCL1 May Not Mediate Chemoresistance in Cancer Cells",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2714/790066/MCL1-May-Not-Mediate-Chemoresistance-in-Cancer",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Abstract The antiapoptotic B-cell lymphoma 2 (BCL2) family member myeloid cell leukemia 1 (MCL1) is overexpressed in many cancers and has been linked to chemoresistance. Unlike other BCL2 family members, MCL1 displays both well-defined mitochondrial antiapoptotic activities and emerging nuclear functions. Prior…",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
       "id": "2db9ec8ee5",
       "title": "CD36+ Kupffer cells control postprandial lipid clearance and fuel metabolic dysfunction–associated steatotic liver diseases",
       "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.aef5478?af=R",
@@ -519,17 +596,6 @@
       "date_display": "20 Nov 2026"
     },
     {
-      "id": "927feacf18",
-      "title": "Distinguishing Features of Radiation-Induced from Sporadic Thyroid Cancers after the Chornobyl Nuclear Power Plant Accident",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2704/790033/Distinguishing-Features-of-Radiation-Induced-from",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Danielle M. Karyadi, Tetiana I. Bogdanova, Stephen W. Hartley, Vladimir V. Drozdovitch, Sergii Masiuk, Sara J. Schonfeld, Belynda D. Hicks, Kristine Jones, Amy A. Hutchinson…",
-      "summary": "Abstract Recent data indicate that radiation-induced papillary thyroid carcinomas (PTC) after the 1986 Chornobyl accident can be distinguished from sporadic PTCs by examining patterns of DNA damage related to the generation of oncogenic drivers. PTCs with fusion/structural variant (SV) drivers generated from two…",
-      "date": "2026-11-20T00:00:00Z",
-      "date_display": "20 Nov 2026"
-    },
-    {
       "id": "0375cafc11",
       "title": "Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
       "link": "https://www.nature.com/articles/s42255-026-01678-7",
@@ -574,50 +640,6 @@
       "date_display": "19 Nov 2026"
     },
     {
-      "id": "8311ca7393",
-      "title": "LPAR5 restrains sepsis-induced immunosuppression by limiting STING-mediated dendritic cell ferroptosis and ISG + cDC2 subset emergence",
-      "link": "https://www.nature.com/articles/s41423-026-01492-x",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Yawen Zheng, Susi Zhu, Yiting Tang, Junke Long, Biaoxiang Xu, Tiemei Li, HuiLing Chen, Wenjuan Liu, Xiang Chen, Jie Li, Cong Peng",
-      "summary": "Cellular & Molecular Immunology, Published online: 19 November 2026; doi:10.1038/s41423-026-01492-x LPAR5 restrains sepsis-induced immunosuppression by limiting STING-mediated dendritic cell ferroptosis and ISG + cDC2 subset emergence",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "9bb6ab0d43",
-      "title": "ILC2 subset distribution and dysfunction predict the severity of pulmonary fibrosis in anti-synthetase syndrome",
-      "link": "https://www.nature.com/articles/s41423-026-01490-z",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Xueliang Zhang, Yue Chen, Ming-Hui Chen, Ju-Pei Tang, Zhao Li, Jia-Yu Wu, Jiajia Jin, Qian Wang, Zhu-Jing Zhu, Huan-Ru Qu, Zhiyong Chen, Qiang Guo, Ju Qiu, Sheng-Ming Dai",
-      "summary": "Cellular & Molecular Immunology, Published online: 19 November 2026; doi:10.1038/s41423-026-01490-z ILC2 subset distribution and dysfunction predict the severity of pulmonary fibrosis in anti-synthetase syndrome",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "c810b9fd17",
-      "title": "Allogeneic trifunctional NK cell therapy combined with rituximab for refractory mixed class IV/V lupus nephritis without lymphodepletion",
-      "link": "https://www.nature.com/articles/s41423-026-01489-6",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Li Fan, Fang Fang, Cai Zhang, Zhiming Ye, Minhua Chen, Zhigang Tian, Haoyu Sun, Xueqing Yu",
-      "summary": "Cellular & Molecular Immunology, Published online: 19 November 2026; doi:10.1038/s41423-026-01489-6 Allogeneic trifunctional NK cell therapy combined with rituximab for refractory mixed class IV/V lupus nephritis without lymphodepletion",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "df8f95ce62",
-      "title": "Mechanisms of Pregnancy-Associated Triple-Negative Breast Cancer Risk: Insights from Spatial Omics",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2689/790017/Mechanisms-of-Pregnancy-Associated-Triple-Negative",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Darya Veraksa, Kavitha Mukund, David E. Frankhouser, Lixin Yang, Jerneja Tomsic, Raju K. Pillai, Jeyasri Venkatasubramani, Daniel Schmolze, Xiao-Cheng Wu, Mary Anne LeBlanc, Lucio…",
-      "summary": "Abstract Pregnancy-associated triple-negative breast cancer (PA-TNBC) is a highly aggressive, hard-to-treat malignancy, with increased risk linked to postlactational mammary gland involution. To understand this, we used GeoMx Digital Spatial Profiler to analyze the transcriptional landscape of 46 treatment-naïve…",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
       "id": "8b6d1a3cf1",
       "title": "Publisher Correction: Reframing cancer therapy through tumor plasticity",
       "link": "https://www.nature.com/articles/s43018-026-01312-1",
@@ -625,17 +647,6 @@
       "category": "Original Article",
       "authors": "Akansha M. Shah, Bryan P. Marsh, Frederic J. de Sauvage",
       "summary": "Nature Cancer, Published online: 18 November 2026; doi:10.1038/s43018-026-01312-1 Publisher Correction: Reframing cancer therapy through tumor plasticity",
-      "date": "2026-11-18T00:00:00Z",
-      "date_display": "18 Nov 2026"
-    },
-    {
-      "id": "78c6c68df4",
-      "title": "Single-cell states meet clinical outcomes in lung cancer",
-      "link": "https://www.nature.com/articles/s43018-026-01286-0",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Lele Zhang, Peng Zhang",
-      "summary": "Nature Cancer, Published online: 18 November 2026; doi:10.1038/s43018-026-01286-0 Single-cell technologies are yet to transform routine oncology practice, partly owing to a scarcity of large, clinically annotated patient cohorts. A study introduces LuCaS+, a multicenter single-nucleus RNA sequencing atlas of lung…",
       "date": "2026-11-18T00:00:00Z",
       "date_display": "18 Nov 2026"
     },
@@ -658,17 +669,6 @@
       "category": "Original Article",
       "authors": "Zhaoyue Zhang, Alexandre Moura-Assis, Shanshan Liu, Alon Millet, Jordan Shaked, Divya Rajan, Katelin Chen, Anduena Toci, Chloe Schaefer, Ijeoma Obi, Sebastian Carrasco, Sandra…",
       "summary": "Zhang et al. show that dietary protein and genetic background shape ketogenic diet response. Unlike other strains, C57BL/6J mice eat less and lose weight on a low-protein KD. NNT and NLRP12 mutations, in combination with the diet, activate a stress and inflammation response to induce GDF15 and LCN2, which reduce food…",
-      "date": "2026-11-18T00:00:00Z",
-      "date_display": "18 Nov 2026"
-    },
-    {
-      "id": "097f82c619",
-      "title": "A Phase I Trial of Low-Dose Gemcitabine Combined with ATR Inhibitor Elimusertib for Advanced Solid Tumors",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2679/790000/A-Phase-I-Trial-of-Low-Dose-Gemcitabine-Combined",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Thejus Jayakrishnan, Rebecca Porter, Alice Chen, Ningxuan Zhou, Julianne L. Holleran, Massimiliano Russo, Douglas A. Rubinson, Brandon M. Huffman, Nabihah Tayob, Lorenzo Trippa…",
-      "summary": "Abstract Purpose: Preclinical data suggest that the anticancer efficacy of Ataxia telangiectasia and Rad3-related protein (ATR) inhibitors can be synergistically enhanced by low-dose gemcitabine. To test the clinical feasibility of this regimen, we conducted a phase I trial of low-dose gemcitabine combined with the…",
       "date": "2026-11-18T00:00:00Z",
       "date_display": "18 Nov 2026"
     },
@@ -702,17 +702,6 @@
       "category": "Original Article",
       "authors": "Youying Zhang, Ruizhe Nie, Zixin Chen, Xuanyao Li, Zemin Li, Yuanlong Hou, Chunyu Li, Guangbo Kang, Ying Shan, Yunqian Xu, Tong Zhang, Jiajie Li, Siqi Yu, Xuanshuang Zhang…",
       "summary": "How does food influence our mood, especially under chronic stress? Zhang et al. reveal that a high-fat diet dynamically modulates gut microbial metabolism, altering a gut-brain neurometabolic signaling that shapes stress resilience. Their findings delineate a connection between dietary patterns, microbial metabolism…",
-      "date": "2026-11-17T00:00:00Z",
-      "date_display": "17 Nov 2026"
-    },
-    {
-      "id": "83e5f438fb",
-      "title": "A Practical Guide to Choosing Multiple-Comparison Tests for Efficacy Analysis in Small-Sample Patient-Derived Xenograft Studies",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2669/789981/A-Practical-Guide-to-Choosing-Multiple-Comparison",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Binchen Mao, Sheng Guo",
-      "summary": "Abstract Patient-derived xenograft (PDX) studies are a cornerstone of preclinical oncology, yet the multiple-comparison procedures (MCP) used for tumor volume endpoints are often selected by software default rather than by evidence from PDX-like study designs. Many classical MCPs were developed for large-size…",
       "date": "2026-11-17T00:00:00Z",
       "date_display": "17 Nov 2026"
     },
@@ -781,17 +770,6 @@
       "summary": "Nature Reviews Immunology, Published online: 13 November 2026; doi:10.1038/s41577-026-01368-1 This Review explores how nutrients, metabolites and metabolic programmes shape the immunogenic and tolerogenic functions of dendritic cells (DCs). The authors summarize how DC metabolism affects their functions in various…",
       "date": "2026-11-13T00:00:00Z",
       "date_display": "13 Nov 2026"
-    },
-    {
-      "id": "c31beea088",
-      "title": "Comparative Analysis of Ovarian Cancer Tumor-Infiltrating T Cells with Those in Melanoma and before and after PD-1 Blockade",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2655/789918/Comparative-Analysis-of-Ovarian-Cancer-Tumor",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Ilaria Colombo, Ksenia Meteleva, Simone C. Stone, Anjelica Hodgson, Nicolas Jacquelot, Aras Toker, Azin Sayad, Jehan Vakharia, Valentin Sotov, Christine Tran, Hal K. Berman…",
-      "summary": "Abstract CD8 + T cells are involved in natural tumor immune surveillance and are known to play a critical role in mediating responses to programmed cell death protein 1 (PD-1) blockade. High-grade serous ovarian cancer (HGSOC) exhibits intrinsic resistance to immune checkpoint inhibitors (ICI), despite the presence of…",
-      "date": "2026-11-12T00:00:00Z",
-      "date_display": "12 Nov 2026"
     },
     {
       "id": "e3c696dc72",
@@ -893,17 +871,6 @@
       "date_display": "10 Nov 2026"
     },
     {
-      "id": "00f10ba122",
-      "title": "Prognostic Modeling Integrating RAS and SMAD4 Status in Patients with BRAF Wild-Type, Microsatellite-Stable Metastatic Colorectal Cancer",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2644/789887/Prognostic-Modeling-Integrating-RAS-and-SMAD4",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Vincenzo Nasca, Gabriele Tinè, Henry Walch, Giulia Maddalena, Marco Maria Germani, Filippo Ghelardi, Eleonora Perissinotto, Chiara Boccaccio, Paolo Manca, Matteo Fassan, Matteo…",
-      "summary": "Abstract We aimed to develop clinical–molecular prognostic nomogram for patients with microsatellite-stable (MSS) and BRAF wild-type metastatic colorectal cancer (mCRC) using comprehensive genomic profiling and clinical data, taking advantage from a prospectively maintained dataset at three Italian institutions and…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
       "id": "f79b241c15",
       "title": "Activated TILs are restricted by iron availability in pancreatic cancer",
       "link": "https://www.nature.com/articles/s41577-026-01376-1",
@@ -944,17 +911,6 @@
       "category": "Original Article",
       "authors": "Yu-Zheng Xu, Xiang-Rong Wu, Zi-Yu Qiu, Yu-Wei Li, Lei-Jie Dai, Guan-Hua Su, Hang Zhang, Hu-Yun-Long Zhang, Ming Li, Hong Lv, Yi Xiao, Shen Zhao, Minhong Shen, Yi-Zhou Jiang, Ding…",
       "summary": "Xu et al. investigate neutrophil spatial heterogeneity by integrating AI-powered computational pathology and single-cell spatial omics in comprehensive breast cancer cohorts. They identify clinically relevant neutrophil spatial patterns and provide mechanistic insights into the underlying biology. Combining neutrophil…",
-      "date": "2026-11-09T00:00:00Z",
-      "date_display": "9 Nov 2026"
-    },
-    {
-      "id": "a1a245851a",
-      "title": "MicroRNA Expression in Macrophages Regulates Antibody-Dependent Effector Function and B-cell Lymphoma Therapy",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2631/789878/MicroRNA-Expression-in-Macrophages-Regulates",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Jemma Longley, Lekh N. Dahal, Russell B. Foxall, Stephen Thirdborough, Margaret Ashton-Key, Matthew J. Carter, Rosanna C. Smith, Robert Kemp, Peter W.M. Johnson, Andrew Davies…",
-      "summary": "Abstract CD163 + tumor-associated macrophages (TAM) are associated with poor response to immunochemotherapy in patients with diffuse large B-cell lymphoma and comprise a significant proportion of the tumor microenvironment (TME). Targeting these TAMs to reverse immunosuppression is an attractive approach for improving…",
       "date": "2026-11-09T00:00:00Z",
       "date_display": "9 Nov 2026"
     },
@@ -1003,17 +959,6 @@
       "date_display": "6 Nov 2026"
     },
     {
-      "id": "afc71a9011",
-      "title": "Paxalisib with Trastuzumab for HER2-Positive Metastatic Breast Cancer with Active Brain Metastases: A Phase II Trial with Integrated Plasma and CSF ctDNA Analyses",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2619/789865/Paxalisib-with-Trastuzumab-for-HER2-Positive",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Elia Segui, Jorge Gomez Tejeda Zañudo, Noah Graham, Patrick T. Kurnia, Andrea N. Perry, Nabihah Tayob, Heather A. Parsons, Raechel Davis, Molly K. DiLullo, Jennifer A. Ligibel…",
-      "summary": "Abstract Purpose: Human epidermal growth factor receptor 2 (HER2)–positive breast cancer brain metastases (BCBM) frequently harbor PI3K/AKT/mTOR alterations. Preclinical HER2+ BCBM models demonstrated durable tumor regression with dual PI3K and mTOR inhibition. Our phase II trial evaluated paxalisib, a brain-penetrant…",
-      "date": "2026-11-06T00:00:00Z",
-      "date_display": "6 Nov 2026"
-    },
-    {
       "id": "7f5c44918b",
       "title": "Xylulose 5-phosphate fosters sustained antitumor activity of progenitor-like exhausted SLC35E2+ CD8+ T effector cells",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00488-2?rss=yes",
@@ -1023,28 +968,6 @@
       "summary": "(Cell Metabolism 37, 1–17.e1–e10; September 2, 2025)",
       "date": "2026-11-05T00:00:00Z",
       "date_display": "5 Nov 2026"
-    },
-    {
-      "id": "cf20ffff9b",
-      "title": "Cancer Cell CD73 Loss Promotes a Dual Inflammatory and Immunosuppressive Microenvironment in Endometrial Carcinoma",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2602/789844/Cancer-Cell-CD73-Loss-Promotes-a-Dual-Inflammatory",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Hannah N. Lee, Xingyuan Zhang, Suzanne M. Crumley, Emily M. Rabjohns, Luan H. Phan, Di Wu, Russell R. Broaddus, Cyrus Vaziri, Jessica L. Bowser",
-      "summary": "Abstract CD73 is an emerging immunotherapy target that is overexpressed in many tumors and generates an adenosine-rich microenvironment to suppress antitumor immunity. In low-grade endometrial carcinoma, CD73 expression varies, and its impact on tumor immunobiology is unknown. Using two microsatellite-stable, grade 2…",
-      "date": "2026-11-05T00:00:00Z",
-      "date_display": "5 Nov 2026"
-    },
-    {
-      "id": "b08653b3db",
-      "title": "Biomarker Modulation by Aspirin and Metformin for Colorectal Cancer Prevention: Results from the ASAMET Randomized Phase II Trial",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2593/789804/Biomarker-Modulation-by-Aspirin-and-Metformin-for",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Irene M. Briata, Alessio Carbone, Sebastian Foersch, Katrin E. Tagscherer, Wilfried Roth, Dominique Scherer, Tania Buttiron Webber, Matteo Clavarezza, Jürgen Burhenne, Martino…",
-      "summary": "Abstract Purpose: Aspirin (Asa) and metformin (Met) have shown preventive efficacy in colorectal cancer. Preclinical data suggest convergence on NF-κB/PI3K–mTOR signaling and potential synergy. The ASAMET phase II trial tested this hypothesis in patients with resected stage I to III colorectal cancer. Patients and…",
-      "date": "2026-11-04T00:00:00Z",
-      "date_display": "4 Nov 2026"
     },
     {
       "id": "6a34ab411b",
@@ -1069,17 +992,6 @@
       "date_display": "3 Nov 2026"
     },
     {
-      "id": "b840f96f14",
-      "title": "Androgen-Mediated T-cell Suppression Drives Sex Bias in Head and Neck Squamous Cell Carcinoma",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2578/789791/Androgen-Mediated-T-cell-Suppression-Drives-Sex",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Quinn Hopen, Samantha Antol, Carly J. Amato, Benjamin C. Duncan, Jonathan T. Busada, Lei Wang, Gangqing Hu, Jennifer Franko",
-      "summary": "Abstract Head and neck squamous cell carcinoma (HNSCC) exhibits a strong sex bias. However, the mechanisms underlying this disparity remain unclear. Using the four core genotypes (FCG) mouse model to uncouple gonadal sex from sex chromosome complement influences, we investigated the contributions of sex hormones and…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
       "id": "5e6c8dd1f3",
       "title": "Do pounds outweigh the plate when it comes to inflammation?",
       "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00294-2?rss=yes",
@@ -1098,83 +1010,6 @@
       "category": "Original Article",
       "authors": "Tim F. Dorweiler, Arjun Singh, Aditya Ganju, Todd A. Lydic, Louis C. Glazer, Richard N. Kolesnick, Julia V. Busik",
       "summary": "(Cell Metabolism 36, 1521–1533.e1–e5; July 2, 2024)",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "41cb617ff8",
-      "title": "The Use of TF-Ag-α to Selectively Capture Tumor-Derived Extracellular Vesicles and Enhance the Predictive Performance of Extracellular Vesicle PD-L1 for Response to Immune Checkpoint Inhibitors",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/11/2565/789749/The-Use-of-TF-Ag-to-Selectively-Capture-Tumor",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Chang-Chieh Hsu, Man Qi, Fumito Ito, Grace K. Dy, Kate Rittenhouse-Olson, Yun Wu",
-      "summary": "Abstract Only a subset of patients with non–small cell lung cancer (NSCLC) benefits from immune checkpoint inhibitors (ICIs). Tissue PD-L1 has limited accuracy in predicting ICI response and requires invasive biopsies, highlighting the urgent need for reliable, minimally invasive biomarkers. Extracellular vesicle (EV)…",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "3401495ceb",
-      "title": "TP53-Mutated Preneoplastic Colonies, Adaptive Immune Response, and Risk for Lung Cancer and COPD",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/631/789615/TP53-Mutated-Preneoplastic-Colonies-Adaptive",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "James C. Willey, Andrew R. Boring, Erin L. Crawford, Kevin N. Lei, Thomas M. Blomquist, Christopher I. Amos, Stephen A. Deppen, Eric L. Grogan, Heidi Chen, Mohamed Omballi, Daniel…",
-      "summary": "Abstract The purpose of this study was to better characterize the prevalence and size distributions of TP53 -mutated preneoplastic colonies in relation to the risk for lung cancer and chronic obstructive pulmonary disease (COPD). Ultrasensitive next-generation sequencing was used to assess colonies comprising as few…",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "9b02a70297",
-      "title": "The Immunological Landscape of Colorectal Precancers: A Systematic Review",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/609/789614/The-Immunological-Landscape-of-Colorectal",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "Gabriel A. del Carmen, Gregory Deeb, Nan Deng, Krishna M. Sinha, Marco Matejcic, Eduardo Vilar, Stephanie L. Schmit",
-      "summary": "Abstract Colorectal cancer develops predominantly through the adenoma-to-carcinoma sequence, with immunologic processes playing a central yet incompletely understood role in this progression. A systematic review was conducted of published academic literature using the MEDLINE, Embase, and Cochrane Library databases to…",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "854f5035a3",
-      "title": "Optimization of RNA Sequencing Workflow in Brush Swabs of Oral Squamous Cell Carcinoma",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/623/789613/Optimization-of-RNA-Sequencing-Workflow-in-Brush",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "Bac An Luong, Minh Phuong Dong, Duc-Minh Nguyen-Le, Michele Arambula, Kesava Asam, Carissa M. Thomas, Nicholas F. Callahan, Paul C. Walker, Khanh K. Nguyen, Yan Chen Wongworawat…",
-      "summary": "Abstract Oral squamous cell carcinoma (OSCC) is associated with poor survival due to challenges with timely diagnosis and surveillance. Noninvasive biopsy methods, such as brush swab biopsy, have emerged as a promising approach with several clinical advantages over surgical biopsies, which may help overcome challenges…",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "8ee22c4582",
-      "title": "Editors’ Selections from Relevant Scientific Publications",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/607/789612/Editors-Selections-from-Relevant-Scientific",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "dda1aab73a",
-      "title": "Lung Cancer Screening Uptake in Patients with Rheumatoid Arthritis in Community Settings",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/645/789611/Lung-Cancer-Screening-Uptake-in-Patients-with",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "Maria A. Lopez-Olivo, Zhigang Duan, Huifang Lu, Robert J. Volk, Edwin J. Ostrin, Ying Xu, Sharon Giordano, Hui Zhao",
-      "summary": "Abstract Individuals with rheumatoid arthritis (RA), particularly those with a history of smoking, are at increased risk for lung cancer. However, real-world data on the use of low-dose computed tomography (LDCT) screening for lung cancer in this population are lacking. Therefore, we assessed the rates, trends, and…",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "0618909a8c",
-      "title": "Editor’s Note: Synergistic Growth Inhibition of Squamous Cell Carcinoma of the Head and Neck by Erlotinib and Epigallocatechin-3-Gallate: The Role of p53-Dependent Inhibition of Nuclear Factor-κB",
-      "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/11/655/789610/Editor-s-Note-Synergistic-Growth-Inhibition-of",
-      "journal": "Cancer Immunology Research",
-      "category": "Original Article",
-      "authors": "A.R.M. Ruhul Amin, Fadlo R. Khuri, Zhuo (Georgia) Chen, Dong M. Shin",
-      "summary": "The editors are publishing this note to alert readers to issues in this article ( 1 ). Figures 3B, 4C, 5B, and 5C appear to share the same Actin row, despite that Fig. 3B was from a separate experiment and samples in Fig. 5B were in a different loading order than those in Figs. 4C and 5C.",
       "date": "2026-11-02T00:00:00Z",
       "date_display": "2 Nov 2026"
     },
@@ -1320,6 +1155,171 @@
       "summary": "PD-L1 is generally considered to suppress immune responses. However, Akama-Garren et al. reveal an immunogenic role for PD-L1 in germinal centers. Expressed on B cell zone reticular cells, including follicular dendritic cells, PD-L1 promotes humoral immunity by restraining a subset of T follicular helper cells that…",
       "date": "2026-10-28T00:00:00Z",
       "date_display": "28 Oct 2026"
+    },
+    {
+      "id": "cf6ec69f67",
+      "title": "T cell cross-priming by PD-L1+ type 1 conventional dendritic cells mediates the antitumor efficacy of a PD-L1×4-1BB bispecific antibody",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00428-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Carlos Luri-Rey, Inmaculada Rodríguez, Saioa Arrieta-Aranzueque, David Ruiz Guillamón, Enric Vercher, Nekane Soria, Paula Molero-Glez, Raquel Cuesta, Gabriel Gomis, Arantza…",
+      "summary": "Bispecific PD-L1×4-1BB antibodies under clinical development enhance antitumor T cell responses. Luri-Rey et al. find that the efficacy of PD-L1×4-1BB antibodies relies on PD-L1-expressing type 1 conventional dendritic cells, which integrate antigen cross-presentation, IL-12, and 4-1BB costimulation to promote…",
+      "date": "2026-10-28T00:00:00Z",
+      "date_display": "28 Oct 2026"
+    },
+    {
+      "id": "9120afa196",
+      "title": "Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00439-0?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Taisuke Kondo, Makoto Ando, Josquin Moraly, Justyn DuSold, Abdallah Abdelmaksoud, Hannah W. Song, Lakshmi Balagopalan, Dongya Jia, Laetitia Racine, Andy D. Tran, Sooraj Achar…",
+      "summary": "Kondo, Ando, Moraly, et al. discover an association between fever burden and reduced CAR T cell response in pediatric leukemia patients and uncover a hyperthermia-induced metabolic bottleneck linking impaired arginine metabolism to translational dysfunction. Arginine restores translation and effector function, with…",
+      "date": "2026-10-28T00:00:00Z",
+      "date_display": "28 Oct 2026"
+    },
+    {
+      "id": "89fb2eccb6",
+      "title": "Antibiotics and outcomes of cancer immunotherapy: An updated meta-analysis and clinical applications",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00431-9?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Serena Porcari, Laura A. Bolte, Johannes R. Björk, Arielle Elkrief, Lisa Derosa, Margherita Ferrari, Angelo Maria Pezzullo, Andrea Severino, William Fusco, Meriem Messaoudene…",
+      "summary": "Antibiotic-induced dysbiosis is increasingly recognized as a driver of resistance to immune checkpoint inhibitors, yet its clinical impact across cancer immunotherapy has lacked a comprehensive, up-to-date assessment. Porcari et al. report an updated meta-analysis of 116 cohorts and nearly 98,000 ICI-treated patients…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "c235472a40",
+      "title": "Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00436-5?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Zexu Wei, Ranran Yu, Junnan Xu, Chenyu Tao, Aixia Zhang, Longjie Li, Xiaoshan Zhang, Jin He, Jiajun Yu, Xuhuang Xiao, Jiahui Guo, Tong Wang, Wei Gong, Yanbo Wang, Chen-Yu Zhang…",
+      "summary": "Maternal postnatal depression enriches specific microRNAs in breastmilk small extracellular vesicles. Through breastfeeding, these microRNAs are delivered to the offspring hypothalamus, where they suppress mGluR8 in neurons projecting to the hippocampus, thereby disrupting calcium activity and newborn neuron…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "072f3b609c",
+      "title": "AI-guided discovery and expansion of the human bile acid landscape",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00437-7?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Tianbiao Yang, Changliang Yao, Junliang Kuang, Lu Wang, Aihua Zhao, Dan Zheng, Yuanyuan Chen, Lu Liu, Qingpeng Zhang, Tianlu Chen, Ke Lan, Zhanguo Wang, Jeremy K. Nicholson…",
+      "summary": "Yang et al. develop MetLLM, a transformer-based model that learns bile acid structural modification patterns, and MetSpace, an AI-guided chemical-space resource of 3,900 prioritized candidates. Integrated with LC-HRMS/MS, this framework expands bile acid discovery in human feces and identifies MS2141, which modulates…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "04da728df0",
+      "title": "Finding MES: A hidden cell state in neuroblastoma",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00434-4?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Madeline N. Hayes, Meredith S. Irwin",
+      "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in…",
+      "date": "2026-10-26T00:00:00Z",
+      "date_display": "26 Oct 2026"
+    },
+    {
+      "id": "e30f2ce1b5",
+      "title": "The neoantigen quality model: Is closer to self more non-self?",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00432-0?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Vinod P. Balachandran, Zachary Sethna, Benjamin D. Greenbaum",
+      "summary": "T cells recognize antigens from pathogens and transformed cells. Yet what antigen is “ideal”? We propose a theoretical framework in which recognition is governed by T cell selection maximized near, not far from, self. Genomic errors generate antigens closer to self that paradoxically overlap with pathogen antigens and…",
+      "date": "2026-10-22T00:00:00Z",
+      "date_display": "22 Oct 2026"
+    },
+    {
+      "id": "c72f2b5655",
+      "title": "How far are we from multi-omics states to therapeutic targets in microsatellite-stable colorectal cancer?",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00398-3?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Yan-Xing Chen, Jiaying Chen, Feng Wang",
+      "summary": "In this issue of Cancer Cell, Sadanandam et al. integrate multi-omics profiling of microsatellite-stable colorectal cancer with patient-derived models, identifying focal adhesion kinase and phosphoinositide-dependent kinase 1 as promising therapeutic targets. The study advances multi-omics discoveries toward…",
+      "date": "2026-10-22T00:00:00Z",
+      "date_display": "22 Oct 2026"
+    },
+    {
+      "id": "ecf3f865ba",
+      "title": "Lung neuroendocrine cancer induces immunosuppressive macrophages via serotonin to drive resistance to the T cell engager tarlatamab",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00435-6?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Kotaro Nomura, Tomoyo Fukami, Shinichiro Kato, Shunya Tanaka, Akito Fukuda, Yuki Koike, Masaki Kondo, Kazuhiro Kumagai, Takuma Irie, Genki Okumura, Tetsuro Taki, Shingo Sakashita…",
+      "summary": "Nomura et al. identify a neuroimmune mechanism of resistance to DLL3 × CD3-directed T cell engager and ICB therapy in SCLCs and LCNECs. They show that tumor-derived serotonin programs immunosuppressive macrophages through HTR7 signaling, dampening antitumor T cell responses and limiting immunotherapy efficacy, while…",
+      "date": "2026-10-22T00:00:00Z",
+      "date_display": "22 Oct 2026"
+    },
+    {
+      "id": "51a21130ba",
+      "title": "Multiomic characterization of microsatellite-stable colorectal cancer reveals distinct biology and targetable vulnerabilities",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00433-2?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Anguraj Sadanandam, Alice C. O’Farrell, Ian S. Miller, P.S. Hari, Adrian Lärkeryd, Tom Venken, Ingrid Arijs, Eugenia R. Zanella, Francesca Cottino, Marika Pinnelli, Valentina…",
+      "summary": "Sadanandam et al. integrate multiomic, single-cell, and clinical data from ∼2,000 CRC tumors (∼4,500 multiomic profiles including 195,246 cells/nuclei) to define microsatellite stable (MSS) CRC complexity. Analyses identify replication stress, right-sidedness, glutaminolysis, and MYC-E2F-associated epigenetic programs…",
+      "date": "2026-10-22T00:00:00Z",
+      "date_display": "22 Oct 2026"
+    },
+    {
+      "id": "b9cec9e334",
+      "title": "Mechanisms of Progression of Myeloid Preleukemia to Transformed Myeloid Leukemia in Children with Down Syndrome",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00474-5?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Maurice Labuhn, Kelly Perkins, Sören Matzk, Leila Varghese, Catherine Garnett, Elli Papaemmanuil, Marlen Metzner, Alison Kennedy, Vyacheslav Amstislavskiy, Thomas Risch, Raj…",
+      "summary": "Cancer Cell 36, 123–138.e1–e10; August 12, 2019",
+      "date": "2026-10-19T00:00:00Z",
+      "date_display": "19 Oct 2026"
+    },
+    {
+      "id": "731e541b69",
+      "title": "Embracing macrophage complexity for research and translation",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00390-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Florent Ginhoux, Kevin Mulder, Sebastian Arcila-Barrera, Ido Amit",
+      "summary": "Ginhoux, Mulder, Arcila-Barrera, and Amit argue that macrophage identity is best understood not as a set of discrete subsets or a binary M1/M2 axis but as combinations of modular gene programs. They propose an extensible, program-based classification of macrophage states and discuss how it reframes macrophage-directed…",
+      "date": "2026-10-16T00:00:00Z",
+      "date_display": "16 Oct 2026"
+    },
+    {
+      "id": "c718cd118b",
+      "title": "One structural class, one treatment? Firmonertinib in PACC-mutant NSCLC",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00359-4?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Derek De-Rui Huang, James Chih-Hsin Yang",
+      "summary": "EGFR PACC-mutant non-small cell lung cancer (NSCLC) has limited treatment options. In this issue of Cancer Cell, Le et al. report preclinical profiles and promising systemic and intracranial efficacy of the broad-spectrum CNS-penetrant tyrosine kinase inhibitor firmonertinib in PACC-mutant NSCLC, supporting its…",
+      "date": "2026-10-16T00:00:00Z",
+      "date_display": "16 Oct 2026"
+    },
+    {
+      "id": "408a10e2c7",
+      "title": "Firmonertinib in advanced non-small cell lung cancer with epidermal growth factor receptor P-loop and αC-helix compressing mutations",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00430-7?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Xiuning Le, Jie Wang, Yan Yu, Yanqiu Zhao, David Planchard, Bo Gao, Alexander Spira, Jingling Liu, Xingya Li, Shirish Gadgeel, Natasha Leighl, Junqiang Zhang, Hidetoshi Hayashi…",
+      "summary": "Le et al. show that the small molecule TKI firmonertinib has a unique structure to inhibit EGFR PACC mutations in non-small cell lung cancer. In the phase 1b FURTHER trial, patients had robust and durable responses to firmonertinib with tolerable side effects. These findings support advancing to a large, randomized…",
+      "date": "2026-10-16T00:00:00Z",
+      "date_display": "16 Oct 2026"
+    },
+    {
+      "id": "4a62448efd",
+      "title": "Dan Kastner (1951–2026)",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00394-8?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "John J. O’Shea, Lindsey A. Criswell",
+      "summary": "Daniel L. Kastner, physician-scientist, geneticist, mentor, and scientific leader, transformed our understanding of human inflammatory disease. His death is a profound loss not only to the immunology community but also to the numerous patients and families whose illnesses he elucidated—and for whom, in many cases, he…",
+      "date": "2026-10-15T00:00:00Z",
+      "date_display": "15 Oct 2026"
     }
   ]
 }
