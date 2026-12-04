@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-03T05:47:06Z",
+  "updated": "2026-12-04T06:29:22Z",
   "papers": [
+    {
+      "id": "f1f961dcd1",
+      "title": "TRAP-educated fibroblasts drive immune exclusion through C3a",
+      "link": "https://www.nature.com/articles/s41423-026-01496-7",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Jinwoo Gil, Munki Yoo, SangJoon Lee",
+      "summary": "Cellular & Molecular Immunology, Published online: 04 December 2026; doi:10.1038/s41423-026-01496-7 TRAP-educated fibroblasts drive immune exclusion through C3a",
+      "date": "2026-12-04T00:00:00Z",
+      "date_display": "4 Dec 2026"
+    },
+    {
+      "id": "367d173a7c",
+      "title": "Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation",
+      "link": "https://www.nature.com/articles/s43018-026-01292-2",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Mohammad A. Siddiqui, Anne Mette A. Rømer, Vignesh Ramesh, Mert Demirdizen, Luisa Pinna, Odd L. Gammelgaard, Sarah S. Møller, Lærke B. Guldborg, Adriana M. Turtos, Jenny Kim Tran…",
+      "summary": "Nature Cancer, Published online: 03 December 2026; doi:10.1038/s43018-026-01292-2 Ceppi and colleagues report that tumor cells acquire thymidylate from malignant and nonmalignant neighboring cells through gap junctions, allowing cells unable to generate the DNA synthesis precursor to survive within the tumor…",
+      "date": "2026-12-03T00:00:00Z",
+      "date_display": "3 Dec 2026"
+    },
+    {
+      "id": "1c552f8824",
+      "title": "Nerve Proximity and High Endothelial Venules Mark Tertiary Lymphoid Structure Niches Associated with Survival in Advanced Pancreatic Cancer: An Autopsy Study",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2796/790327/Nerve-Proximity-and-High-Endothelial-Venules-Mark",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Hedda Jacobsen, Maja Svensson, Oscar Briem, Sophie Lehn, Sofie Olsson Hau, Kristian Pietras, Karin Leandersson, Karin Jirström",
+      "summary": "Abstract Tertiary lymphoid structures (TLS) are generally associated with favorable outcomes in treatment-naïve pancreatic cancer, but their relevance in advanced disease remains unclear. In this study, we investigated TLS prevalence and histologic features in advanced pancreatic/periampullary cancer in a research…",
+      "date": "2026-12-03T00:00:00Z",
+      "date_display": "3 Dec 2026"
+    },
     {
       "id": "2ee8216b81",
       "title": "CDK12 regulates protein translation independent of kinase activity and its degradation sensitizes colorectal cancer to mTOR inhibition",
@@ -62,7 +95,7 @@
       "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/701/790065/SGLT2-Mediated-Glucose-Uptake-Defines-Early",
       "journal": "Cancer Immunology Research",
       "category": "Original Article",
-      "authors": "",
+      "authors": "Katherine A. Ortmeyer, Kelly Anne McGovern, Lydia Chen, Kevin Guo, Jeffrey Huang, Michael Brown, Ryan Krouse, Jake Mlakar, Paul Zhang, Sunil Singhal",
       "summary": "Abstract The metabolic reprogramming taking place during early lung adenocarcinoma progression remains poorly understood. Although early-stage lung adenocarcinoma frequently demonstrates low 2[ 18 F]fluoro-2-deoxy-D-glucose ( 18 FDG) uptake on positron emission tomography (PET), it is unclear whether this reflects…",
       "date": "2026-12-02T00:00:00Z",
       "date_display": "2 Dec 2026"
@@ -73,7 +106,7 @@
       "link": "https://aacrjournals.org/cancerpreventionresearch/article/19/12/675/790064/Long-term-Endoscopic-Surveillance-in-Hereditary",
       "journal": "Cancer Immunology Research",
       "category": "Original Article",
-      "authors": "",
+      "authors": "Muhan Li, Danielle Lynch, Tanushka Dewan, Kajal Patel, Devanshi Patel, Daniel C. Chung",
       "summary": "Abstract Hereditary diffuse gastric cancer (HDGC) syndrome arises from a germline variant in CDH1 and is characterized by a high risk of gastric signet-ring cell carcinoma (SRCC). Total gastrectomy is the most definitive strategy for cancer risk reduction but carries high morbidity. Endoscopic surveillance is an…",
       "date": "2026-12-02T00:00:00Z",
       "date_display": "2 Dec 2026"
@@ -172,7 +205,7 @@
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2776/790283/TRPM4-Promotes-ErSO-Mediated-Oncosis-like-Cell",
       "journal": "Cancer Research",
       "category": "Original Article",
-      "authors": "",
+      "authors": "Yuka Hoshi-Kadonosawa, Daiki Taniyama, William C. Reinhold, Naoko Takebe, Yves Pommier",
       "summary": "Abstract Advanced and treatment-refractory prostate cancer remains a major clinical challenge and requires new therapeutic strategies. The calcium-activated monovalent cation channel transient receptor potential melastatin-4 (TRPM4) regulates cell volume and has been implicated in cancer progression. TRPM4 was…",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
@@ -185,6 +218,28 @@
       "category": "Review Article",
       "authors": "Daniela Senft",
       "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "2c86b524a5",
+      "title": "Advisory Board and Contents",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00248-5?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "87732ad187",
+      "title": "Subscription and Copyright Information",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00251-5?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
     },
@@ -453,17 +508,6 @@
       "date_display": "24 Nov 2026"
     },
     {
-      "id": "ec62c6095b",
-      "title": "Lactate-induced PRDX1 lactylation increases the number of IgA plasma cells to confer exercise-mimicking protection against IBD",
-      "link": "https://www.nature.com/articles/s41423-026-01484-x",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Yun Xing, Pengyuan Zhao, Huankai Shou, Yifan Guo, Zhiqiang Wang, Jingbo Qie, Baichao Yu, Zhou Lu, Yuchen Zhang, Peng Chen, Yawei Wang, Mengxia Jiao, Kameina Zhuma, Zihe Pan, Luman…",
-      "summary": "Cellular & Molecular Immunology, Published online: 24 November 2026; doi:10.1038/s41423-026-01484-x Lactate-induced PRDX1 lactylation increases the number of IgA plasma cells to confer exercise-mimicking protection against IBD",
-      "date": "2026-11-24T00:00:00Z",
-      "date_display": "24 Nov 2026"
-    },
-    {
       "id": "821c6bde1d",
       "title": "Diverse humoral responses along the lymphatic chain",
       "link": "https://www.nature.com/articles/s41577-026-01382-3",
@@ -638,17 +682,6 @@
       "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01639-0 The histone demethylase KDM6B controls the fate of LYVE1+ perivascular adipose tissue macrophages during diet-induced adipose tissue expansion, thereby limiting inflammation and sustaining appropriate adipogenesis.",
       "date": "2026-11-19T00:00:00Z",
       "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "8b6d1a3cf1",
-      "title": "Publisher Correction: Reframing cancer therapy through tumor plasticity",
-      "link": "https://www.nature.com/articles/s43018-026-01312-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Akansha M. Shah, Bryan P. Marsh, Frederic J. de Sauvage",
-      "summary": "Nature Cancer, Published online: 18 November 2026; doi:10.1038/s43018-026-01312-1 Publisher Correction: Reframing cancer therapy through tumor plasticity",
-      "date": "2026-11-18T00:00:00Z",
-      "date_display": "18 Nov 2026"
     },
     {
       "id": "872272ee5a",
@@ -1003,6 +1036,17 @@
       "date_display": "3 Nov 2026"
     },
     {
+      "id": "4b4290190b",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00240-0?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
+      "date": "2026-11-03T00:00:00Z",
+      "date_display": "3 Nov 2026"
+    },
+    {
       "id": "d436612309",
       "title": "Diabetic retinopathy is a ceramidopathy reversible by anti-ceramide immunotherapy",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00448-1?rss=yes",
@@ -1058,28 +1102,6 @@
       "date_display": "1 Nov 2026"
     },
     {
-      "id": "fd59efd652",
-      "title": "Advisory Board and Contents",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00219-9?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
-    },
-    {
-      "id": "013edede8b",
-      "title": "Subscription and Copyright Information",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00222-9?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
-    },
-    {
       "id": "5324ee9788",
       "title": "Mitochondrial DNA abundance is a determinant of immunogenic cell death in cancer",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00429-2?rss=yes",
@@ -1087,6 +1109,17 @@
       "category": "Original Article",
       "authors": "Kosuke Tanaka, Yasuki Adachi, Takuma Irie, Tomoko Yamamori-Morita, Kazuhiro Kumagai, Takuya Owari, Genki Okumura, Yoshihisa Kobayashi, Hideaki Bando, Yuichiro Tsukada, Shogo…",
       "summary": "Mitochondrial stress can trigger either immunogenic or apoptotic cell death. Tanaka et al. find that mitochondrial DNA abundance, shaped by oncogenic KRAS signaling and mitophagy, determines the immunological outcome of mitochondrial outer membrane permeabilization, providing a mechanistic basis for targeting…",
+      "date": "2026-10-30T00:00:00Z",
+      "date_display": "30 Oct 2026"
+    },
+    {
+      "id": "3acc98eb5e",
+      "title": "Ultrastructure of multiciliated cell basal bodies revealed by expansion microscopy",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00207-2?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "M.H. Laporte",
+      "summary": "van Grinsven et al. combine tenfold expansion microscopy with a volumetric fluorescence averaging tool to map the human airway basal body at nanoscale resolution. They resolve the 3D organization of more than 20 proteins and assess the function of a subset of proteins in the organization of the apical microtubule…",
       "date": "2026-10-30T00:00:00Z",
       "date_display": "30 Oct 2026"
     },
@@ -1179,6 +1212,17 @@
       "date_display": "28 Oct 2026"
     },
     {
+      "id": "8ef5786264",
+      "title": "Emerging roles of microtubules in directional cardiomyocyte remodeling",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00210-2?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Emily A. Scarborough, Keita Uchida, Benjamin L. Prosser",
+      "summary": "Past research has long hinted at a connection between microtubules and the growth of the heart. Here, we highlight a new role for microtubules in directing cardiomyocyte hypertrophy by altering protein translation and intercellular adhesion and discuss how these findings illuminate open questions in cardiac remodeling.",
+      "date": "2026-10-28T00:00:00Z",
+      "date_display": "28 Oct 2026"
+    },
+    {
       "id": "89fb2eccb6",
       "title": "Antibiotics and outcomes of cancer immunotherapy: An updated meta-analysis and clinical applications",
       "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00431-9?rss=yes",
@@ -1267,59 +1311,15 @@
       "date_display": "22 Oct 2026"
     },
     {
-      "id": "b9cec9e334",
-      "title": "Mechanisms of Progression of Myeloid Preleukemia to Transformed Myeloid Leukemia in Children with Down Syndrome",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00474-5?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Maurice Labuhn, Kelly Perkins, Sören Matzk, Leila Varghese, Catherine Garnett, Elli Papaemmanuil, Marlen Metzner, Alison Kennedy, Vyacheslav Amstislavskiy, Thomas Risch, Raj…",
-      "summary": "Cancer Cell 36, 123–138.e1–e10; August 12, 2019",
-      "date": "2026-10-19T00:00:00Z",
-      "date_display": "19 Oct 2026"
-    },
-    {
-      "id": "731e541b69",
-      "title": "Embracing macrophage complexity for research and translation",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00390-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Florent Ginhoux, Kevin Mulder, Sebastian Arcila-Barrera, Ido Amit",
-      "summary": "Ginhoux, Mulder, Arcila-Barrera, and Amit argue that macrophage identity is best understood not as a set of discrete subsets or a binary M1/M2 axis but as combinations of modular gene programs. They propose an extensible, program-based classification of macrophage states and discuss how it reframes macrophage-directed…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "c718cd118b",
-      "title": "One structural class, one treatment? Firmonertinib in PACC-mutant NSCLC",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00359-4?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Derek De-Rui Huang, James Chih-Hsin Yang",
-      "summary": "EGFR PACC-mutant non-small cell lung cancer (NSCLC) has limited treatment options. In this issue of Cancer Cell, Le et al. report preclinical profiles and promising systemic and intracranial efficacy of the broad-spectrum CNS-penetrant tyrosine kinase inhibitor firmonertinib in PACC-mutant NSCLC, supporting its…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "408a10e2c7",
-      "title": "Firmonertinib in advanced non-small cell lung cancer with epidermal growth factor receptor P-loop and αC-helix compressing mutations",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00430-7?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Xiuning Le, Jie Wang, Yan Yu, Yanqiu Zhao, David Planchard, Bo Gao, Alexander Spira, Jingling Liu, Xingya Li, Shirish Gadgeel, Natasha Leighl, Junqiang Zhang, Hidetoshi Hayashi…",
-      "summary": "Le et al. show that the small molecule TKI firmonertinib has a unique structure to inhibit EGFR PACC mutations in non-small cell lung cancer. In the phase 1b FURTHER trial, patients had robust and durable responses to firmonertinib with tolerable side effects. These findings support advancing to a large, randomized…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "4a62448efd",
-      "title": "Dan Kastner (1951–2026)",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00394-8?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "John J. O’Shea, Lindsey A. Criswell",
-      "summary": "Daniel L. Kastner, physician-scientist, geneticist, mentor, and scientific leader, transformed our understanding of human inflammatory disease. His death is a profound loss not only to the immunology community but also to the numerous patients and families whose illnesses he elucidated—and for whom, in many cases, he…",
-      "date": "2026-10-15T00:00:00Z",
-      "date_display": "15 Oct 2026"
+      "id": "6c46c11ab3",
+      "title": "Lipid droplet targeting at single-molecule resolution",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00209-6?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Veijo T. Salo, Elina Ikonen",
+      "summary": "Lipid droplet proteins can move from the endoplasmic reticulum to droplets through persistent membrane connections. A new single-molecule study reveals that accumulation is not only about access: protein sequence features tune residence on the droplet surface, revealing how confined mobility can lead to accumulation…",
+      "date": "2026-10-21T00:00:00Z",
+      "date_display": "21 Oct 2026"
     }
   ]
 }
