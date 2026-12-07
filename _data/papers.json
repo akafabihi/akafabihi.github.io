@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-06T14:48:09Z",
+  "updated": "2026-12-07T17:44:47Z",
   "papers": [
+    {
+      "id": "d303e775f0",
+      "title": "Fibroblast-driven PDAC metabolism",
+      "link": "https://www.nature.com/articles/s43018-026-01295-z",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Kamiya Mehla, Pankaj Kumar Singh",
+      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01295-z Nutrient scavenging supports cancer cell survival across diverse microenvironments, yet nutrient acquisition mechanisms remain unknown. A study shows that cancer-associated fibroblasts transfer membrane lipids to tumor cells via…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "66dddb5c76",
+      "title": "Predicting ADC response beyond target expression",
+      "link": "https://www.nature.com/articles/s43018-026-01250-y",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Macarena Román Alonso, Joaquín Arribas",
+      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01250-y With the rapid clinical development of antibody–drug conjugates (ADCs), there is increasing demand for response biomarkers. A study now identifies mutant NF1 as a predictive biomarker of sensitivity to the payload of a tubulin…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "ce10472283",
+      "title": "Tertiary lymphoid structures require immune functionality for immunotherapy benefit",
+      "link": "https://www.nature.com/articles/s43018-026-01274-4",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01274-4 Mature tertiary lymphoid structures (TLSs) are linked to improved responses to immune checkpoint blockade, but not all TLS-positive tumors benefit. Data from the REGOMUNE phase 2 trial show that responses to regorafenib plus avelumab…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "c2a6c49e7e",
+      "title": "NF1 modulates microtubule repair and sensitivity to antibody–drug conjugates",
+      "link": "https://www.nature.com/articles/s43018-026-01233-z",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Bruno Duso, Eleonora Messuti, Alessia Castiglioni, Giulia Tini, Emanuele Bonetti, Gianmaria Frigè, Giuseppe Ciossani, Silvia Monzani, Ambra Dondi, Chiara Soriani, Daria…",
+      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01233-z Mazzarella and colleagues demonstrate that NF1 is a microtubule-associated protein and its loss can sensitize cancer cells to the antibody–drug conjugate T-DM1 through a RAS-independent function.",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "25b9f93ff8",
+      "title": "Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases",
+      "link": "https://www.nature.com/articles/s43018-026-01293-1",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Lutz Menzel, Benjamin Wolf, Timothy P. Padera",
+      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01293-1 In this Review, Padera and colleagues provide an overview of tumor-draining lymph nodes as sites at the interface between anticancer immune responses and metastatic cancer dissemination, discussing related clinical implications in the…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "23739cbab7",
+      "title": "Author Correction: A subset of dopamine receptor-expressing neurons in the nucleus accumbens controls feeding and energy homeostasis",
+      "link": "https://www.nature.com/articles/s42255-026-01689-4",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Yiqiong Liu, Ying Wang, Zheng-dong Zhao, Guoguang Xie, Chao Zhang, Renchao Chen, Yi Zhang",
+      "summary": "Nature Metabolism, Published online: 07 December 2026; doi:10.1038/s42255-026-01689-4 Author Correction: A subset of dopamine receptor-expressing neurons in the nucleus accumbens controls feeding and energy homeostasis",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
     {
       "id": "8465f51d3c",
       "title": "IL-12-Fc differentiates tumor-associated stemlike CD8 T cells to boost effector and reverse exhaustion programs",
@@ -321,28 +387,6 @@
       "date_display": "1 Dec 2026"
     },
     {
-      "id": "a57e692fc9",
-      "title": "Highlights from ESMO Congress 2026",
-      "link": "https://www.nature.com/articles/s43018-026-01298-w",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Vincenzo Giacco",
-      "summary": "Nature Cancer, Published online: 30 November 2026; doi:10.1038/s43018-026-01298-w The ESMO Congress 2026, held in Madrid from 23 to 27 October, brought together approximately 40,000 oncology professionals and featured more than 4,000 abstracts across 250 scientific sessions. During the opening session, Fabrice André…",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
-      "id": "fd0c696450",
-      "title": "Lipocalin 2 + mast cells in lymph nodes promote tumor metastasis through mitochondrial peptide MOTS-c-induced TFCP2L1 activation",
-      "link": "https://www.nature.com/articles/s43018-026-01278-0",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Faya Liang, Lin Wang, Qidong Xia, Jianhui Jiang, Aiwei Bi, Xiaoqing Yan, Ziqi Huang, Taolang Li, Xinxin Zhong, Yeqing Liu, Ping Han, Pan Song, Yubo Zhang, Xiue Cai, Chunping Wei…",
-      "summary": "Nature Cancer, Published online: 30 November 2026; doi:10.1038/s43018-026-01278-0 Liang et al. show that mast cells interact with metastatic cells upon their arrival in the lymph nodes, supporting tumor dissemination through a lipocalin 2-mediated increase in MOTS-c that activates the stemness-related factor TFCP2L1…",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
       "id": "2f6d0f7e06",
       "title": "IgA: guardian of both the microbiota and the epithelium",
       "link": "https://www.nature.com/articles/s41577-026-01381-4",
@@ -385,28 +429,6 @@
       "summary": "Cellular & Molecular Immunology, Published online: 29 November 2026; doi:10.1038/s41423-026-01498-5 Targeting Interleukin-10 as a novel tumor microenvironment antigen for cancer immunotherapy",
       "date": "2026-11-29T00:00:00Z",
       "date_display": "29 Nov 2026"
-    },
-    {
-      "id": "d0c9ddee6f",
-      "title": "Immunotherapy response in TLS-positive solid tumors treated with regorafenib plus avelumab: the prospective, multicenter, open-label, phase 2 REGOMUNE trial",
-      "link": "https://www.nature.com/articles/s43018-026-01275-3",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Sophie Cousin, Jean-Philippe Guegan, Simon Haefliger, Carine Bellera, Jean-Philippe Metges, Antoine Adenis, Rastilav Bahleda, Philippe Cassier, Fanny Bouteiller, Xavier Buy, Jean…",
-      "summary": "Nature Cancer, Published online: 27 November 2026; doi:10.1038/s43018-026-01275-3 In this REGOMUNE phase 2 trial, Italiano and colleagues evaluated the efficacy of avelumab in combination with regorafenib in patients with advanced solid tumors exhibiting TLSs.",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
-      "id": "729239c67a",
-      "title": "First-in-human results of NKT2152 monotherapy, an oral HIF-2α inhibitor, in advanced clear cell renal cell carcinoma: an open-label, multicenter, phase 1/2 study",
-      "link": "https://www.nature.com/articles/s43018-026-01282-4",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Toni K. Choueiri, Wenxin Xu, Pavlos Msaouel, Theodore Logan, Evan Hall, Ralph Hauke, Mehmet A. Bilen, Yousef Zakharia, Gerald Falchook, Michael Gordon, Brian Shuch, Christopher W…",
-      "summary": "Nature Cancer, Published online: 27 November 2026; doi:10.1038/s43018-026-01282-4 In this study, Choueiri et al. evaluated NKT2152 in a first-in-human phase 1/2 trial in advanced clear cell renal cell carcinoma, assessing safety, pharmacokinetics and preliminary antitumor activity while identifying optimal dosing…",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
     },
     {
       "id": "025a50072f",
@@ -640,17 +662,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "85b6a55903",
-      "title": "Bridging morphology and molecular data for foundation models in oncology",
-      "link": "https://www.nature.com/articles/s43018-025-01092-0",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Eric Deutsch, Roger Sun",
-      "summary": "Nature Cancer, Published online: 20 November 2026; doi:10.1038/s43018-025-01092-0 Foundation models are reshaping computational pathology. A study introduces THREADS, a multimodal system trained to align histology with molecular data, demonstrating that morphology and genomics are inseparable dimensions of cancer and…",
-      "date": "2026-11-20T00:00:00Z",
-      "date_display": "20 Nov 2026"
-    },
-    {
       "id": "0375cafc11",
       "title": "Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
       "link": "https://www.nature.com/articles/s42255-026-01678-7",
@@ -669,17 +680,6 @@
       "category": "Original Article",
       "authors": "Elizabeth Laura Lansbury, Camilla Schéele",
       "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01644-3 Adipose macrophages are usually viewed as mediators of inflammation. Aznar et al. show that the demethylase KDM6B keeps perivascular macrophages in a substate that supplies adipose progenitors with BMP2, which promotes adipogenesis…",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "f48ad3424e",
-      "title": "Metabolism at the centre of female reproductive health",
-      "link": "https://www.nature.com/articles/s42255-026-01668-9",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01668-9 Long overlooked despite its profound effect on global health, women’s reproductive health is increasingly being viewed through a metabolic lens. This timely shift motivates our new collection, ‘Metabolic determinants of female…",
       "date": "2026-11-19T00:00:00Z",
       "date_display": "19 Nov 2026"
     },
