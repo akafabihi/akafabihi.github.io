@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-07T17:44:47Z",
+  "updated": "2026-12-08T17:20:36Z",
   "papers": [
+    {
+      "id": "cc2f7b4ddd",
+      "title": "Bispecific antibody targeted treatment in multiple myeloma",
+      "link": "https://www.nature.com/articles/s43018-026-01303-2",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Vincenzo Giacco",
+      "summary": "Nature Cancer, Published online: 08 December 2026; doi:10.1038/s43018-026-01303-2 Bispecific antibody targeted treatment in multiple myeloma",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "93c0194fa4",
+      "title": "Retraction Note: Characterization of cis-regulatory elements and functional variants in colorectal cancer using epigenomics and CRISPRi screenings",
+      "link": "https://www.nature.com/articles/s43018-026-01317-w",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Zequn Lu, Can Chen, Heng Zhang, Bin Li, Yizhuo Liu, Jiayi Guo, Runying Xu, Ke Shi, Qianying Ma, Ming Zhang, Yimin Cai, Jinyu Huang, Hui Geng, Linyun Fan, Caibo Ning, Yanmin Li…",
+      "summary": "Nature Cancer, Published online: 08 December 2026; doi:10.1038/s43018-026-01317-w Retraction Note: Characterization of cis-regulatory elements and functional variants in colorectal cancer using epigenomics and CRISPRi screenings",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "86fdb33752",
+      "title": "Advancing immunology from discovery to health across Asia-Oceania: Joint meeting of FIMSA and ASI in Brisbane",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00478-4?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Di Yu, Ian H. Frazer",
+      "summary": "Twenty years after Gardasil, the lesson is larger than one vaccine. Immunology can change the natural history of human disease when fundamental discovery, technology, clinical medicine, public health, and scientific communities are connected. Asia-Oceania has already provided discoveries that have helped build modern…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "b8310dd52f",
+      "title": "AIRE counts in plasma cells",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00475-9?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Yael Goldfarb, Jakub Abramson",
+      "summary": "AIRE is the master regulator of central tolerance, but less is known about its whereabouts and function outside the thymus. In this issue of Immunity, Sayed et al. identify natural IgM+ antibody-secreting cells as a major extrathymic AIRE-expressing population and reveal an unexpected role for AIRE in restraining the…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "e0c519617e",
+      "title": "Know thyself: Retroelements tune skin immunity",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00479-6?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Maria V. Pires, Carlos M. Minutti",
+      "summary": "Homeostatic immunity, which preserves tissue integrity, arises from subclinical environmental challenges. In this issue of Immunity, Wells et al. show that skin stress elicits Langerhans cell-dependent CD8+ tissue-resident T cells, including retroelement-specific clones, that promote tissue repair but can also…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "15ecb2eb4e",
+      "title": "Neurons hold a grudge against allergens",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00480-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Sami Sbei, Qin Liu",
+      "summary": "After initial allergen exposure, the immune system is sensitized, mounting a stronger response upon re-exposure. In this issue of Immunity, Zhu et al. reveal that protease allergens induce a sustained, mTORC1-dependent metabolic priming in sensory neurons, establishing a neuroimmune memory that amplifies subsequent…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "5a99c60cf7",
+      "title": "Granzyme profiles predict pathological immune aging",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00474-7?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Enrico Lugli, Augusto Bleve",
+      "summary": "Immune aging varies widely between individuals, making it difficult to resolve generalizable features defining poor health. In this issue of Immunity, Terekhova et al. integrate eight transcriptomics datasets to link the GZMK+/GZMB+ CD8+ T cell ratio with immune aging trajectories.",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "5e288579ea",
+      "title": "Unpacking the fibrotic code in the bone marrow",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00477-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Salma Hachfi, Mallar Bhattacharya",
+      "summary": "Bone marrow fibrosis regresses after allogeneic hematopoietic stem cell (HSC) transplantation. In this issue of Immunity, Benabid et al. examine myelofibrosis patients before and after transplantation and find that stromal reprogramming precedes scar regression and that immune rewiring is implicated early in the…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
+      "id": "4eb525fc73",
+      "title": "A Treg cell trail before lung cancer",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00473-5?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Kristen E. Pauken, Jason M. Schenkel",
+      "summary": "Premalignant lesions can regress spontaneously or progress to invasive disease. In Nature, Gamble et al. identify circulating effector regulatory T (Treg) cells clonally related to Treg cells in premalignant airways that connect blood with regulatory responses in tissue. Their findings suggest that circulating T cells…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
     {
       "id": "d303e775f0",
       "title": "Fibroblast-driven PDAC metabolism",
@@ -64,6 +163,50 @@
       "category": "Original Article",
       "authors": "Yiqiong Liu, Ying Wang, Zheng-dong Zhao, Guoguang Xie, Chao Zhang, Renchao Chen, Yi Zhang",
       "summary": "Nature Metabolism, Published online: 07 December 2026; doi:10.1038/s42255-026-01689-4 Author Correction: A subset of dopamine receptor-expressing neurons in the nucleus accumbens controls feeding and energy homeostasis",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "3938998e24",
+      "title": "Combined Immune-Related Adverse Events and Prognosis in Patients with Advanced Melanoma Treated with Immune Checkpoint Inhibitors: VigiBase and RIC-Mel Data Analysis",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2821/790359/Combined-Immune-Related-Adverse-Events-and",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Oluwafêmi Julie Marie-Josée Hessou, Charles Dolladille, Amir Khammari, Henri Montaudié, Géraldine Jeudy, Florent Grange, Eve Maubec, Ouidad Zehou, Caroline Gaudy-Marqueste…",
+      "summary": "Abstract Immune-related adverse events (irAE) induced by immune checkpoints inhibitors (ICI) should improve survival; however, the impact of multiple and severe irAEs on treatment response remains unclear. This study aimed to assess the association between irAE pairs and response in patients with melanoma. It was a…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "2bdc3991e9",
+      "title": "Publisher Correction: Recent advances in therapeutic cancer vaccines",
+      "link": "https://www.nature.com/articles/s41568-026-01013-y",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Neeha Zaidi, Elizabeth M. Jaffee, Mark Yarchoan",
+      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01013-y Publisher Correction: Recent advances in therapeutic cancer vaccines",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "9577b19fd8",
+      "title": "Decoding cancer cell states with single-cell multiomics",
+      "link": "https://www.nature.com/articles/s41568-026-01011-0",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Victoire Guéroult",
+      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01011-0 In this Tools of the Trade, Victoire Guéroult describes the development and use of OneCell CUT&Tag, a single-cell multiomic approach that integrates cell-surface marker profiling with transcriptomic and epigenomic analysis in the…",
+      "date": "2026-12-07T00:00:00Z",
+      "date_display": "7 Dec 2026"
+    },
+    {
+      "id": "f7ff26ca39",
+      "title": "Overcoming the barriers to clinical translation of engineered extracellular vesicle therapeutics in cancer",
+      "link": "https://www.nature.com/articles/s41568-026-00998-w",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Eva Rohde, David R. F. Carter, Stuart Hunt, Clarissa Gurgel, Peter Jones, Nicole C. Meisner-Kober, Nicholas J. Peake, Leonardo de Oliveira Siquara da Rocha, Pieter Vader, Oscar P…",
+      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-00998-w Engineered extracellular vesicles can deliver therapeutics, act as decoys to sequester pro-tumorigenic factors, modify the extracellular matrix and present tumour antigens to stimulate immune responses. In this Roadmap, Rohde et…",
       "date": "2026-12-07T00:00:00Z",
       "date_display": "7 Dec 2026"
     },
@@ -156,17 +299,6 @@
       "date_display": "4 Dec 2026"
     },
     {
-      "id": "367d173a7c",
-      "title": "Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation",
-      "link": "https://www.nature.com/articles/s43018-026-01292-2",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Mohammad A. Siddiqui, Anne Mette A. Rømer, Vignesh Ramesh, Mert Demirdizen, Luisa Pinna, Odd L. Gammelgaard, Sarah S. Møller, Lærke B. Guldborg, Adriana M. Turtos, Jenny Kim Tran…",
-      "summary": "Nature Cancer, Published online: 03 December 2026; doi:10.1038/s43018-026-01292-2 Ceppi and colleagues report that tumor cells acquire thymidylate from malignant and nonmalignant neighboring cells through gap junctions, allowing cells unable to generate the DNA synthesis precursor to survive within the tumor…",
-      "date": "2026-12-03T00:00:00Z",
-      "date_display": "3 Dec 2026"
-    },
-    {
       "id": "1c552f8824",
       "title": "Nerve Proximity and High Endothelial Venules Mark Tertiary Lymphoid Structure Niches Associated with Survival in Advanced Pancreatic Cancer: An Autopsy Study",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2796/790327/Nerve-Proximity-and-High-Endothelial-Venules-Mark",
@@ -176,17 +308,6 @@
       "summary": "Abstract Tertiary lymphoid structures (TLS) are generally associated with favorable outcomes in treatment-naïve pancreatic cancer, but their relevance in advanced disease remains unclear. In this study, we investigated TLS prevalence and histologic features in advanced pancreatic/periampullary cancer in a research…",
       "date": "2026-12-03T00:00:00Z",
       "date_display": "3 Dec 2026"
-    },
-    {
-      "id": "2ee8216b81",
-      "title": "CDK12 regulates protein translation independent of kinase activity and its degradation sensitizes colorectal cancer to mTOR inhibition",
-      "link": "https://www.nature.com/articles/s43018-026-01284-2",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Kailin Li, Jiawen Hu, Wenyi Zhao, Xinyi Zhou, Tian Niu, Danni Chen, Xiangxing Kong, Li Jiang, Meidan Ying, Zhan Zhou, Chengliang Zhu, Qiaojun He, Jun Li, Bo Yang, Ji Cao",
-      "summary": "Nature Cancer, Published online: 02 December 2026; doi:10.1038/s43018-026-01284-2 Li et al. identify a kinase-independent role of CDK12 regulating ribosome biogenesis via FBL and NPM1. CDK12 degradation and mTOR inhibition synergistically repress the translation of oncogenes in colorectal cancer and reduce tumor…",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
     },
     {
       "id": "cbfe473999",
@@ -310,6 +431,17 @@
       "date_display": "2 Dec 2026"
     },
     {
+      "id": "15d5840cfd",
+      "title": "Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00472-3?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Alexandria C. Wells, Verena M. Link, Djalma Souza Lima-Junior, Margery Smelkinson, Siddharth R. Krishnamurthy, Liang Chi, Elisha Segrist, Claudia A. Rivera, Ana Teijeiro, Nicolas…",
+      "summary": "T cells that reside in barrier tissues contribute to pathogen defense and shape tissue physiology. Using sterile stressors, Wells et al. examine the nature of antigens recognized by skin-resident T cells and find that endogenous retroelement-specific CD8+ T cells accumulate in the skin in a Langerhans cell-dependent…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
       "id": "257708cd83",
       "title": "AI guides metabolite discovery; evidence defines it",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00489-4?rss=yes",
@@ -361,6 +493,28 @@
       "category": "Review Article",
       "authors": "Daniela Senft",
       "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "cbe3a3fa8c",
+      "title": "Advisory Board and Contents",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00276-1?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "f36ea3e5e0",
+      "title": "Subscription & copyright page",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00279-7?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
     },
@@ -530,35 +684,24 @@
       "date_display": "25 Nov 2026"
     },
     {
-      "id": "44477641fb",
-      "title": "I like the way you MoVe",
-      "link": "https://www.nature.com/articles/s41568-026-01006-x",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Anna Dart",
-      "summary": "Nature Reviews Cancer, Published online: 25 November 2026; doi:10.1038/s41568-026-01006-x Tsering et al. identify a previously undocumented population of large extracellular vesicles (2–5 μm), which they term motile vesicles (MoVes), that are actively emitted during cancer cell migration and contain genomic DNA.",
+      "id": "48443b5089",
+      "title": "ZMYND8 acts as an epigenetic rheostat restraining TGF-β-induced Foxp3 transcription and peripheral Treg cell differentiation",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00446-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Zhen Zhao, Wenxuan Gong, Yuxuan Liu, Zixuan Fan, Yuxuan Gao, Lin Li, She Chen, Dali Han, Mo Xu",
+      "summary": "TGF-β promotes peripheral regulatory T cell differentiation, but how such commitment is restricted under suboptimal TGF-β exposure is unclear. Zhao et al. show that TGF-β recruits ZMYND8-associated co-repressors to the Foxp3 super-enhancer, establishing an epigenetic threshold that restrains excessive regulatory T…",
       "date": "2026-11-25T00:00:00Z",
       "date_display": "25 Nov 2026"
     },
     {
-      "id": "e9ee2f5762",
-      "title": "Early-onset colorectal cancer differences",
-      "link": "https://www.nature.com/articles/s41568-026-01007-w",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Anna Dart",
-      "summary": "Nature Reviews Cancer, Published online: 25 November 2026; doi:10.1038/s41568-026-01007-w Porter et al. establish a single-nucleus RNA sequencing atlas from 189 primary colorectal tumours from across 8 decades of life to begin to address the possible biological divergence between early-onset colorectal cancers and…",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
-      "id": "b348c96dc5",
-      "title": "A humoral misunderstanding",
-      "link": "https://www.nature.com/articles/s41568-026-01004-z",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Gabrielle Brewer",
-      "summary": "Nature Reviews Cancer, Published online: 25 November 2026; doi:10.1038/s41568-026-01004-z Tumour-infiltrating B cells can generate antibodies against tumour-associated antigens, including intracellular proteins. Liu et al. identify a subset of secreted intracellular antigens that elicit humoral responses and promote…",
+      "id": "cce53fdf32",
+      "title": "Intestinal macrophages and dendritic cells have coordinated roles in commensal-specific Th17 cell differentiation",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00445-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Junjie Ma, Madeline Edwards, Yoshinaga Kawano, Jie Yin, Leandro P. Araujo, Xiaodi Wu, Kenneth M. Murphy, Florent Ginhoux, Aymeric Silvin, Ivaylo I. Ivanov",
+      "summary": "Intestinal commensals pose a unique scenario for generating and maintaining non-self-immune tolerance. Ma, Edwards, et al. show that SFB-specific T cell responses are initiated by a migratory intestinal dendritic cell population, while macrophages are essential for antigen acquisition and T cell differentiation. This…",
       "date": "2026-11-25T00:00:00Z",
       "date_display": "25 Nov 2026"
     },
@@ -662,6 +805,17 @@
       "date_display": "23 Nov 2026"
     },
     {
+      "id": "453477bd53",
+      "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00443-7?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Adam Benabid, Martin Grasshoff, Juliette E. Pearce, Vanessa Klöker, Niclas Flosdorf, Lukas Rösch, Katharina C. Reimer, Katrin Götz, Pia Wanner, Niklas Lutterbach, Carmen Schalla…",
+      "summary": "Benabid et al. map the human bone marrow (BM) microenvironment during myelofibrosis progression and reversal after allogeneic hematopoietic stem cell transplantation (allo-HSCT) and find early remodeling of fibrotic stromal-immune interactions upon allo-HSCT. Adipogenic CXCL12-abundant reticular cells and SPP1+…",
+      "date": "2026-11-23T00:00:00Z",
+      "date_display": "23 Nov 2026"
+    },
+    {
       "id": "0375cafc11",
       "title": "Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
       "link": "https://www.nature.com/articles/s42255-026-01678-7",
@@ -704,6 +858,17 @@
       "summary": "Zhang et al. show that dietary protein and genetic background shape ketogenic diet response. Unlike other strains, C57BL/6J mice eat less and lose weight on a low-protein KD. NNT and NLRP12 mutations, in combination with the diet, activate a stress and inflammation response to induce GDF15 and LCN2, which reduce food…",
       "date": "2026-11-18T00:00:00Z",
       "date_display": "18 Nov 2026"
+    },
+    {
+      "id": "3889c40b74",
+      "title": "The transcription factor TOX maintains stemness circuits that sustain longevity and multipotency of progenitor CD4+ T cells in chronic infection",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00441-3?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Stefan Lundh, Josephine R. Giles, Christopher H. Holliday, Amy E. Baxter, Sasikanth Manne, Matthew A. Sullivan, Katherine A. Dalton, Warren S. Pear, E. John Wherry, Martha S…",
+      "summary": "Understanding the molecular circuitry controlling CD4+ TEX cell differentiation may provide opportunities to harness CD4+ T cell help and promote clearance of chronic viral infections and tumors. Lundh et al. find that TOX configures the transcriptional and epigenetic landscape of CD4+ Tpex cells, thus enabling…",
+      "date": "2026-11-17T00:00:00Z",
+      "date_display": "17 Nov 2026"
     },
     {
       "id": "8fd8dac872",
@@ -805,83 +970,6 @@
       "date_display": "11 Nov 2026"
     },
     {
-      "id": "b27b891639",
-      "title": "Egg-ception to the rule: Monocyte-derived microglia infiltrate CVOs",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00434-6?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Danielle L. Germundson-Hermanson, Jessica A. Osterhout",
-      "summary": "Circumventricular organs (CVOs) are specialized interfaces between the peripheral circulation and the brain. In this issue of Immunity, Van Hove et al. reveal CVOs as distinct immune niches that shape brain macrophage identity. These environments generate specialized macrophage phenotypes and enable fetal monocytes to…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "fa5d48b5a5",
-      "title": "The stromal pit crew keeps GCs racing with PD-L1",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00437-1?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Xiao Li, Michela Locci",
-      "summary": "The PD-1/PD-L1 axis is a pivotal yet incompletely understood regulator of germinal center responses. In this issue of Immunity, Akama-Garren et al. demonstrate that PD-L1 expression on stromal cells enhances T-B cell collaborations and humoral immunity.",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "a8ec691ccd",
-      "title": "Allergic resident memory finds a skin niche",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00433-4?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Rio Barrere-Cain, Andrea M. DeRogatis, Tiffany C. Scharschmidt",
-      "summary": "Mechanisms driving allergic relapse in the skin remain poorly defined. In this issue of Immunity, Asahina et al. identify a pathogenic CXCR6+ subset of skin-resident memory CD4+ T cells that persist after biologic treatment in human atopic dermatitis.",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "efd1d2746c",
-      "title": "Dendritic cells drive next-generation checkpoint blockade immunotherapy",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00442-5?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Emmanouil Aerakis, Raphaël Mattiuz",
-      "summary": "Conventional type 1 dendritic cells (cDC1s) are key orchestrators of antitumor immunity. In this issue of Immunity, Luri-Rey et al. and Duong et al. show that two next-generation checkpoint strategies act through mature cDC1s, which assemble the costimulatory signals that set CD8⁺ T cell fate and determine therapeutic…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "d72d65f9b9",
-      "title": "Phosphocreatine strengthens CD8+ T cells by remodeling chromatin",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00436-X?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Gregory Mannino, Jonathan R. Brestoff",
-      "summary": "Metabolites can regulate T cell gene expression and effector function, but how changes in mitochondrial ATP production influence chromatin remodeling remains unclear. In a recent issue of Cell, Ng et al. demonstrate that D-α-hydroxybutyrate (DAHB) increases oxidative phosphorylation and phosphocreatine production…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "b9ec7225de",
-      "title": "Frankenstein protein assembled by mRNA trans-splicing promotes cytokine release",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00435-8?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Elliott M. Bernard, Petr Broz",
-      "summary": "Trans-splicing of pre-mRNAs to produce alternate proteins is known to occur in unicellular and invertebrate organisms; yet whether such events occur and produce functional proteins in mammals remains unclear. In a recent issue of Nature, macrophages polarized to an inflammatory state were found to produce several…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
-      "id": "6db09c291e",
-      "title": "TIGIT and PD-L1 co-blockade promotes dendritic cell-dependent production of non-exhausted CD8+ T cells",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00431-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Ellen Duong, Thomas D. Wu, Charles W. Tran, Conrad Foo, Karl L. Banta, Lili Adams, Katherine Nutsch, Aditya A. Anand, Catherine B. Carbone, Alan Gutierrez, Yajun Chestnut…",
-      "summary": "The efficacy of antibodies targeting the co-inhibitory receptor TIGIT requires an Fc-active domain. Duong et al. examine myeloid cell involvement in Fc-active anti-TIGIT and anti-PD-L1 therapy, and identify an interferon-maintained FcγR+ cDC1-like state that promotes non-exhausted CD8+ T cell differentiation via…",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
       "id": "f79b241c15",
       "title": "Activated TILs are restricted by iron availability in pancreatic cancer",
       "link": "https://www.nature.com/articles/s41577-026-01376-1",
@@ -935,6 +1023,17 @@
       "summary": "(Cell Metabolism 37, 1–17.e1–e10; September 2, 2025)",
       "date": "2026-11-05T00:00:00Z",
       "date_display": "5 Nov 2026"
+    },
+    {
+      "id": "57333062db",
+      "title": "Tumor-to-dendritic cell reprogramming induces immunogenic lymphoid structures across cancers",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00432-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Ervin Ascic, Camille Chatelain, Gaia Fontanari, César Pérez Bucio, Linmeng Zhang, Maria Thrasyvoulou, Viktoria Karali, Tommaso Ballocci, Maria de Rosa Torres, Simon Rabreau…",
+      "summary": "Tertiary lymphoid structures (TLSs) support effective cancer immunity but remain difficult to induce experimentally. Ascic, Chatelain, et al. establish tumor-to-cDC1 reprogramming as a strategy to generate immunogenic TLSs across multiple cancers, uncovering how localized migratory cDC1 and CD40-dependent T cell…",
+      "date": "2026-11-04T00:00:00Z",
+      "date_display": "4 Nov 2026"
     },
     {
       "id": "6a34ab411b",
@@ -1014,35 +1113,13 @@
       "date_display": "1 Nov 2026"
     },
     {
-      "id": "e98c70430e",
-      "title": "Advisory Board and Contents",
-      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00252-9?rss=yes",
+      "id": "c510357102",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00244-X?rss=yes",
       "journal": "Trends in Cancer",
       "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
-    },
-    {
-      "id": "78b6b4ccb2",
-      "title": "Subscription & copyright page",
-      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00255-4?rss=yes",
-      "journal": "Trends in Cancer",
-      "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
-    },
-    {
-      "id": "5324ee9788",
-      "title": "Mitochondrial DNA abundance is a determinant of immunogenic cell death in cancer",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00429-2?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Kosuke Tanaka, Yasuki Adachi, Takuma Irie, Tomoko Yamamori-Morita, Kazuhiro Kumagai, Takuya Owari, Genki Okumura, Yoshihisa Kobayashi, Hideaki Bando, Yuichiro Tsukada, Shogo…",
-      "summary": "Mitochondrial stress can trigger either immunogenic or apoptotic cell death. Tanaka et al. find that mitochondrial DNA abundance, shaped by oncogenic KRAS signaling and mitophagy, determines the immunological outcome of mitochondrial outer membrane permeabilization, providing a mechanistic basis for targeting…",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
       "date": "2026-10-30T00:00:00Z",
       "date_display": "30 Oct 2026"
     },
@@ -1056,17 +1133,6 @@
       "summary": "van Grinsven et al. combine tenfold expansion microscopy with a volumetric fluorescence averaging tool to map the human airway basal body at nanoscale resolution. They resolve the 3D organization of more than 20 proteins and assess the function of a subset of proteins in the organization of the apical microtubule…",
       "date": "2026-10-30T00:00:00Z",
       "date_display": "30 Oct 2026"
-    },
-    {
-      "id": "6e1dcb1319",
-      "title": "Growth factor VEGF-B sustains intestinal Tfh cell stemness to restrict Taurinivorans outgrowth and microbiota-driven obesity",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00430-9?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Jin-An Zhou, Jun Tu, Jiang Yue, Qi-Er Zhang, Yalan Chen, Qiuju Fan, Jing Ma, Yong Zuo, Ning-Ning Liu, Jinke Cheng, Jianli He",
-      "summary": "Zhou et al. show VEGFR-1 signaling in intestinal Tfh cells is essential for immune surveillance. Its loss impairs IgA immunity, allowing a gut bacterium to deplete taurine, impair fat burning, and drive obesity. Restoring this axis offers an immune-based strategy for metabolic disorders.",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
     },
     {
       "id": "6d88cca2ba",
@@ -1111,28 +1177,6 @@
       "summary": "Epithelial cell death in inflammatory bowel disease has been considered a consequence of inflammation. Pang et al. demonstrate that inflammation reshapes epithelial populations into death-prone states, with receptor-interacting serine/threonine-protein kinase 3-associated necroptotic signaling followed by…",
       "date": "2026-10-29T00:00:00Z",
       "date_display": "29 Oct 2026"
-    },
-    {
-      "id": "93bfea0219",
-      "title": "PD-L1 expression in germinal centers promotes humoral immunity by restricting T follicular regulatory cell differentiation",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00414-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Elliot H. Akama-Garren, Yingying Zhang, Balthasar A. Heesters, Padraic G. Fallon, Michael C. Carroll",
-      "summary": "PD-L1 is generally considered to suppress immune responses. However, Akama-Garren et al. reveal an immunogenic role for PD-L1 in germinal centers. Expressed on B cell zone reticular cells, including follicular dendritic cells, PD-L1 promotes humoral immunity by restraining a subset of T follicular helper cells that…",
-      "date": "2026-10-28T00:00:00Z",
-      "date_display": "28 Oct 2026"
-    },
-    {
-      "id": "cf6ec69f67",
-      "title": "T cell cross-priming by PD-L1+ type 1 conventional dendritic cells mediates the antitumor efficacy of a PD-L1×4-1BB bispecific antibody",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00428-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Carlos Luri-Rey, Inmaculada Rodríguez, Saioa Arrieta-Aranzueque, David Ruiz Guillamón, Enric Vercher, Nekane Soria, Paula Molero-Glez, Raquel Cuesta, Gabriel Gomis, Arantza…",
-      "summary": "Bispecific PD-L1×4-1BB antibodies under clinical development enhance antitumor T cell responses. Luri-Rey et al. find that the efficacy of PD-L1×4-1BB antibodies relies on PD-L1-expressing type 1 conventional dendritic cells, which integrate antigen cross-presentation, IL-12, and 4-1BB costimulation to promote…",
-      "date": "2026-10-28T00:00:00Z",
-      "date_display": "28 Oct 2026"
     },
     {
       "id": "9120afa196",
@@ -1190,6 +1234,28 @@
       "date_display": "27 Oct 2026"
     },
     {
+      "id": "5d69d75628",
+      "title": "Human brain cellular xenografts in neuroimmunology and beyond",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00398-5?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Nicola Fattorelli, Anna Martinez-Muriana, V. Hugh Perry, Renzo Mancuso",
+      "summary": "Human brain cellular xenograft (HBCX) models are emerging as a system to study human brain physiology and pathology in vivo. Mancuso and colleagues discuss how HBCXs enable in vivo interrogation of human-specific brain cell biology, neuroimmunology, disease modeling, and genetic risk and their potential for functional…",
+      "date": "2026-10-26T00:00:00Z",
+      "date_display": "26 Oct 2026"
+    },
+    {
+      "id": "b2e3df248e",
+      "title": "A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00401-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Thomas K. Pedersen, Tanvi Jain, Åsa Segerstolpe, Crystal Lin, Angela R. Shih, Luezhen Yuan, Orr Ashenberg, Marco E. Kaper, Shaina W. Twardus, Rocco Ricciardi, Helena Lau, James J…",
+      "summary": "Our understanding of how commensal-specific CD4+ T cells respond to intestinal inflammation is limited. Pedersen et al. define the phenotypic diversity of human CD4+ T cells recognizing a defined Bacteroidales epitope across disease settings. This revealed a TMIGD2hi Th17 phenotype that expands in inflamed tissue…",
+      "date": "2026-10-26T00:00:00Z",
+      "date_display": "26 Oct 2026"
+    },
+    {
       "id": "04da728df0",
       "title": "Finding MES: A hidden cell state in neuroblastoma",
       "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00434-4?rss=yes",
@@ -1199,6 +1265,17 @@
       "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in…",
       "date": "2026-10-26T00:00:00Z",
       "date_display": "26 Oct 2026"
+    },
+    {
+      "id": "88fd99d9b7",
+      "title": "NF-κB phosphorylation controls enhancer selection to shape the inflammatory gene program",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00400-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Felipe Batista Leão, Dev Bhatt, Lauren Vaughn, Will Liao, Dillon Maloney, Vincent Guichard, Brea Hampton, Alexander Yang, Thomas S. Postler, Ruxiao Yang-Fischer, Jingyao Zhao…",
+      "summary": "Activation of the NF-κB pathway triggers diverse inflammatory outcomes despite similar upstream signaling. Leão et al. show that Ser276 phosphorylation of the p65 subunit of NF-κB p65 promotes CBP/p300 recruitment, enabling latent enhancer engagement and activation, and revealing an enhancer-selection mechanism that…",
+      "date": "2026-10-23T00:00:00Z",
+      "date_display": "23 Oct 2026"
     },
     {
       "id": "e30f2ce1b5",
@@ -1243,83 +1320,6 @@
       "summary": "Sadanandam et al. integrate multiomic, single-cell, and clinical data from ∼2,000 CRC tumors (∼4,500 multiomic profiles including 195,246 cells/nuclei) to define microsatellite stable (MSS) CRC complexity. Analyses identify replication stress, right-sidedness, glutaminolysis, and MYC-E2F-associated epigenetic programs…",
       "date": "2026-10-22T00:00:00Z",
       "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "6c46c11ab3",
-      "title": "Lipid droplet targeting at single-molecule resolution",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00209-6?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "Veijo T. Salo, Elina Ikonen",
-      "summary": "Lipid droplet proteins can move from the endoplasmic reticulum to droplets through persistent membrane connections. A new single-molecule study reveals that accumulation is not only about access: protein sequence features tune residence on the droplet surface, revealing how confined mobility can lead to accumulation…",
-      "date": "2026-10-21T00:00:00Z",
-      "date_display": "21 Oct 2026"
-    },
-    {
-      "id": "b9cec9e334",
-      "title": "Mechanisms of Progression of Myeloid Preleukemia to Transformed Myeloid Leukemia in Children with Down Syndrome",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00474-5?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Maurice Labuhn, Kelly Perkins, Sören Matzk, Leila Varghese, Catherine Garnett, Elli Papaemmanuil, Marlen Metzner, Alison Kennedy, Vyacheslav Amstislavskiy, Thomas Risch, Raj…",
-      "summary": "Cancer Cell 36, 123–138.e1–e10; August 12, 2019",
-      "date": "2026-10-19T00:00:00Z",
-      "date_display": "19 Oct 2026"
-    },
-    {
-      "id": "731e541b69",
-      "title": "Embracing macrophage complexity for research and translation",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00390-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Florent Ginhoux, Kevin Mulder, Sebastian Arcila-Barrera, Ido Amit",
-      "summary": "Ginhoux, Mulder, Arcila-Barrera, and Amit argue that macrophage identity is best understood not as a set of discrete subsets or a binary M1/M2 axis but as combinations of modular gene programs. They propose an extensible, program-based classification of macrophage states and discuss how it reframes macrophage-directed…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "c718cd118b",
-      "title": "One structural class, one treatment? Firmonertinib in PACC-mutant NSCLC",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00359-4?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Derek De-Rui Huang, James Chih-Hsin Yang",
-      "summary": "EGFR PACC-mutant non-small cell lung cancer (NSCLC) has limited treatment options. In this issue of Cancer Cell, Le et al. report preclinical profiles and promising systemic and intracranial efficacy of the broad-spectrum CNS-penetrant tyrosine kinase inhibitor firmonertinib in PACC-mutant NSCLC, supporting its…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "408a10e2c7",
-      "title": "Firmonertinib in advanced non-small cell lung cancer with epidermal growth factor receptor P-loop and αC-helix compressing mutations",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00430-7?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Xiuning Le, Jie Wang, Yan Yu, Yanqiu Zhao, David Planchard, Bo Gao, Alexander Spira, Jingling Liu, Xingya Li, Shirish Gadgeel, Natasha Leighl, Junqiang Zhang, Hidetoshi Hayashi…",
-      "summary": "Le et al. show that the small molecule TKI firmonertinib has a unique structure to inhibit EGFR PACC mutations in non-small cell lung cancer. In the phase 1b FURTHER trial, patients had robust and durable responses to firmonertinib with tolerable side effects. These findings support advancing to a large, randomized…",
-      "date": "2026-10-16T00:00:00Z",
-      "date_display": "16 Oct 2026"
-    },
-    {
-      "id": "4a62448efd",
-      "title": "Dan Kastner (1951–2026)",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00394-8?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "John J. O’Shea, Lindsey A. Criswell",
-      "summary": "Daniel L. Kastner, physician-scientist, geneticist, mentor, and scientific leader, transformed our understanding of human inflammatory disease. His death is a profound loss not only to the immunology community but also to the numerous patients and families whose illnesses he elucidated—and for whom, in many cases, he…",
-      "date": "2026-10-15T00:00:00Z",
-      "date_display": "15 Oct 2026"
-    },
-    {
-      "id": "e5e86db859",
-      "title": "Skin-resident CXCR6+ memory CD4+ T cells and dendritic cells form dermal perivascular hubs that drive relapse in allergic dermatitis",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00385-7?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Ryota Asahina, Fuuka Minami, Satoshi Nakamizo, Toshiya Miyake, Satoru Yonekura, Toshiaki Kogame, Shuto Kanameishi, Kosuke Katsuo, Hiroyuki Irie, Saeko Nakajima, Takashi Nomura…",
-      "summary": "Tissue-resident memory T (TRM) cells are heterogeneous, but how pathogenic subsets drive relapse in allergic dermatitis remains unclear. Asahina et al. identify a pathogenic CXCR6+ CD4+ TRM subset sustained through CXCL16-dependent clustering with CD301b+ cDC2s, revealing the TRM-DC niche as a potential therapeutic…",
-      "date": "2026-10-12T00:00:00Z",
-      "date_display": "12 Oct 2026"
     }
   ]
 }
