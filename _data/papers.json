@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-08T17:20:36Z",
+  "updated": "2026-12-09T19:33:11Z",
   "papers": [
+    {
+      "id": "890ffc51aa",
+      "title": "Metabolic rewiring in glioma fuels tumor–neuron interactions",
+      "link": "https://www.nature.com/articles/s43018-026-01316-x",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Julieta Alfonso",
+      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01316-x Metabolic rewiring in glioma fuels tumor–neuron interactions",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "546661763f",
+      "title": "Perioperative immunotherapy in muscle-invasive bladder cancer",
+      "link": "https://www.nature.com/articles/s43018-026-01302-3",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Vincenzo Giacco",
+      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01302-3 Perioperative immunotherapy in muscle-invasive bladder cancer",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "47263b023d",
+      "title": "Improved preclinical models for cancer research with matched sets of patient-derived models",
+      "link": "https://www.nature.com/articles/s43018-026-01247-7",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01247-7 The National Cancer Institute’s Patient-Derived Models Repository represents one of the largest and most comprehensive collections of patient-derived cancer xenografts, organoids and cell cultures. The models are all annotated with…",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "552b3c6255",
+      "title": "Ex vivo senescence modulation of T cells allows scalable universal effector cell therapies",
+      "link": "https://www.nature.com/articles/s43018-026-01285-1",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Deepali Malhotra, Ariel L. Raybuck, Madison N. Temples, Bhaumik Pandya, Afua A. Akuffo, Jessica Tong, Emily C. Jennings, Lauren Zebertavage, Kelly McGlinchey, Junchen Gu…",
+      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01285-1 Malhotra et al. show that genetic engineering senescence-related genes in T cells during ex vivo culture prolongs their proliferative expansion without impairing their functionality, thus achieving higher yields for adoptive cell…",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "4618b4be64",
+      "title": "Author Correction: GLP-2 prevents antipsychotics-induced metabolic dysfunction in mice",
+      "link": "https://www.nature.com/articles/s42255-026-01700-y",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Yanmin Peng, Chenzhang Feng, Shiyu Peng, Ying Wang, Qian Zhang, Zhuolei Jiao, Huateng Cao, Shajin Huang, Peihuang Tian, Xiujia Sun, Xiaohong Xu, Yu Fu, Ji Hu, Zhe Zhang",
+      "summary": "Nature Metabolism, Published online: 09 December 2026; doi:10.1038/s42255-026-01700-y Author Correction: GLP-2 prevents antipsychotics-induced metabolic dysfunction in mice",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "210dca7b9f",
+      "title": "LPAR5 at the intersection of dendritic cell survival and immune dysregulation in sepsis",
+      "link": "https://www.nature.com/articles/s41423-026-01510-y",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "John Le, Samithamby Jeyaseelan",
+      "summary": "Cellular & Molecular Immunology, Published online: 09 December 2026; doi:10.1038/s41423-026-01510-y LPAR5 at the intersection of dendritic cell survival and immune dysregulation in sepsis",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
     {
       "id": "cc2f7b4ddd",
       "title": "Bispecific antibody targeted treatment in multiple myeloma",
@@ -101,6 +167,17 @@
       "date_display": "8 Dec 2026"
     },
     {
+      "id": "47306a050c",
+      "title": "L-Type Amino Acid Transporter 1: Prognostic Marker and Therapeutic Target in Lung Cancer",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2834/790395/L-Type-Amino-Acid-Transporter-1-Prognostic-Marker",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Hayato Koba, Sachiko Arai, Koji Fukuda, Thinh Nguyen-Huy, Yukinobu Ito, Yuya Murase, Tsukasa Ueda, Shunichi Nomura, Takahiro Shimizu, Satoshi Watanabe, Shigeki Nanjo, Yuichi…",
+      "summary": "Abstract L-type amino acid transporter 1 (LAT1) is highly expressed in various cancer cells, including lung cancer. However, its role in inhibition remains unclear. We used tissue microarrays (TMA) from surgically resected lung cancer and autopsy specimens to assess LAT1 expression frequency and intertumor…",
+      "date": "2026-12-08T00:00:00Z",
+      "date_display": "8 Dec 2026"
+    },
+    {
       "id": "d303e775f0",
       "title": "Fibroblast-driven PDAC metabolism",
       "link": "https://www.nature.com/articles/s43018-026-01295-z",
@@ -119,39 +196,6 @@
       "category": "Original Article",
       "authors": "Macarena Román Alonso, Joaquín Arribas",
       "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01250-y With the rapid clinical development of antibody–drug conjugates (ADCs), there is increasing demand for response biomarkers. A study now identifies mutant NF1 as a predictive biomarker of sensitivity to the payload of a tubulin…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "ce10472283",
-      "title": "Tertiary lymphoid structures require immune functionality for immunotherapy benefit",
-      "link": "https://www.nature.com/articles/s43018-026-01274-4",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01274-4 Mature tertiary lymphoid structures (TLSs) are linked to improved responses to immune checkpoint blockade, but not all TLS-positive tumors benefit. Data from the REGOMUNE phase 2 trial show that responses to regorafenib plus avelumab…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "c2a6c49e7e",
-      "title": "NF1 modulates microtubule repair and sensitivity to antibody–drug conjugates",
-      "link": "https://www.nature.com/articles/s43018-026-01233-z",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Bruno Duso, Eleonora Messuti, Alessia Castiglioni, Giulia Tini, Emanuele Bonetti, Gianmaria Frigè, Giuseppe Ciossani, Silvia Monzani, Ambra Dondi, Chiara Soriani, Daria…",
-      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01233-z Mazzarella and colleagues demonstrate that NF1 is a microtubule-associated protein and its loss can sensitize cancer cells to the antibody–drug conjugate T-DM1 through a RAS-independent function.",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "25b9f93ff8",
-      "title": "Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases",
-      "link": "https://www.nature.com/articles/s43018-026-01293-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Lutz Menzel, Benjamin Wolf, Timothy P. Padera",
-      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01293-1 In this Review, Padera and colleagues provide an overview of tumor-draining lymph nodes as sites at the interface between anticancer immune responses and metastatic cancer dissemination, discussing related clinical implications in the…",
       "date": "2026-12-07T00:00:00Z",
       "date_display": "7 Dec 2026"
     },
@@ -252,17 +296,6 @@
       "authors": "Bryan Machani and David R. Martinez",
       "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
       "date": "2026-12-04T08:00:00Z",
-      "date_display": "4 Dec 2026"
-    },
-    {
-      "id": "24cd00a3d4",
-      "title": "Genomic landscape and preclinical therapeutic insights from the NCI’s Patient-Derived Cancer Models Repository",
-      "link": "https://www.nature.com/articles/s43018-026-01248-6",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Biswajit Das, Li Chen, Yvonne A. Evrard, Ting-Chia Chang, Peter I-Fan Wu, Rajesh Patidar, Dianne L. Newton, Shahanawaz Jiwani, Nikitha Nair, Lindsay M. Dutko, Sayak Ghatak…",
-      "summary": "Nature Cancer, Published online: 04 December 2026; doi:10.1038/s43018-026-01248-6 Das et al. present the Patient-Derived Models Repository from the National Cancer Institute, providing a collection of xenografts, organoids and cells covering more than 45 cancer types with annotated genomic and clinical data, readily…",
-      "date": "2026-12-04T00:00:00Z",
       "date_display": "4 Dec 2026"
     },
     {
@@ -497,6 +530,28 @@
       "date_display": "1 Dec 2026"
     },
     {
+      "id": "cd3724ac2f",
+      "title": "Advisory Board and Contents",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00327-3?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "6fc6969d50",
+      "title": "Subscription and Copyright Information",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00330-3?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "",
+      "summary": "",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
       "id": "cbe3a3fa8c",
       "title": "Advisory Board and Contents",
       "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00276-1?rss=yes",
@@ -717,17 +772,6 @@
       "date_display": "24 Nov 2026"
     },
     {
-      "id": "1d6f788eb7",
-      "title": "Defining the types of cell death, from morphology to molecular pathways and beyond",
-      "link": "https://www.nature.com/articles/s41423-026-01488-7",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Yingying Zhang, Teng Teng, Peipei Zhang, Sung Ouk Kim, Jiahuai Han",
-      "summary": "Cellular & Molecular Immunology, Published online: 24 November 2026; doi:10.1038/s41423-026-01488-7 Defining the types of cell death, from morphology to molecular pathways and beyond",
-      "date": "2026-11-24T00:00:00Z",
-      "date_display": "24 Nov 2026"
-    },
-    {
       "id": "821c6bde1d",
       "title": "Diverse humoral responses along the lymphatic chain",
       "link": "https://www.nature.com/articles/s41577-026-01382-3",
@@ -816,6 +860,17 @@
       "date_display": "23 Nov 2026"
     },
     {
+      "id": "f3d25c7a9f",
+      "title": "A NET gain for cancer: limiting antibody–drug conjugate access",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00320-0?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Marti Brucoli, Maddy Boardman, Luigi Ombrato",
+      "summary": "A recent report by Yan et al. shows that oestrogen redirects tumour-intrinsic stimulator of interferon genes (STING) signalling to promote neutrophil extracellular trap (NET) formation, restricting antibody access to tumour-cell antigens. These findings distinguish antigen expression from therapeutic accessibility and…",
+      "date": "2026-11-23T00:00:00Z",
+      "date_display": "23 Nov 2026"
+    },
+    {
       "id": "0375cafc11",
       "title": "Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
       "link": "https://www.nature.com/articles/s42255-026-01678-7",
@@ -823,17 +878,6 @@
       "category": "Original Article",
       "authors": "Peng X. Chen, Leyuan Zhang, Xueying Wu, Zhiqiang Liang, Xusheng Hao, Qingyuan Zhu, Ying Liu, Jinrou Zheng, Qian Zhang, Qinmeng Yang, Fan Zhou, Chunbao Zhou, Ye Tian",
       "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01678-7 Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
-      "id": "d93bb06282",
-      "title": "Macrophages shape healthy adipose expansion",
-      "link": "https://www.nature.com/articles/s42255-026-01644-3",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Elizabeth Laura Lansbury, Camilla Schéele",
-      "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01644-3 Adipose macrophages are usually viewed as mediators of inflammation. Aznar et al. show that the demethylase KDM6B keeps perivascular macrophages in a substate that supplies adipose progenitors with BMP2, which promotes adipogenesis…",
       "date": "2026-11-19T00:00:00Z",
       "date_display": "19 Nov 2026"
     },
@@ -1014,6 +1058,28 @@
       "date_display": "9 Nov 2026"
     },
     {
+      "id": "a400e4c103",
+      "title": "Parental leave in immunology—15",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00295-4?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Kizzmekia S. Corbett-Helaire",
+      "summary": "Kizzmekia S. Corbett-Helaire",
+      "date": "2026-11-09T00:00:00Z",
+      "date_display": "9 Nov 2026"
+    },
+    {
+      "id": "2f844810ed",
+      "title": "The immune code of metal-dependent cell death",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00297-8?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Jiao Liu, Daolin Tang, Rui Kang",
+      "summary": "Metal-dependent cell death can provoke, suppress, or evade immune recognition. We propose that these divergent outcomes reflect two interacting sources of information: signals generated by dying cells and changes in metal availability and localization that shape their perception. Their integration, rather than the…",
+      "date": "2026-11-06T00:00:00Z",
+      "date_display": "6 Nov 2026"
+    },
+    {
       "id": "7f5c44918b",
       "title": "Xylulose 5-phosphate fosters sustained antitumor activity of progenitor-like exhausted SLC35E2+ CD8+ T effector cells",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00488-2?rss=yes",
@@ -1058,17 +1124,6 @@
       "date_display": "3 Nov 2026"
     },
     {
-      "id": "5e6c8dd1f3",
-      "title": "Do pounds outweigh the plate when it comes to inflammation?",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00294-2?rss=yes",
-      "journal": "Trends in Immunology",
-      "category": "Review Article",
-      "authors": "Yuanjiu Lei, Vishwa D. Dixit",
-      "summary": "Mediterranean diet (MedDiet) and fasting may improve health and reduce inflammation, but disentangling diet composition from weight loss is difficult, as MedDiet often induces the latter. In a controlled-feeding trial, Warmbrunn et al. report energy deficit-driven weight loss has a greater effect than diet alone on…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
       "id": "4b4290190b",
       "title": "Trends at 50: a mission that matters",
       "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00240-0?rss=yes",
@@ -1089,28 +1144,6 @@
       "summary": "(Cell Metabolism 36, 1521–1533.e1–e5; July 2, 2024)",
       "date": "2026-11-02T00:00:00Z",
       "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "0df9350210",
-      "title": "Advisory Board and Contents",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00303-0?rss=yes",
-      "journal": "Trends in Immunology",
-      "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
-    },
-    {
-      "id": "e0577189ad",
-      "title": "Subscription and Copyright Information",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00306-6?rss=yes",
-      "journal": "Trends in Immunology",
-      "category": "Review Article",
-      "authors": "",
-      "summary": "",
-      "date": "2026-11-01T00:00:00Z",
-      "date_display": "1 Nov 2026"
     },
     {
       "id": "c510357102",
@@ -1168,13 +1201,24 @@
       "date_display": "29 Oct 2026"
     },
     {
-      "id": "c3f5f1cdf7",
-      "title": "Inflammation programs death-prone epithelial cell states in inflammatory bowel disease",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00292-9?rss=yes",
+      "id": "e22c0cce68",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00300-5?rss=yes",
       "journal": "Trends in Immunology",
       "category": "Review Article",
-      "authors": "Xingchen Wang, Chen Gao, Pengfei Xu",
-      "summary": "Epithelial cell death in inflammatory bowel disease has been considered a consequence of inflammation. Pang et al. demonstrate that inflammation reshapes epithelial populations into death-prone states, with receptor-interacting serine/threonine-protein kinase 3-associated necroptotic signaling followed by…",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
+      "date": "2026-10-29T00:00:00Z",
+      "date_display": "29 Oct 2026"
+    },
+    {
+      "id": "cb865ead5c",
+      "title": "Neutrophils: ain’t nobody gonna break my stride",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00298-X?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Filipe R.M.B. Oliveira, Rose Binley-Ewing, Paul Kubes",
+      "summary": "A recent report by Deygas et al. shows how neutrophils navigate narrow skin capillaries without slowing down. They squeeze through tiny channels while maintaining velocity, a feat that neutrophils, but not other immune cells, seem to possess. This spotlight highlights these findings and discusses why neutrophils…",
       "date": "2026-10-29T00:00:00Z",
       "date_display": "29 Oct 2026"
     },
@@ -1276,50 +1320,6 @@
       "summary": "Activation of the NF-κB pathway triggers diverse inflammatory outcomes despite similar upstream signaling. Leão et al. show that Ser276 phosphorylation of the p65 subunit of NF-κB p65 promotes CBP/p300 recruitment, enabling latent enhancer engagement and activation, and revealing an enhancer-selection mechanism that…",
       "date": "2026-10-23T00:00:00Z",
       "date_display": "23 Oct 2026"
-    },
-    {
-      "id": "e30f2ce1b5",
-      "title": "The neoantigen quality model: Is closer to self more non-self?",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00432-0?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Vinod P. Balachandran, Zachary Sethna, Benjamin D. Greenbaum",
-      "summary": "T cells recognize antigens from pathogens and transformed cells. Yet what antigen is “ideal”? We propose a theoretical framework in which recognition is governed by T cell selection maximized near, not far from, self. Genomic errors generate antigens closer to self that paradoxically overlap with pathogen antigens and…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "c72f2b5655",
-      "title": "How far are we from multi-omics states to therapeutic targets in microsatellite-stable colorectal cancer?",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00398-3?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Yan-Xing Chen, Jiaying Chen, Feng Wang",
-      "summary": "In this issue of Cancer Cell, Sadanandam et al. integrate multi-omics profiling of microsatellite-stable colorectal cancer with patient-derived models, identifying focal adhesion kinase and phosphoinositide-dependent kinase 1 as promising therapeutic targets. The study advances multi-omics discoveries toward…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "ecf3f865ba",
-      "title": "Lung neuroendocrine cancer induces immunosuppressive macrophages via serotonin to drive resistance to the T cell engager tarlatamab",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00435-6?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Kotaro Nomura, Tomoyo Fukami, Shinichiro Kato, Shunya Tanaka, Akito Fukuda, Yuki Koike, Masaki Kondo, Kazuhiro Kumagai, Takuma Irie, Genki Okumura, Tetsuro Taki, Shingo Sakashita…",
-      "summary": "Nomura et al. identify a neuroimmune mechanism of resistance to DLL3 × CD3-directed T cell engager and ICB therapy in SCLCs and LCNECs. They show that tumor-derived serotonin programs immunosuppressive macrophages through HTR7 signaling, dampening antitumor T cell responses and limiting immunotherapy efficacy, while…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
-    },
-    {
-      "id": "51a21130ba",
-      "title": "Multiomic characterization of microsatellite-stable colorectal cancer reveals distinct biology and targetable vulnerabilities",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00433-2?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Anguraj Sadanandam, Alice C. O’Farrell, Ian S. Miller, P.S. Hari, Adrian Lärkeryd, Tom Venken, Ingrid Arijs, Eugenia R. Zanella, Francesca Cottino, Marika Pinnelli, Valentina…",
-      "summary": "Sadanandam et al. integrate multiomic, single-cell, and clinical data from ∼2,000 CRC tumors (∼4,500 multiomic profiles including 195,246 cells/nuclei) to define microsatellite stable (MSS) CRC complexity. Analyses identify replication stress, right-sidedness, glutaminolysis, and MYC-E2F-associated epigenetic programs…",
-      "date": "2026-10-22T00:00:00Z",
-      "date_display": "22 Oct 2026"
     }
   ]
 }
