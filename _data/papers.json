@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-09T19:33:11Z",
+  "updated": "2026-12-10T21:32:04Z",
   "papers": [
+    {
+      "id": "13d8c1d9e4",
+      "title": "A foundation model integrates spatial proteomics datasets",
+      "link": "https://www.nature.com/articles/s43018-026-01318-9",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Sha Yu",
+      "summary": "Nature Cancer, Published online: 10 December 2026; doi:10.1038/s43018-026-01318-9 A foundation model integrates spatial proteomics datasets",
+      "date": "2026-12-10T00:00:00Z",
+      "date_display": "10 Dec 2026"
+    },
+    {
+      "id": "171d88239e",
+      "title": "Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial",
+      "link": "https://www.nature.com/articles/s43018-026-01283-3",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Anja Williams, Claire F. Friedman, Omid Hamid, Takami Sato, Diwakar Davar, Stéphane Champiat, Kaïssa Ouali, Fiona Thistlethwaite, Daniel Olson, Raid Aljumaily, Georgina V. Long…",
+      "summary": "Nature Cancer, Published online: 10 December 2026; doi:10.1038/s43018-026-01283-3 Lopez and colleagues show that brenetafusp, a PRAME-targeting ImmTAC bispecific T cell receptor therapy, has manageable toxicity and promising clinical activity in patients with advanced PRAME-expressing malignancies.",
+      "date": "2026-12-10T00:00:00Z",
+      "date_display": "10 Dec 2026"
+    },
+    {
+      "id": "8a0ecc809e",
+      "title": "Metabolomic signatures link dietary patterns to type 2 diabetes risk",
+      "link": "https://www.nature.com/articles/s42255-026-01671-0",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Huan Yun, Jie Hu, Vishal Sarsani, Xavier Loffree, Kai Luo, Buu Truong, Fenglei Wang, Magdalena Sevilla-Gonzalez, Deirdre K. Tobias, Daniela Sotres-Alvarez, Jianwen Cai, Bharat…",
+      "summary": "Nature Metabolism, Published online: 10 December 2026; doi:10.1038/s42255-026-01671-0 Multi-omics analyses across five prospective cohorts identify metabolomic signatures for eight dietary patterns that robustly capture diet-related metabolic variation and are more strongly associated with incident type 2 diabetes…",
+      "date": "2026-12-10T00:00:00Z",
+      "date_display": "10 Dec 2026"
+    },
     {
       "id": "890ffc51aa",
       "title": "Metabolic rewiring in glioma fuels tumor–neuron interactions",
@@ -64,6 +97,17 @@
       "category": "Original Article",
       "authors": "John Le, Samithamby Jeyaseelan",
       "summary": "Cellular & Molecular Immunology, Published online: 09 December 2026; doi:10.1038/s41423-026-01510-y LPAR5 at the intersection of dendritic cell survival and immune dysregulation in sepsis",
+      "date": "2026-12-09T00:00:00Z",
+      "date_display": "9 Dec 2026"
+    },
+    {
+      "id": "f9462c908a",
+      "title": "Anti–PD-L1 Glycoengineering Enhances Tumor Killing through Coordinated Interactions between PD-L1 + DCs and CD16A + Cytotoxic Lymphocytes",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2844/790413/Anti-PD-L1-Glycoengineering-Enhances-Tumor-Killing",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Anne Louise Blomberg, Weihua Tian, Judit Pina Agullet, Natasha Helleberg Madsen, Katrine Grove Linde, Christina Psaradaki, Søren Skov, Sarah Line Skovbakke, Steffen Goletz",
+      "summary": "Abstract Blockade of the programmed cell death protein 1 (PD-1)/programmed cell death ligand 1 (PD-L1) axis has transformed cancer immunotherapy, yet many patients fail to achieve durable responses. Although Fc glycoengineering by defucosylation is well established to enhance NK cell–mediated antibody-dependent…",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
     },
@@ -176,28 +220,6 @@
       "summary": "Abstract L-type amino acid transporter 1 (LAT1) is highly expressed in various cancer cells, including lung cancer. However, its role in inhibition remains unclear. We used tissue microarrays (TMA) from surgically resected lung cancer and autopsy specimens to assess LAT1 expression frequency and intertumor…",
       "date": "2026-12-08T00:00:00Z",
       "date_display": "8 Dec 2026"
-    },
-    {
-      "id": "d303e775f0",
-      "title": "Fibroblast-driven PDAC metabolism",
-      "link": "https://www.nature.com/articles/s43018-026-01295-z",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Kamiya Mehla, Pankaj Kumar Singh",
-      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01295-z Nutrient scavenging supports cancer cell survival across diverse microenvironments, yet nutrient acquisition mechanisms remain unknown. A study shows that cancer-associated fibroblasts transfer membrane lipids to tumor cells via…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "66dddb5c76",
-      "title": "Predicting ADC response beyond target expression",
-      "link": "https://www.nature.com/articles/s43018-026-01250-y",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Macarena Román Alonso, Joaquín Arribas",
-      "summary": "Nature Cancer, Published online: 07 December 2026; doi:10.1038/s43018-026-01250-y With the rapid clinical development of antibody–drug conjugates (ADCs), there is increasing demand for response biomarkers. A study now identifies mutant NF1 as a predictive biomarker of sensitivity to the payload of a tubulin…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
     },
     {
       "id": "23739cbab7",
@@ -871,17 +893,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "0375cafc11",
-      "title": "Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
-      "link": "https://www.nature.com/articles/s42255-026-01678-7",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Peng X. Chen, Leyuan Zhang, Xueying Wu, Zhiqiang Liang, Xusheng Hao, Qingyuan Zhu, Ying Liu, Jinrou Zheng, Qian Zhang, Qinmeng Yang, Fan Zhou, Chunbao Zhou, Ye Tian",
-      "summary": "Nature Metabolism, Published online: 19 November 2026; doi:10.1038/s42255-026-01678-7 Author Correction: Mitochondrial superoxide regulates nuclear envelope integrity and ageing via redox-mediated lipid metabolism",
-      "date": "2026-11-19T00:00:00Z",
-      "date_display": "19 Nov 2026"
-    },
-    {
       "id": "872272ee5a",
       "title": "Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00455-9?rss=yes",
@@ -1309,17 +1320,6 @@
       "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in…",
       "date": "2026-10-26T00:00:00Z",
       "date_display": "26 Oct 2026"
-    },
-    {
-      "id": "88fd99d9b7",
-      "title": "NF-κB phosphorylation controls enhancer selection to shape the inflammatory gene program",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00400-0?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Felipe Batista Leão, Dev Bhatt, Lauren Vaughn, Will Liao, Dillon Maloney, Vincent Guichard, Brea Hampton, Alexander Yang, Thomas S. Postler, Ruxiao Yang-Fischer, Jingyao Zhao…",
-      "summary": "Activation of the NF-κB pathway triggers diverse inflammatory outcomes despite similar upstream signaling. Leão et al. show that Ser276 phosphorylation of the p65 subunit of NF-κB p65 promotes CBP/p300 recruitment, enabling latent enhancer engagement and activation, and revealing an enhancer-selection mechanism that…",
-      "date": "2026-10-23T00:00:00Z",
-      "date_display": "23 Oct 2026"
     }
   ]
 }
