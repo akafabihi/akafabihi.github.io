@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-10T21:32:04Z",
+  "updated": "2026-12-11T22:34:10Z",
   "papers": [
+    {
+      "id": "d9bb3f7fd7",
+      "title": "DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation",
+      "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.ady5426?af=R",
+      "journal": "Science Immunology",
+      "category": "Original Article",
+      "authors": "Jian Han, Haoqing Shen, Wei Liang Gan, Vincent Tano, Larry Ng, Bryan Yik Loong Ng, Vanessa Hui En Ng, Jesslyn Zhou, Xiaohui Sui, Sze Jing Tang, Leilei Chen",
+      "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
+      "date": "2026-12-11T08:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
+    {
+      "id": "0bb681f3cc",
+      "title": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells",
+      "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.aei0178?af=R",
+      "journal": "Science Immunology",
+      "category": "Original Article",
+      "authors": "Yoshiaki Yasumizu, Namkwon Kim, Cyprien A. Rivier, Jeonghyeon Moon, Shohei Kojima, Benjamin Meir Jacobs, Heng-Le Chen, Nicholas Buitrago-Pocasangre, Andrew Silberfeld, Elizabeth…",
+      "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
+      "date": "2026-12-11T08:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
+    {
+      "id": "2a97f60449",
+      "title": "Author Correction: GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors",
+      "link": "https://www.nature.com/articles/s43018-026-01322-z",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Franz J. Zemp, Zackariah Breckenridge, Hyojin Song, Gurveer S. Gill, Taye L. Louie, Kiran Narta, Hongrui Liu, Yeon Suh, Louisa Guignard, Edna Ayerim Mandujano-Tinoco, Nicolás…",
+      "summary": "Nature Cancer, Published online: 11 December 2026; doi:10.1038/s43018-026-01322-z Author Correction: GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors",
+      "date": "2026-12-11T00:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
+    {
+      "id": "7ad9110720",
+      "title": "Author Correction: A T cell receptor targeting a recurrent driver mutation in FLT3 mediates elimination of primary human acute myeloid leukemia in vivo",
+      "link": "https://www.nature.com/articles/s43018-026-01321-0",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Eirini Giannakopoulou, Madeleine Lehander, Stina Virding Culleton, Weiwen Yang, Yingqian Li, Terhi Karpanen, Tetsuichi Yoshizato, Even H. Rustad, Morten Milek Nielsen, Ravi Chand…",
+      "summary": "Nature Cancer, Published online: 11 December 2026; doi:10.1038/s43018-026-01321-0 Author Correction: A T cell receptor targeting a recurrent driver mutation in FLT3 mediates elimination of primary human acute myeloid leukemia in vivo",
+      "date": "2026-12-11T00:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
+    {
+      "id": "2a28a3e21a",
+      "title": "Bridging post-sepsis complications with accelerated biological aging for targeted therapies",
+      "link": "https://www.nature.com/articles/s41590-026-02712-2",
+      "journal": "Nature Immunology",
+      "category": "Original Article",
+      "authors": "Krystallenia Paniskaki, Athanasios Ziogas, Evangelos Giamarellos-Bourboulis, Jaap ten Oever, Mihai G. Netea",
+      "summary": "Nature Immunology, Published online: 11 December 2026; doi:10.1038/s41590-026-02712-2 Netea and colleagues review persistent inflammation, immunosuppression and catabolism syndrome (PICS), focusing on potential strategies to counteract the acceleration of immune aging induced by sepsis or severe infections, either…",
+      "date": "2026-12-11T00:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
     {
       "id": "13d8c1d9e4",
       "title": "A foundation model integrates spatial proteomics datasets",
@@ -31,6 +86,17 @@
       "category": "Original Article",
       "authors": "Huan Yun, Jie Hu, Vishal Sarsani, Xavier Loffree, Kai Luo, Buu Truong, Fenglei Wang, Magdalena Sevilla-Gonzalez, Deirdre K. Tobias, Daniela Sotres-Alvarez, Jianwen Cai, Bharat…",
       "summary": "Nature Metabolism, Published online: 10 December 2026; doi:10.1038/s42255-026-01671-0 Multi-omics analyses across five prospective cohorts identify metabolomic signatures for eight dietary patterns that robustly capture diet-related metabolic variation and are more strongly associated with incident type 2 diabetes…",
+      "date": "2026-12-10T00:00:00Z",
+      "date_display": "10 Dec 2026"
+    },
+    {
+      "id": "be9b5fcc5a",
+      "title": "Efficacy and Bystander Effects of EGFR-Targeting 40H3 Antibody–Drug Conjugates in Glioblastoma PDX Models",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2861/790432/Efficacy-and-Bystander-Effects-of-EGFR-Targeting",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Abstract EGFR is amplified and overexpressed in approximately half of glioblastomas (GBM) and is a promising target for antibody–drug conjugate (ADC) therapy in this disease. In this study, five different payloads were screened for cytotoxicity across five GBM patient-derived xenograft (PDX) lines, and two compounds…",
       "date": "2026-12-10T00:00:00Z",
       "date_display": "10 Dec 2026"
     },
@@ -110,28 +176,6 @@
       "summary": "Abstract Blockade of the programmed cell death protein 1 (PD-1)/programmed cell death ligand 1 (PD-L1) axis has transformed cancer immunotherapy, yet many patients fail to achieve durable responses. Although Fc glycoengineering by defucosylation is well established to enhance NK cell–mediated antibody-dependent…",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
-    },
-    {
-      "id": "cc2f7b4ddd",
-      "title": "Bispecific antibody targeted treatment in multiple myeloma",
-      "link": "https://www.nature.com/articles/s43018-026-01303-2",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Vincenzo Giacco",
-      "summary": "Nature Cancer, Published online: 08 December 2026; doi:10.1038/s43018-026-01303-2 Bispecific antibody targeted treatment in multiple myeloma",
-      "date": "2026-12-08T00:00:00Z",
-      "date_display": "8 Dec 2026"
-    },
-    {
-      "id": "93c0194fa4",
-      "title": "Retraction Note: Characterization of cis-regulatory elements and functional variants in colorectal cancer using epigenomics and CRISPRi screenings",
-      "link": "https://www.nature.com/articles/s43018-026-01317-w",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Zequn Lu, Can Chen, Heng Zhang, Bin Li, Yizhuo Liu, Jiayi Guo, Runying Xu, Ke Shi, Qianying Ma, Ming Zhang, Yimin Cai, Jinyu Huang, Hui Geng, Linyun Fan, Caibo Ning, Yanmin Li…",
-      "summary": "Nature Cancer, Published online: 08 December 2026; doi:10.1038/s43018-026-01317-w Retraction Note: Characterization of cis-regulatory elements and functional variants in colorectal cancer using epigenomics and CRISPRi screenings",
-      "date": "2026-12-08T00:00:00Z",
-      "date_display": "8 Dec 2026"
     },
     {
       "id": "86fdb33752",
@@ -860,17 +904,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "cc5db682d2",
-      "title": "Vaccinology 2.0",
-      "link": "https://www.nature.com/articles/s41590-026-02725-x",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02725-x The COVID-19 pandemic highlighted the success of vaccine development, but more improvements in vaccine design, equity, manufacturing and changes in public health policy are warranted.",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
       "id": "453477bd53",
       "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00443-7?rss=yes",
@@ -1287,39 +1320,6 @@
       "summary": "Yang et al. develop MetLLM, a transformer-based model that learns bile acid structural modification patterns, and MetSpace, an AI-guided chemical-space resource of 3,900 prioritized candidates. Integrated with LC-HRMS/MS, this framework expands bile acid discovery in human feces and identifies MS2141, which modulates…",
       "date": "2026-10-27T00:00:00Z",
       "date_display": "27 Oct 2026"
-    },
-    {
-      "id": "5d69d75628",
-      "title": "Human brain cellular xenografts in neuroimmunology and beyond",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00398-5?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Nicola Fattorelli, Anna Martinez-Muriana, V. Hugh Perry, Renzo Mancuso",
-      "summary": "Human brain cellular xenograft (HBCX) models are emerging as a system to study human brain physiology and pathology in vivo. Mancuso and colleagues discuss how HBCXs enable in vivo interrogation of human-specific brain cell biology, neuroimmunology, disease modeling, and genetic risk and their potential for functional…",
-      "date": "2026-10-26T00:00:00Z",
-      "date_display": "26 Oct 2026"
-    },
-    {
-      "id": "b2e3df248e",
-      "title": "A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease",
-      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00401-2?rss=yes",
-      "journal": "Immunity",
-      "category": "Original Article",
-      "authors": "Thomas K. Pedersen, Tanvi Jain, Åsa Segerstolpe, Crystal Lin, Angela R. Shih, Luezhen Yuan, Orr Ashenberg, Marco E. Kaper, Shaina W. Twardus, Rocco Ricciardi, Helena Lau, James J…",
-      "summary": "Our understanding of how commensal-specific CD4+ T cells respond to intestinal inflammation is limited. Pedersen et al. define the phenotypic diversity of human CD4+ T cells recognizing a defined Bacteroidales epitope across disease settings. This revealed a TMIGD2hi Th17 phenotype that expands in inflamed tissue…",
-      "date": "2026-10-26T00:00:00Z",
-      "date_display": "26 Oct 2026"
-    },
-    {
-      "id": "04da728df0",
-      "title": "Finding MES: A hidden cell state in neuroblastoma",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00434-4?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Madeline N. Hayes, Meredith S. Irwin",
-      "summary": "In this issue of Cancer Cell, Patel et al. integrate bulk and single-cell/single-nucleus RNA sequencing with spatial transcriptomics and spatial proteomics across neuroblastoma patient-derived xenografts and annotated tumors to reveal adrenergic and mesenchymal signatures, identify distinct tumor cell populations in…",
-      "date": "2026-10-26T00:00:00Z",
-      "date_display": "26 Oct 2026"
     }
   ]
 }
