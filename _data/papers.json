@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:34:10Z",
+  "updated": "2026-12-12T21:10:40Z",
   "papers": [
     {
       "id": "d9bb3f7fd7",
@@ -53,6 +53,17 @@
       "category": "Original Article",
       "authors": "Krystallenia Paniskaki, Athanasios Ziogas, Evangelos Giamarellos-Bourboulis, Jaap ten Oever, Mihai G. Netea",
       "summary": "Nature Immunology, Published online: 11 December 2026; doi:10.1038/s41590-026-02712-2 Netea and colleagues review persistent inflammation, immunosuppression and catabolism syndrome (PICS), focusing on potential strategies to counteract the acceleration of immune aging induced by sepsis or severe infections, either…",
+      "date": "2026-12-11T00:00:00Z",
+      "date_display": "11 Dec 2026"
+    },
+    {
+      "id": "d71ef54e5b",
+      "title": "Preclinical and First-in-Human Phase I Evaluation of HH-101, an Fc-Afucosylated Anti-TIGIT Monoclonal Antibody with Enhanced Effector Function",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2872/790438/Preclinical-and-First-in-Human-Phase-I-Evaluation",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Ran Xue, Yan Zhang, Qi Dang, Jintong Du, Fang Yang, Xin Zhou, Liangfeng Zou, Guangyu Li, Pan Chen, Fengfeng Mao, Jianhua Sui, Lin Shen, Jifang Gong",
+      "summary": "Abstract Purpose: HH-101 is an Fc-afucosylated human IgG1 mAb targeting T-cell immunoreceptor with immunoglobulin and immunoreceptor tyrosine-based inhibitory motif domain (TIGIT) with enhanced Fc-mediated effector function. We report its preclinical characterization and first-in-human phase I evaluation. Patients and…",
       "date": "2026-12-11T00:00:00Z",
       "date_display": "11 Dec 2026"
     },
@@ -1307,17 +1318,6 @@
       "category": "Original Article",
       "authors": "Zexu Wei, Ranran Yu, Junnan Xu, Chenyu Tao, Aixia Zhang, Longjie Li, Xiaoshan Zhang, Jin He, Jiajun Yu, Xuhuang Xiao, Jiahui Guo, Tong Wang, Wei Gong, Yanbo Wang, Chen-Yu Zhang…",
       "summary": "Maternal postnatal depression enriches specific microRNAs in breastmilk small extracellular vesicles. Through breastfeeding, these microRNAs are delivered to the offspring hypothalamus, where they suppress mGluR8 in neurons projecting to the hippocampus, thereby disrupting calcium activity and newborn neuron…",
-      "date": "2026-10-27T00:00:00Z",
-      "date_display": "27 Oct 2026"
-    },
-    {
-      "id": "072f3b609c",
-      "title": "AI-guided discovery and expansion of the human bile acid landscape",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00437-7?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Tianbiao Yang, Changliang Yao, Junliang Kuang, Lu Wang, Aihua Zhao, Dan Zheng, Yuanyuan Chen, Lu Liu, Qingpeng Zhang, Tianlu Chen, Ke Lan, Zhanguo Wang, Jeremy K. Nicholson…",
-      "summary": "Yang et al. develop MetLLM, a transformer-based model that learns bile acid structural modification patterns, and MetSpace, an AI-guided chemical-space resource of 3,900 prioritized candidates. Integrated with LC-HRMS/MS, this framework expands bile acid discovery in human feces and identifies MS2141, which modulates…",
       "date": "2026-10-27T00:00:00Z",
       "date_display": "27 Oct 2026"
     }
