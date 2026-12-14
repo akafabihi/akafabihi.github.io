@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-13T20:31:14Z",
+  "updated": "2026-12-14T23:44:24Z",
   "papers": [
+    {
+      "id": "a7c2b4e94d",
+      "title": "MRG004A, an antibody–drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
+      "link": "https://www.nature.com/articles/s43018-026-01281-5",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Xianjun Yu, Jian Zhang, Si Shi, Jianzhen Shan, Xiaohua Wu, Rujiao Liu, Zhen Liu, Shuiping Gao, Miaoyan Wei, Ping Zhang, Qian Tan, Heshui Wu, Zhiqiang Liu, Hong Zhao, Xiao Chen…",
+      "summary": "Nature Cancer, Published online: 14 December 2026; doi:10.1038/s43018-026-01281-5 Park and colleagues present results from a phase Ia/b study, showing the safety, pharmacokinetics and preliminary antitumor activity of the tissue-factor-targeting antibody–drug conjugate MRG004A in advanced solid tumors and pancreatic…",
+      "date": "2026-12-14T00:00:00Z",
+      "date_display": "14 Dec 2026"
+    },
+    {
+      "id": "57c1f74d39",
+      "title": "Author Correction: Chimeric antigen receptor-engineered ILC2s for targeted immune regulation",
+      "link": "https://www.nature.com/articles/s41590-026-02777-z",
+      "journal": "Nature Immunology",
+      "category": "Original Article",
+      "authors": "Siavash Mashhouri, Sinthuja Jegatheeswaran, Sarah J. Colpitts, Jessica A. Mathews, Kyle T. Reid, Megan K. Levings, Sarah Q. Crome",
+      "summary": "Nature Immunology, Published online: 14 December 2026; doi:10.1038/s41590-026-02777-z Author Correction: Chimeric antigen receptor-engineered ILC2s for targeted immune regulation",
+      "date": "2026-12-14T00:00:00Z",
+      "date_display": "14 Dec 2026"
+    },
     {
       "id": "d9bb3f7fd7",
       "title": "DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation",
@@ -141,17 +163,6 @@
       "category": "Original Article",
       "authors": "",
       "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01247-7 The National Cancer Institute’s Patient-Derived Models Repository represents one of the largest and most comprehensive collections of patient-derived cancer xenografts, organoids and cell cultures. The models are all annotated with…",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
-    },
-    {
-      "id": "552b3c6255",
-      "title": "Ex vivo senescence modulation of T cells allows scalable universal effector cell therapies",
-      "link": "https://www.nature.com/articles/s43018-026-01285-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Deepali Malhotra, Ariel L. Raybuck, Madison N. Temples, Bhaumik Pandya, Afua A. Akuffo, Jessica Tong, Emily C. Jennings, Lauren Zebertavage, Kelly McGlinchey, Junchen Gu…",
-      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01285-1 Malhotra et al. show that genetic engineering senescence-related genes in T cells during ex vivo culture prolongs their proliferative expansion without impairing their functionality, thus achieving higher yields for adoptive cell…",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
     },
@@ -398,6 +409,39 @@
       "date_display": "4 Dec 2026"
     },
     {
+      "id": "9862ab81c6",
+      "title": "MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Xinyuan Tong, Hongbin Ji",
+      "summary": "Lineage plasticity is a key driver of targeted therapy failure. In this issue of Cancer Cell, two studies identify adaptive persisters in preclinical models and patient cohorts with EGFR-mutant lung adenocarcinoma linked to therapy-induced intra-lineage and inter-lineage transitions and uncover a critical association…",
+      "date": "2026-12-04T00:00:00Z",
+      "date_display": "4 Dec 2026"
+    },
+    {
+      "id": "218c1f4ab4",
+      "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00516-7?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Matthew Zatzman, Alvaro Quintanal-Villalonga, Sohrab Salehi, Nicholas Ceglia, Jake June-Koo Lee, Amanda N. Pupo, Christina J. Falcon, Corey Lankford, Catherine Snopkowski, Umesh…",
+      "summary": "Zatzman et al. show that MAPK transcriptional output and adenocarcinoma identity are coupled in EGFR-mutant lung adenocarcinoma, declining together through disease progression. This coupling defines archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity or MAPK-low lineage plasticity…",
+      "date": "2026-12-04T00:00:00Z",
+      "date_display": "4 Dec 2026"
+    },
+    {
+      "id": "2113d73d2b",
+      "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00519-2?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Benjamin B. Morris, Monique B. Nilsson, Ethan M. Earlie, Eric E. Gardner, Ximeng Liu, David Molkentine, Xiaoxing Yu, Santiago Treviño, Hong Chen, Alexa Halliday, Yuanxin Xi, Jing…",
+      "summary": "Morris et al. show that EGFR-mutant drug-tolerant persister cells contain a population that resembles injury-associated aberrant basaloid cells, exhibits phenotypic heterogeneity, and can be identified by KRT17 expression. KRT17+ persisters are significantly enriched in human residual disease. Manipulation of KRT17 is…",
+      "date": "2026-12-04T00:00:00Z",
+      "date_display": "4 Dec 2026"
+    },
+    {
       "id": "4793b86f01",
       "title": "Tissue Factor–Specific sdAb Radiotracers for Molecular Imaging in Solid Tumors",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2810/790344/Tissue-Factor-Specific-sdAb-Radiotracers-for",
@@ -548,6 +592,17 @@
       "category": "Original Article",
       "authors": "Alexandria C. Wells, Verena M. Link, Djalma Souza Lima-Junior, Margery Smelkinson, Siddharth R. Krishnamurthy, Liang Chi, Elisha Segrist, Claudia A. Rivera, Ana Teijeiro, Nicolas…",
       "summary": "T cells that reside in barrier tissues contribute to pathogen defense and shape tissue physiology. Using sterile stressors, Wells et al. examine the nature of antigens recognized by skin-resident T cells and find that endogenous retroelement-specific CD8+ T cells accumulate in the skin in a Langerhans cell-dependent…",
+      "date": "2026-12-01T00:00:00Z",
+      "date_display": "1 Dec 2026"
+    },
+    {
+      "id": "46f9e475fd",
+      "title": "Depletion of an immature cord blood NK subset reverses trogocytosis-driven CAR NK dysfunction",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00522-2?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Ye Li, Huihui Fan, Guohui Wang, Xin Wang, Rafet Basar, Maliha Nuzhat Munir, Nadima Uprety, Rejeena Shrestha, Ludovica La Posta, Bin Liu, Jeffrey Wilson, Prashant Menon, Natalie…",
+      "summary": "(Cancer Cell 44, 1799–1814.e1–e11; September 14, 2026)",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
     },
@@ -838,6 +893,17 @@
       "date_display": "25 Nov 2026"
     },
     {
+      "id": "f190205592",
+      "title": "The myeloid-tumor lipid conversation behind glioblastoma invasion",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00514-3?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Kristie M. Torres Montero, Mai T. Dang",
+      "summary": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallarés Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential…",
+      "date": "2026-11-25T00:00:00Z",
+      "date_display": "25 Nov 2026"
+    },
+    {
       "id": "8d20710262",
       "title": "Progressive SLAMF7 downregulation is associated with terminal CD8 T-cell exhaustion and aggressive disease in renal cell carcinoma",
       "link": "https://www.nature.com/articles/s41423-026-01491-y",
@@ -904,17 +970,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "333d546bb1",
-      "title": "Exploiting immunoregulatory functions of ILC2s for CAR therapy",
-      "link": "https://www.nature.com/articles/s41590-026-02720-2",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Timotheus You Fu Halim",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02720-2 In addition to promoting type 2 immunity, group 2 innate lymphoid cells (ILC2s) also have potent immunoregulatory capacity; this underappreciated function of ILC2s is now being exploited as a potential ‘CAR ILC2’ therapy for the…",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
       "id": "453477bd53",
       "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00443-7?rss=yes",
@@ -935,6 +990,17 @@
       "summary": "A recent report by Yan et al. shows that oestrogen redirects tumour-intrinsic stimulator of interferon genes (STING) signalling to promote neutrophil extracellular trap (NET) formation, restricting antibody access to tumour-cell antigens. These findings distinguish antigen expression from therapeutic accessibility and…",
       "date": "2026-11-23T00:00:00Z",
       "date_display": "23 Nov 2026"
+    },
+    {
+      "id": "199f4a3a2e",
+      "title": "Genomic mediators of acquired resistance to immunotherapy in metastatic melanoma",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00477-0?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Julia Schiantarelli, Mouadh Benamar, Jihye Park, Haley E. Sax, Giacomo Oliveira, Alice Bosma-Moody, Katie M. Campbell, David Liu, Douglas B. Johnson, Scott Rodig, Catherine J. Wu…",
+      "summary": "(Cancer Cell 43, 308–316.e1–e6; February 10, 2025)",
+      "date": "2026-11-19T00:00:00Z",
+      "date_display": "19 Nov 2026"
     },
     {
       "id": "872272ee5a",
@@ -1036,6 +1102,28 @@
       "date_display": "16 Nov 2026"
     },
     {
+      "id": "af5288da22",
+      "title": "Antibiotics counteracting tumor-promoting dysbiosis in colorectal cancer",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00479-4?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Laurence Zitvogel, Marine Fidelle, Guido Kroemer",
+      "summary": "Antibiotics usually sabotage immune checkpoint blockade. In this issue of Cancer Cell, Jiang et al. report that pulsed, anaerobe-directed metronidazole added to an anti-PD-1 antibody and a VEGF receptor inhibitor achieved encouraging progression-free survival in Fusobacterium nucleatum-positive microsatellite-stable…",
+      "date": "2026-11-13T00:00:00Z",
+      "date_display": "13 Nov 2026"
+    },
+    {
+      "id": "6a7f2015f6",
+      "title": "Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Shanshan Jiang, Xiaolin Lin, Lekai Ni, Yanjie Zhang, Haoyan Chen, Chuan Liu, Haihua Yuan, Ziran Kang, Jiali Jiao, Ting Han, Meng Zhuo, Xiuqi Wu, Jingyi Zhou, Rongze Sun, Muni Hu…",
+      "summary": "In this multicenter phase 2 clinical study, Jiang et al. report that the antimicrobial metronidazole plus tislelizumab and fruquintinib achieved encouraging clinical activity with manageable toxicity in F. nucleatum-positive MSS metastatic CRC. Metronidazole reduced F. nucleatum without widespread dysbiosis, and the…",
+      "date": "2026-11-13T00:00:00Z",
+      "date_display": "13 Nov 2026"
+    },
+    {
       "id": "9a5115fb81",
       "title": "Dendritic cell metabolism in cancer and immunity",
       "link": "https://www.nature.com/articles/s41577-026-01368-1",
@@ -1080,39 +1168,6 @@
       "date_display": "10 Nov 2026"
     },
     {
-      "id": "0f76c330a2",
-      "title": "Neutrophils are known by their neighbors in breast cancer",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00475-7?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Shengduo Pei, Lai Guan Ng",
-      "summary": "In this issue of Cancer Cell, Xu et al. combine large-scale computational pathology, spatial omics, and functional experiments to examine neutrophil organization in triple-negative breast tumors. They identify two neutrophil niches with different clinical associations: tumor-proximal neutrophils are linked to…",
-      "date": "2026-11-09T00:00:00Z",
-      "date_display": "9 Nov 2026"
-    },
-    {
-      "id": "92670bfed9",
-      "title": "A stroma-sensing TGF-β blockade reprograms CAF-myeloid niches to induce durable tumor immunity",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00473-3?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Dong Woo Kang, Jin Beom Bae, Seonho Yoo, Hyejin Kim, Pyunggang Kim, Jaewoo Mo, Jinhwan Kim, Jin Su Kim, Kwiyeom Yoon, Ye Seon Kim, Jeong Su Lee, June Myoung Kim, Min Gi Kang, Min…",
-      "summary": "Kang et al. show that anchoring a soluble TGF-β trap (FEBP-sTβRII) to FN-EDB-rich matrix overcomes fibrotic immune exclusion. This localized blockade drives IFN-γ-dependent CAF-myeloid reprogramming, enhances T cell infiltration, and establishes durable, cross-protective antitumor immunity.",
-      "date": "2026-11-09T00:00:00Z",
-      "date_display": "9 Nov 2026"
-    },
-    {
-      "id": "a848cd6b04",
-      "title": "Decoding neutrophil spatial heterogeneity and clinical implications in breast cancer",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00471-X?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Yu-Zheng Xu, Xiang-Rong Wu, Zi-Yu Qiu, Yu-Wei Li, Lei-Jie Dai, Guan-Hua Su, Hang Zhang, Hu-Yun-Long Zhang, Ming Li, Hong Lv, Yi Xiao, Shen Zhao, Minhong Shen, Yi-Zhou Jiang, Ding…",
-      "summary": "Xu et al. investigate neutrophil spatial heterogeneity by integrating AI-powered computational pathology and single-cell spatial omics in comprehensive breast cancer cohorts. They identify clinically relevant neutrophil spatial patterns and provide mechanistic insights into the underlying biology. Combining neutrophil…",
-      "date": "2026-11-09T00:00:00Z",
-      "date_display": "9 Nov 2026"
-    },
-    {
       "id": "a400e4c103",
       "title": "Parental leave in immunology—15",
       "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00295-4?rss=yes",
@@ -1122,6 +1177,17 @@
       "summary": "Kizzmekia S. Corbett-Helaire",
       "date": "2026-11-09T00:00:00Z",
       "date_display": "9 Nov 2026"
+    },
+    {
+      "id": "e0ac2cd3bb",
+      "title": "The future of early endpoints for neoadjuvant therapy",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00476-9?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Christina Yau, Laura J. Esserman",
+      "summary": "Early endpoints as surrogates for long-term outcomes are essential for treatment efficacy evaluation. In this issue of Cancer Cell, Conforti et al. report that CPS + EG and Neo-Bioscore scores predict long-term outcomes at the patient level but not at the trial level, highlighting the need for better early endpoints…",
+      "date": "2026-11-06T00:00:00Z",
+      "date_display": "6 Nov 2026"
     },
     {
       "id": "2f844810ed",
@@ -1223,39 +1289,6 @@
       "date_display": "30 Oct 2026"
     },
     {
-      "id": "6d88cca2ba",
-      "title": "Intrinsic resistance to KRAS inhibition: Interfering with interferon",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00436-8?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Borja Miguel-López, Matthias Drosten",
-      "summary": "In this issue of Cancer Cell, Zhang et al. perform multi-omics profiling on a large collection of patient-derived pancreatic ductal adenocarcinoma organoids to elucidate the mechanisms underlying intrinsic resistance to KRAS inhibition. This work identifies suppression of innate immune signaling through sustained MYC…",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
-    },
-    {
-      "id": "795e5b14bf",
-      "title": "A sex-specific platelet switch controls anti-tumor immunity in glioblastoma",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00470-8?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Anthony R. Sloan, George Bukenya, Gavin P. Tannish, Daniel J. Silver, Anu Aggarwal, Juyeun Lee, Daniel Rosoff, Tyler J. Alban, Ivan Juric, Shikha Parsai, Vargab Baruah, Tyler…",
-      "summary": "Sloan et al. show that platelets suppress anti-tumor immunity through PAR4 signaling in glioblastoma. Blocking PAR4 selectively benefits females by enhancing estrogen receptor β-dependent CD8+ T cell responses, uncovering a mechanism that links thrombosis, sex differences, and immunotherapy and suggesting new…",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
-    },
-    {
-      "id": "07bc095007",
-      "title": "KRASG12D-targeted therapy sensitivity depends on interferon signaling activation in pancreatic cancer",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00467-8?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Yehan Zhang, Shijie Tang, Yi Zhang, Jiahui Liu, Xiaohan Shi, Yikai Li, Yunguang Li, Huan Wang, Chaoliang Zhong, Maoyuan Sun, Wenjie Li, Yiqin Zhu, Weiwei Yang, Yun Zhao, Shiwei…",
-      "summary": "Zhang et al. show that intrinsic resistance to KRASG12D-targeted therapy in pancreatic cancer is driven by suppressed interferon signaling associated with sustained MYC activity. Activation of interferon pathways, particularly via IFN-β, resensitizes resistant tumors and synergizes with KRAS inhibitors, revealing…",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
-    },
-    {
       "id": "e22c0cce68",
       "title": "Trends at 50: a mission that matters",
       "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00300-5?rss=yes",
@@ -1287,39 +1320,6 @@
       "summary": "Kondo, Ando, Moraly, et al. discover an association between fever burden and reduced CAR T cell response in pediatric leukemia patients and uncover a hyperthermia-induced metabolic bottleneck linking impaired arginine metabolism to translational dysfunction. Arginine restores translation and effector function, with…",
       "date": "2026-10-28T00:00:00Z",
       "date_display": "28 Oct 2026"
-    },
-    {
-      "id": "8ef5786264",
-      "title": "Emerging roles of microtubules in directional cardiomyocyte remodeling",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00210-2?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "Emily A. Scarborough, Keita Uchida, Benjamin L. Prosser",
-      "summary": "Past research has long hinted at a connection between microtubules and the growth of the heart. Here, we highlight a new role for microtubules in directing cardiomyocyte hypertrophy by altering protein translation and intercellular adhesion and discuss how these findings illuminate open questions in cardiac remodeling.",
-      "date": "2026-10-28T00:00:00Z",
-      "date_display": "28 Oct 2026"
-    },
-    {
-      "id": "89fb2eccb6",
-      "title": "Antibiotics and outcomes of cancer immunotherapy: An updated meta-analysis and clinical applications",
-      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00431-9?rss=yes",
-      "journal": "Cancer Cell",
-      "category": "Original Article",
-      "authors": "Serena Porcari, Laura A. Bolte, Johannes R. Björk, Arielle Elkrief, Lisa Derosa, Margherita Ferrari, Angelo Maria Pezzullo, Andrea Severino, William Fusco, Meriem Messaoudene…",
-      "summary": "Antibiotic-induced dysbiosis is increasingly recognized as a driver of resistance to immune checkpoint inhibitors, yet its clinical impact across cancer immunotherapy has lacked a comprehensive, up-to-date assessment. Porcari et al. report an updated meta-analysis of 116 cohorts and nearly 98,000 ICI-treated patients…",
-      "date": "2026-10-27T00:00:00Z",
-      "date_display": "27 Oct 2026"
-    },
-    {
-      "id": "c235472a40",
-      "title": "Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00436-5?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Zexu Wei, Ranran Yu, Junnan Xu, Chenyu Tao, Aixia Zhang, Longjie Li, Xiaoshan Zhang, Jin He, Jiajun Yu, Xuhuang Xiao, Jiahui Guo, Tong Wang, Wei Gong, Yanbo Wang, Chen-Yu Zhang…",
-      "summary": "Maternal postnatal depression enriches specific microRNAs in breastmilk small extracellular vesicles. Through breastfeeding, these microRNAs are delivered to the offspring hypothalamus, where they suppress mGluR8 in neurons projecting to the hippocampus, thereby disrupting calcium activity and newborn neuron…",
-      "date": "2026-10-27T00:00:00Z",
-      "date_display": "27 Oct 2026"
     }
   ]
 }
