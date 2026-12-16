@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-16T01:41:19Z",
+  "updated": "2026-12-16T16:25:34Z",
   "papers": [
+    {
+      "id": "ea76b41e45",
+      "title": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF -mutant anaplastic thyroid cancer with clonal hematopoiesis",
+      "link": "https://www.nature.com/articles/s43018-026-01294-0",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Vera Tiedje, Pablo Sánchez Vela, Julie L. Yang, Brian R. Untch, Aaron J. Stonestrom, Stephanie Lobaugh, Jillian Greenberg, Matthew Wereski, Yujin Choi, Yingqian Zhan, Laura…",
+      "summary": "Nature Cancer, Published online: 16 December 2026; doi:10.1038/s43018-026-01294-0 Tiedje, Sánchez Vela and colleagues show that TET2-mutant macrophages accumulate in BRAF-mutant anaplastic thyroid cancer and promote BRAF/MEK inhibitor resistance through TGFβ-family ligand overexpression, whose inhibition restored…",
+      "date": "2026-12-16T00:00:00Z",
+      "date_display": "16 Dec 2026"
+    },
+    {
+      "id": "ad8dec55b8",
+      "title": "Feeding dendritic cell anti-cancer defences",
+      "link": "https://www.nature.com/articles/s42255-026-01676-9",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Christina M. Bebber, Silvia von Karstedt",
+      "summary": "Nature Metabolism, Published online: 16 December 2026; doi:10.1038/s42255-026-01676-9 Dietary fat composition can tune anti-tumour immunity. Awasthi et al. show that n-3, but not n-6, polyunsaturated fatty acids protect dendritic cells from ferroptosis, thereby improving immunotherapeutic approaches.",
+      "date": "2026-12-16T00:00:00Z",
+      "date_display": "16 Dec 2026"
+    },
+    {
+      "id": "2412366a84",
+      "title": "Dietary polyunsaturated fatty acids programme dendritic cell function through NRF2-dependent regulation of ferroptosis",
+      "link": "https://www.nature.com/articles/s42255-026-01674-x",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Deepika Awasthi, Erin K. McMinn, Kaushik Sen, Camilla Salvagno, Yongfeng He, Sung-Min Hwang, Tito A. Sandoval, Chang-Suk Chae, Wiam A. M. Madani, Daniel Min, Chen Tan, Govindaiah…",
+      "summary": "Nature Metabolism, Published online: 16 December 2026; doi:10.1038/s42255-026-01674-x Dietary polyunsaturated fatty acid composition is a modifiable determinant of dendritic cell redox homeostasis and function, thereby shaping antitumour responses to dendritic cell-based immunotherapy and immune checkpoint blockade.",
+      "date": "2026-12-16T00:00:00Z",
+      "date_display": "16 Dec 2026"
+    },
     {
       "id": "e966cfe0ae",
       "title": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity",
@@ -42,6 +75,17 @@
       "category": "Original Article",
       "authors": "Tianheng Hou, Richard L. Watson, Alexander H. Bedard, Wei-Yuan Hsieh, Jonathan Quintana, Baolong Su, Amara C. Thind, Juliette N. Uy, Clay F. Semenkovich, Peter J. Bradley, Peter…",
       "summary": "Cellular & Molecular Immunology, Published online: 15 December 2026; doi:10.1038/s41423-026-01493-w Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity",
+      "date": "2026-12-15T00:00:00Z",
+      "date_display": "15 Dec 2026"
+    },
+    {
+      "id": "45c89ffc8b",
+      "title": "A First-in-Human, Phase I Trial of MK-6598, an Inhibitor of the Immune Checkpoint IL4I1, with or without Pembrolizumab for Advanced Solid Tumors",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2904/790487/A-First-in-Human-Phase-I-Trial-of-MK-6598-an",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Markus Joerger, Nicolas Mach, Rahima Jamal, Anastasios Stathis, Steven F. Powell, Dagmar Hess, Andrey Loboda, Michael E. Lassman, Carolina Cabral, Chiara C. Kemal, Yao Chen…",
+      "summary": "Abstract Purpose: Interleukin 4 induced 1 (IL4I1) is an immunometabolic enzyme with an immunosuppressive role in the tumor microenvironment. High IL4I1 expression is associated with suppressed antitumor immunity and enhanced metastasis. MK-6598 is a novel, small-molecule inhibitor of IL4I1. This first-in-human study…",
       "date": "2026-12-15T00:00:00Z",
       "date_display": "15 Dec 2026"
     },
@@ -196,17 +240,6 @@
       "category": "Original Article",
       "authors": "Julieta Alfonso",
       "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01316-x Metabolic rewiring in glioma fuels tumor–neuron interactions",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
-    },
-    {
-      "id": "546661763f",
-      "title": "Perioperative immunotherapy in muscle-invasive bladder cancer",
-      "link": "https://www.nature.com/articles/s43018-026-01302-3",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Vincenzo Giacco",
-      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01302-3 Perioperative immunotherapy in muscle-invasive bladder cancer",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
     },
@@ -860,28 +893,6 @@
       "date_display": "27 Nov 2026"
     },
     {
-      "id": "0452b2ac9a",
-      "title": "Author Correction: NUFIP1 integrates amino acid sensing and DNA damage response to maintain the intestinal homeostasis",
-      "link": "https://www.nature.com/articles/s42255-026-01681-y",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Hui Ming, Jing Tan, Si-Yi Cao, Cheng-Ping Yu, Yu-Ting Qi, Chao Wang, Lei Zhang, Ying Liu, Jian Yuan, Miao Yin, Qun-Ying Lei",
-      "summary": "Nature Metabolism, Published online: 26 November 2026; doi:10.1038/s42255-026-01681-y Author Correction: NUFIP1 integrates amino acid sensing and DNA damage response to maintain the intestinal homeostasis",
-      "date": "2026-11-26T00:00:00Z",
-      "date_display": "26 Nov 2026"
-    },
-    {
-      "id": "c10bc99f81",
-      "title": "Author Correction: The hepatic clock synergizes with HIF-1α to regulate nucleotide availability during liver damage repair",
-      "link": "https://www.nature.com/articles/s42255-026-01686-7",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Linyuan Peng, Siliang Xiang, Tianzhi Wang, Mei Yang, Yajun Duan, Xiaoyu Ma, Su Li, Cong Yu, Xin Zhang, Haiyang Hu, Zuojun Liu, Jie Sun, Chunmeng Sun, Chen Wang, Baohua Liu…",
-      "summary": "Nature Metabolism, Published online: 26 November 2026; doi:10.1038/s42255-026-01686-7 Author Correction: The hepatic clock synergizes with HIF-1α to regulate nucleotide availability during liver damage repair",
-      "date": "2026-11-26T00:00:00Z",
-      "date_display": "26 Nov 2026"
-    },
-    {
       "id": "03f474382a",
       "title": "Author Correction: An IFNγ-dependent immune–endocrine circuit lowers blood glucose to potentiate the innate antiviral immune response",
       "link": "https://www.nature.com/articles/s41590-026-02757-3",
@@ -1307,17 +1318,6 @@
       "category": "Review Article",
       "authors": "The Trends Editorial Team",
       "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
-    },
-    {
-      "id": "cb865ead5c",
-      "title": "Neutrophils: ain’t nobody gonna break my stride",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00298-X?rss=yes",
-      "journal": "Trends in Immunology",
-      "category": "Review Article",
-      "authors": "Filipe R.M.B. Oliveira, Rose Binley-Ewing, Paul Kubes",
-      "summary": "A recent report by Deygas et al. shows how neutrophils navigate narrow skin capillaries without slowing down. They squeeze through tiny channels while maintaining velocity, a feat that neutrophils, but not other immune cells, seem to possess. This spotlight highlights these findings and discusses why neutrophils…",
       "date": "2026-10-29T00:00:00Z",
       "date_display": "29 Oct 2026"
     }
