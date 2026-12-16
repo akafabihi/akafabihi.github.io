@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-14T23:44:24Z",
+  "updated": "2026-12-16T01:41:19Z",
   "papers": [
+    {
+      "id": "e966cfe0ae",
+      "title": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity",
+      "link": "https://www.nature.com/articles/s43018-026-01287-z",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Chao Wang, Yingqin Hou, Jaroslav Zak, Qinheng Zheng, Zeinab Jame-Chenarboo, Kelli A. McCord, Mengyao Wu, Ding Zhang, Shereen Chung, Yujie Shi, Jinfeng Ye, Yunlong Zhao, Brett M…",
+      "summary": "Nature Cancer, Published online: 15 December 2026; doi:10.1038/s43018-026-01287-z Wang et al. demonstrate that Siglec-7 and -9 are transferred from myeloid cells to T cells and contribute to immunosuppression. Using a lysosome-targeting chimera, they achieve lysosomal degradation of these proteins and restore T cell…",
+      "date": "2026-12-15T00:00:00Z",
+      "date_display": "15 Dec 2026"
+    },
+    {
+      "id": "d59ba313fd",
+      "title": "Nuclear isoleucine catabolism controls histone propionylation and cancer-associated transcription",
+      "link": "https://www.nature.com/articles/s42255-026-01664-z",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Christina Demetriadou, Michael C. Noji, Erick Mitchell-Velasquez, Sharan Venkatesh, Austin L. Good, Daniel S. Kantner, Mariola M. Marcinkiewicz, Adam Chatoff, Jennifer L. Pennise…",
+      "summary": "Nature Metabolism, Published online: 15 December 2026; doi:10.1038/s42255-026-01664-z Nuclear isoleucine catabolism is shown to modulate histone propionylation and thereby gene expression programmes in pancreatic cancer.",
+      "date": "2026-12-15T00:00:00Z",
+      "date_display": "15 Dec 2026"
+    },
+    {
+      "id": "8a1b8e991b",
+      "title": "NLRP6 inhibits T-cell-intrinsic IL-1β to promote the Th17 response and aggravate inflammatory bowel disease",
+      "link": "https://www.nature.com/articles/s41423-026-01497-6",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Qiaojuan Liu, Yan Liu, Guanman Li, Jianzhong He, Xiaocao Ma, Jialong Liu, Xiaosheng He, Ping Lan, Minhao Wu",
+      "summary": "Cellular & Molecular Immunology, Published online: 15 December 2026; doi:10.1038/s41423-026-01497-6 NLRP6 inhibits T-cell-intrinsic IL-1β to promote the Th17 response and aggravate inflammatory bowel disease",
+      "date": "2026-12-15T00:00:00Z",
+      "date_display": "15 Dec 2026"
+    },
+    {
+      "id": "ba62fbe860",
+      "title": "Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity",
+      "link": "https://www.nature.com/articles/s41423-026-01493-w",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Tianheng Hou, Richard L. Watson, Alexander H. Bedard, Wei-Yuan Hsieh, Jonathan Quintana, Baolong Su, Amara C. Thind, Juliette N. Uy, Clay F. Semenkovich, Peter J. Bradley, Peter…",
+      "summary": "Cellular & Molecular Immunology, Published online: 15 December 2026; doi:10.1038/s41423-026-01493-w Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity",
+      "date": "2026-12-15T00:00:00Z",
+      "date_display": "15 Dec 2026"
+    },
     {
       "id": "a7c2b4e94d",
       "title": "MRG004A, an antibody–drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
@@ -20,6 +64,17 @@
       "category": "Original Article",
       "authors": "Siavash Mashhouri, Sinthuja Jegatheeswaran, Sarah J. Colpitts, Jessica A. Mathews, Kyle T. Reid, Megan K. Levings, Sarah Q. Crome",
       "summary": "Nature Immunology, Published online: 14 December 2026; doi:10.1038/s41590-026-02777-z Author Correction: Chimeric antigen receptor-engineered ILC2s for targeted immune regulation",
+      "date": "2026-12-14T00:00:00Z",
+      "date_display": "14 Dec 2026"
+    },
+    {
+      "id": "eace11f906",
+      "title": "DDR2 Plays an Endothelial Cell–Intrinsic Role during Breast Tumor Angiogenesis and Metastasis",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2885/790461/DDR2-Plays-an-Endothelial-Cell-Intrinsic-Role",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Alessandra DiMauro, Audrey Brenot, Vasilios A. Morikis, Julien Lesage, Jade H. Weber, Anupama Melam, Jillian A. Martin, Sheila A. Stewart, Jason D. Weber, Gregory D. Longmore",
+      "summary": "Abstract Tumor angiogenesis is a process of new blood vessel formation from preexisting vessels. It is controlled by communication between tumor cells and tumor-associated stromal cells and adjacent endothelial cells (EC). In tumor cells and cancer-associated fibroblasts (CAF), the collagen receptor discoidin domain…",
       "date": "2026-12-14T00:00:00Z",
       "date_display": "14 Dec 2026"
     },
@@ -152,17 +207,6 @@
       "category": "Original Article",
       "authors": "Vincenzo Giacco",
       "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01302-3 Perioperative immunotherapy in muscle-invasive bladder cancer",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
-    },
-    {
-      "id": "47263b023d",
-      "title": "Improved preclinical models for cancer research with matched sets of patient-derived models",
-      "link": "https://www.nature.com/articles/s43018-026-01247-7",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01247-7 The National Cancer Institute’s Patient-Derived Models Repository represents one of the largest and most comprehensive collections of patient-derived cancer xenografts, organoids and cell cultures. The models are all annotated with…",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
     },
@@ -849,28 +893,6 @@
       "date_display": "25 Nov 2026"
     },
     {
-      "id": "3aabc1af00",
-      "title": "Metabolic memory in adipose tissue",
-      "link": "https://www.nature.com/articles/s42255-026-01665-y",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Olga T. Gupta, Rana K. Gupta",
-      "summary": "Nature Metabolism, Published online: 25 November 2026; doi:10.1038/s42255-026-01665-y Adipose tissue could encode a molecular memory of past physiological states, with lasting consequences for future metabolic adaptation. This Perspective examines evidence for adipose memory and its implications for obesity, weight…",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
-      "id": "694180cf96",
-      "title": "Harnessing interconnected regulated cell death programs to prime antitumor immunity for immune checkpoint blockade",
-      "link": "https://www.nature.com/articles/s41423-026-01495-8",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Gongzheng Qiu, Youyong Tang, Hao Chen, Feng Tian, Zhengjun Zhang, Guangrui Chen, Zecheng Li, Tingbo Ma, Leping Li, Wei Chong, Zhe-Sheng Chen, Changqing Jing",
-      "summary": "Cellular & Molecular Immunology, Published online: 25 November 2026; doi:10.1038/s41423-026-01495-8 Harnessing interconnected regulated cell death programs to prime antitumor immunity for immune checkpoint blockade",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
       "id": "48443b5089",
       "title": "ZMYND8 acts as an epigenetic rheostat restraining TGF-β-induced Foxp3 transcription and peripheral Treg cell differentiation",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00446-2?rss=yes",
@@ -902,17 +924,6 @@
       "summary": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallarés Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential…",
       "date": "2026-11-25T00:00:00Z",
       "date_display": "25 Nov 2026"
-    },
-    {
-      "id": "8d20710262",
-      "title": "Progressive SLAMF7 downregulation is associated with terminal CD8 T-cell exhaustion and aggressive disease in renal cell carcinoma",
-      "link": "https://www.nature.com/articles/s41423-026-01491-y",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Kyungmin Lee, Hyeonjin Bae, Jaeyeop Shin, Eunjin Lee, Junho Noh, Jaehyun Lee, Kunhee Lee, Seonhwi Park, Solhwi Lee, Yujung Jang, Yujin Lee, Youla Seong, Narae Lee, Gamin Kim, Hye…",
-      "summary": "Cellular & Molecular Immunology, Published online: 24 November 2026; doi:10.1038/s41423-026-01491-y Progressive SLAMF7 downregulation is associated with terminal CD8 T-cell exhaustion and aggressive disease in renal cell carcinoma",
-      "date": "2026-11-24T00:00:00Z",
-      "date_display": "24 Nov 2026"
     },
     {
       "id": "821c6bde1d",
@@ -1309,17 +1320,6 @@
       "summary": "A recent report by Deygas et al. shows how neutrophils navigate narrow skin capillaries without slowing down. They squeeze through tiny channels while maintaining velocity, a feat that neutrophils, but not other immune cells, seem to possess. This spotlight highlights these findings and discusses why neutrophils…",
       "date": "2026-10-29T00:00:00Z",
       "date_display": "29 Oct 2026"
-    },
-    {
-      "id": "9120afa196",
-      "title": "Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00439-0?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Taisuke Kondo, Makoto Ando, Josquin Moraly, Justyn DuSold, Abdallah Abdelmaksoud, Hannah W. Song, Lakshmi Balagopalan, Dongya Jia, Laetitia Racine, Andy D. Tran, Sooraj Achar…",
-      "summary": "Kondo, Ando, Moraly, et al. discover an association between fever burden and reduced CAR T cell response in pediatric leukemia patients and uncover a hyperthermia-induced metabolic bottleneck linking impaired arginine metabolism to translational dysfunction. Arginine restores translation and effector function, with…",
-      "date": "2026-10-28T00:00:00Z",
-      "date_display": "28 Oct 2026"
     }
   ]
 }
