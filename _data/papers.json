@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-16T16:25:34Z",
+  "updated": "2026-12-17T12:00:10Z",
   "papers": [
+    {
+      "id": "b4ab11d61a",
+      "title": "Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
+      "link": "https://www.nature.com/articles/s41423-026-01502-y",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Mingxia Jiang, Binghe Xu",
+      "summary": "Cellular & Molecular Immunology, Published online: 17 December 2026; doi:10.1038/s41423-026-01502-y Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
+      "date": "2026-12-17T00:00:00Z",
+      "date_display": "17 Dec 2026"
+    },
     {
       "id": "ea76b41e45",
       "title": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF -mutant anaplastic thyroid cancer with clonal hematopoiesis",
@@ -9,6 +20,17 @@
       "category": "Original Article",
       "authors": "Vera Tiedje, Pablo Sánchez Vela, Julie L. Yang, Brian R. Untch, Aaron J. Stonestrom, Stephanie Lobaugh, Jillian Greenberg, Matthew Wereski, Yujin Choi, Yingqian Zhan, Laura…",
       "summary": "Nature Cancer, Published online: 16 December 2026; doi:10.1038/s43018-026-01294-0 Tiedje, Sánchez Vela and colleagues show that TET2-mutant macrophages accumulate in BRAF-mutant anaplastic thyroid cancer and promote BRAF/MEK inhibitor resistance through TGFβ-family ligand overexpression, whose inhibition restored…",
+      "date": "2026-12-16T00:00:00Z",
+      "date_display": "16 Dec 2026"
+    },
+    {
+      "id": "3c5125d78e",
+      "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+      "link": "https://www.nature.com/articles/s43018-026-01277-1",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Nikita Bhalerao, Calvin Johnson, Yamini Ogoti, Jessica Peura, Paula Vo, Brennon Berard, Qingbo Chen, Ekaterina D. Korobkina, Faith N. Keller, Maximilian Wengyn, Robert J. Norgard…",
+      "summary": "Nature Cancer, Published online: 16 December 2026; doi:10.1038/s43018-026-01277-1 Bhalerao et al. show in preclinical models that PTHrP secreted by pancreatic ductal adenocarcinoma cells activates adipocyte PTH1R, leading to cancer-associated adipose wasting through the suppression of de novo lipogenesis.",
       "date": "2026-12-16T00:00:00Z",
       "date_display": "16 Dec 2026"
     },
@@ -31,6 +53,17 @@
       "category": "Original Article",
       "authors": "Deepika Awasthi, Erin K. McMinn, Kaushik Sen, Camilla Salvagno, Yongfeng He, Sung-Min Hwang, Tito A. Sandoval, Chang-Suk Chae, Wiam A. M. Madani, Daniel Min, Chen Tan, Govindaiah…",
       "summary": "Nature Metabolism, Published online: 16 December 2026; doi:10.1038/s42255-026-01674-x Dietary polyunsaturated fatty acid composition is a modifiable determinant of dendritic cell redox homeostasis and function, thereby shaping antitumour responses to dendritic cell-based immunotherapy and immune checkpoint blockade.",
+      "date": "2026-12-16T00:00:00Z",
+      "date_display": "16 Dec 2026"
+    },
+    {
+      "id": "cd9270b3c0",
+      "title": "PRELID2 on Chromosome 5q Is Associated with Angiogenic and Oxidative Phosphorylation–Defined Tumor States in Clear-cell Renal Cell Carcinoma",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2914/790501/PRELID2-on-Chromosome-5q-Is-Associated-with",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Renpei Kato, Yosuke Matsushita, Yosui Nojima, Kenji Mizuguchi, Wataru Obara, Toyomasa Katagiri",
+      "summary": "Abstract Chromosome 5q gain is among the most frequent copy-number alterations in clear-cell renal cell carcinoma (ccRCC), but the genes that mediate its effects remain unclear. We examined whether the survival association of PRELID2, a nuclear-encoded mitochondrial protein on 5q, depends on the tumor’s angiogenic and…",
       "date": "2026-12-16T00:00:00Z",
       "date_display": "16 Dec 2026"
     },
@@ -231,17 +264,6 @@
       "summary": "Abstract EGFR is amplified and overexpressed in approximately half of glioblastomas (GBM) and is a promising target for antibody–drug conjugate (ADC) therapy in this disease. In this study, five different payloads were screened for cytotoxicity across five GBM patient-derived xenograft (PDX) lines, and two compounds…",
       "date": "2026-12-10T00:00:00Z",
       "date_display": "10 Dec 2026"
-    },
-    {
-      "id": "890ffc51aa",
-      "title": "Metabolic rewiring in glioma fuels tumor–neuron interactions",
-      "link": "https://www.nature.com/articles/s43018-026-01316-x",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Julieta Alfonso",
-      "summary": "Nature Cancer, Published online: 09 December 2026; doi:10.1038/s43018-026-01316-x Metabolic rewiring in glioma fuels tumor–neuron interactions",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
     },
     {
       "id": "4618b4be64",
@@ -838,17 +860,6 @@
       "date_display": "30 Nov 2026"
     },
     {
-      "id": "ea52088811",
-      "title": "Targeting Interleukin-10 as a novel tumor microenvironment antigen for cancer immunotherapy",
-      "link": "https://www.nature.com/articles/s41423-026-01498-5",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Lucía Lara de la Torre, Josephine Hallundbæk Ruders, Marc Nihøj Klausen, Hannah Jorinde Glöckner, María Pérez Penco, Sarah Rosenberg Asmussen, Rasmus Erik Johansson Mortensen…",
-      "summary": "Cellular & Molecular Immunology, Published online: 29 November 2026; doi:10.1038/s41423-026-01498-5 Targeting Interleukin-10 as a novel tumor microenvironment antigen for cancer immunotherapy",
-      "date": "2026-11-29T00:00:00Z",
-      "date_display": "29 Nov 2026"
-    },
-    {
       "id": "025a50072f",
       "title": "Author Correction: Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
       "link": "https://www.nature.com/articles/s41590-026-02759-1",
@@ -1309,17 +1320,6 @@
       "summary": "van Grinsven et al. combine tenfold expansion microscopy with a volumetric fluorescence averaging tool to map the human airway basal body at nanoscale resolution. They resolve the 3D organization of more than 20 proteins and assess the function of a subset of proteins in the organization of the apical microtubule…",
       "date": "2026-10-30T00:00:00Z",
       "date_display": "30 Oct 2026"
-    },
-    {
-      "id": "e22c0cce68",
-      "title": "Trends at 50: a mission that matters",
-      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00300-5?rss=yes",
-      "journal": "Trends in Immunology",
-      "category": "Review Article",
-      "authors": "The Trends Editorial Team",
-      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
-      "date": "2026-10-29T00:00:00Z",
-      "date_display": "29 Oct 2026"
     }
   ]
 }
