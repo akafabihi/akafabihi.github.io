@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-17T12:00:10Z",
+  "updated": "2026-12-18T11:42:58Z",
   "papers": [
+    {
+      "id": "361ec4170c",
+      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
+      "link": "https://www.nature.com/articles/s42255-026-01666-x",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Lídia Cedó, Teresa Villanueva-Carmona, Brenno Astiarraga, Jacqueline A. Koehler, Catalina Núñez-Roa, Pau Caro, M-Mar Rodríguez-Peña, Erika Scholz, Nademah Tamkin, Marta…",
+      "summary": "Nature Metabolism, Published online: 18 December 2026; doi:10.1038/s42255-026-01666-x Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice.",
+      "date": "2026-12-18T00:00:00Z",
+      "date_display": "18 Dec 2026"
+    },
+    {
+      "id": "f1dacbb044",
+      "title": "Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p–HBEGF targeting",
+      "link": "https://www.nature.com/articles/s41423-026-01511-x",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Jianqiang Chen, Shuya Qiao, Qing Yu, Wen Lin, Chenyu Wang, Jiajiao Zhou, Danrui Zhao, Po Liu, Yijun Shen, Hu Tan, Huajun Feng, Xuefeng Fei, Zhijian Cai, Jiaoli Wang",
+      "summary": "Cellular & Molecular Immunology, Published online: 18 December 2026; doi:10.1038/s41423-026-01511-x Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p–HBEGF targeting",
+      "date": "2026-12-18T00:00:00Z",
+      "date_display": "18 Dec 2026"
+    },
+    {
+      "id": "f53e5df201",
+      "title": "Author Correction: Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis",
+      "link": "https://www.nature.com/articles/s41590-026-02794-y",
+      "journal": "Nature Immunology",
+      "category": "Original Article",
+      "authors": "Santosh K. Panda, Patrick F. Rodrigues, Jose L. Fachi, Yizhou A. Liu, Shitong Wu, Raki Sudan, Hao-Wei Chang, Wandy L. Beatty, Tihana Trsan, Mohammad Habibi, Brian N. Finck, Susan…",
+      "summary": "Nature Immunology, Published online: 17 December 2026; doi:10.1038/s41590-026-02794-y Author Correction: Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis",
+      "date": "2026-12-17T00:00:00Z",
+      "date_display": "17 Dec 2026"
+    },
     {
       "id": "b4ab11d61a",
       "title": "Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
@@ -9,6 +42,17 @@
       "category": "Original Article",
       "authors": "Mingxia Jiang, Binghe Xu",
       "summary": "Cellular & Molecular Immunology, Published online: 17 December 2026; doi:10.1038/s41423-026-01502-y Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
+      "date": "2026-12-17T00:00:00Z",
+      "date_display": "17 Dec 2026"
+    },
+    {
+      "id": "c038f6126d",
+      "title": "Resistance to First-generation TRK Inhibitor Therapy in NTRK Fusion–Positive Adult and Pediatric Cancers Conditions Next-generation TRK Inhibitor Activity: A Phase I Study of Selitrectinib",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2925/790521/Resistance-to-First-generation-TRK-Inhibitor",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Abstract Purpose: Next-generation tropomyosin receptor kinase (TRK) inhibitor benefit in neurotrophic receptor tyrosine kinase ( NTRK ) fusion–positive cancers has not been prospectively characterized in relation to the wide variety of first-generation TRK inhibitor resistance mechanisms. Data from the global…",
       "date": "2026-12-17T00:00:00Z",
       "date_display": "17 Dec 2026"
     },
@@ -585,17 +629,6 @@
       "date_display": "2 Dec 2026"
     },
     {
-      "id": "4b879bbc80",
-      "title": "Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX -deleted neuroblastoma",
-      "link": "https://www.nature.com/articles/s41423-026-01476-x",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Magdalena Rados, Sara Wernig-Zorc, Eva Bozsaky, Celine Prakash, Miriam Abele, Michelle C. Buri, Viktoria Humhal-Zeller, Ines Neuwirth, Faith O. David, Maaike Bos, Eva Maria Putz…",
-      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01476-x Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX -deleted neuroblastoma",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
-    },
-    {
       "id": "f86d1c37f4",
       "title": "Cardiopulmonary Fitness and Neurocognitive Function in Long-term Childhood Hodgkin Lymphoma Survivors",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2788/790297/Cardiopulmonary-Fitness-and-Neurocognitive",
@@ -871,17 +904,6 @@
       "date_display": "27 Nov 2026"
     },
     {
-      "id": "2942d61cb2",
-      "title": "Age-dependent progenitor switching shapes adult brown adipose tissue heterogeneity",
-      "link": "https://www.nature.com/articles/s42255-026-01669-8",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Chenxin Gu, Zengdi Zhang, Shaolei Xiong, Jiawen Ma, Zuoxiao Shi, Zan Huang, Sunhye Shin, Xuechun Chang, Zihao Wang, Aneesh Swaminathan, Ifrah Aden, Zahra Moazzami, Xiaoli Sky Wu…",
-      "summary": "Nature Metabolism, Published online: 27 November 2026; doi:10.1038/s42255-026-01669-8 While Pdgfra+ progenitors shape brown adipose tissue in early life, a distinct population of Myl1+ progenitors predominantly differentiates into brown adipocytes in BAT of adult and middle-aged mice and modulates systemic glucose…",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
       "id": "5ea02cc037",
       "title": "The immune system reads and remembers the nutritional environment",
       "link": "https://www.nature.com/articles/s41577-026-01383-2",
@@ -988,17 +1010,6 @@
       "category": "Original Article",
       "authors": "Bali Pulendran",
       "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02661-w Vaccines do more than induce antibodies and lymphocytes. Emerging evidence suggests that they can establish tissue-embedded organ-scale immunity, termed integrated organ immunity, that provides broad protection against diverse…",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
-      "id": "16c4e92a91",
-      "title": "Africa’s vaccine manufacturing ambition from sovereignty to sustainable resilience",
-      "link": "https://www.nature.com/articles/s41590-026-02666-5",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Shabir A. Madhi, Glenda E. Gray",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02666-5 Inequitable access to life-saving vaccines, including COVID-19 vaccines, exposed Africa’s vulnerability to external supply dependence. Africa should build resilience through affordable routine procurement while strategically…",
       "date": "2026-11-23T00:00:00Z",
       "date_display": "23 Nov 2026"
     },
@@ -1307,17 +1318,6 @@
       "category": "Review Article",
       "authors": "The Trends Editorial Team",
       "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
-      "date": "2026-10-30T00:00:00Z",
-      "date_display": "30 Oct 2026"
-    },
-    {
-      "id": "3acc98eb5e",
-      "title": "Ultrastructure of multiciliated cell basal bodies revealed by expansion microscopy",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00207-2?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "M.H. Laporte",
-      "summary": "van Grinsven et al. combine tenfold expansion microscopy with a volumetric fluorescence averaging tool to map the human airway basal body at nanoscale resolution. They resolve the 3D organization of more than 20 proteins and assess the function of a subset of proteins in the organization of the apical microtubule…",
       "date": "2026-10-30T00:00:00Z",
       "date_display": "30 Oct 2026"
     }
