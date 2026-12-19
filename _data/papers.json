@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-18T11:42:58Z",
+  "updated": "2026-12-19T11:10:03Z",
   "papers": [
+    {
+      "id": "46b399f620",
+      "title": "Commensal skin mites enhance the anticancer effect of immune checkpoint blockade through virtual memory T cells",
+      "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.adx5785?af=R",
+      "journal": "Science Immunology",
+      "category": "Original Article",
+      "authors": "Ji Hoon Oh, Tomoaki Yoshida, Moonhwa Kwak, Jonathan H. Badger, Giorgio Trinchieri, Barbara Rehermann",
+      "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
+      "date": "2026-12-18T08:00:00Z",
+      "date_display": "18 Dec 2026"
+    },
     {
       "id": "361ec4170c",
       "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
@@ -20,6 +31,28 @@
       "category": "Original Article",
       "authors": "Jianqiang Chen, Shuya Qiao, Qing Yu, Wen Lin, Chenyu Wang, Jiajiao Zhou, Danrui Zhao, Po Liu, Yijun Shen, Hu Tan, Huajun Feng, Xuefeng Fei, Zhijian Cai, Jiaoli Wang",
       "summary": "Cellular & Molecular Immunology, Published online: 18 December 2026; doi:10.1038/s41423-026-01511-x Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p–HBEGF targeting",
+      "date": "2026-12-18T00:00:00Z",
+      "date_display": "18 Dec 2026"
+    },
+    {
+      "id": "6d4619e5c8",
+      "title": "Longitudinal Single-Cell and Spatial Transcriptomics Reveal Intratumor Heterogeneity, Therapeutic Response, and Comparative Value of Canine Marginal Zone Lymphoma",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2935/790552/Longitudinal-Single-Cell-and-Spatial",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "GE Walker, M Macchietto, K Reid, LE Burt, A Winter, S Pracht, M Buettner, V Penza, C Yung, R Dicovitsky, A Kuzmik, DA Vallera, K Demos-Davies, DM Seelig, A Borgatti, M Henson, C…",
+      "summary": "Abstract Diffuse B-cell lymphomas are the most prevalent canine hematologic malignancies, and their clinical presentation resembles that of human B-cell non–Hodgkin lymphomas. However, a lack of a clear subtyping framework perpetuates imprecise treatment approaches that fail to address mechanisms of therapy…",
+      "date": "2026-12-18T00:00:00Z",
+      "date_display": "18 Dec 2026"
+    },
+    {
+      "id": "fac3ff3ad3",
+      "title": "Killer lipids",
+      "link": "https://www.nature.com/articles/s41577-026-01389-w",
+      "journal": "Nature Reviews Immunology",
+      "category": "Review Article",
+      "authors": "Lucy Bird",
+      "summary": "Nature Reviews Immunology, Published online: 18 December 2026; doi:10.1038/s41577-026-01389-w CD8+ T cells can kill tumour cells through an unexpected mechanism involving secreted phosphatidylethanolamine lipids, which trigger endoplasmic reticulum stress and target cell death, and could be harnessed to enhance…",
       "date": "2026-12-18T00:00:00Z",
       "date_display": "18 Dec 2026"
     },
@@ -51,7 +84,7 @@
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2925/790521/Resistance-to-First-generation-TRK-Inhibitor",
       "journal": "Cancer Research",
       "category": "Original Article",
-      "authors": "",
+      "authors": "Alexander Drilon, Martin Højgaard, Shivaani Kummar, Elena Garralda, Victor Moreno, Eugene Ahn, Jessica J. Lin, Noah Federman, Theodore W. Laetsch, Rong Du, Konstantin Lang…",
       "summary": "Abstract Purpose: Next-generation tropomyosin receptor kinase (TRK) inhibitor benefit in neurotrophic receptor tyrosine kinase ( NTRK ) fusion–positive cancers has not been prospectively characterized in relation to the wide variety of first-generation TRK inhibitor resistance mechanisms. Data from the global…",
       "date": "2026-12-17T00:00:00Z",
       "date_display": "17 Dec 2026"
@@ -1201,17 +1234,6 @@
       "date_display": "11 Nov 2026"
     },
     {
-      "id": "f79b241c15",
-      "title": "Activated TILs are restricted by iron availability in pancreatic cancer",
-      "link": "https://www.nature.com/articles/s41577-026-01376-1",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Meredith Crockett, Kelsey Voss",
-      "summary": "Nature Reviews Immunology, Published online: 10 November 2026; doi:10.1038/s41577-026-01376-1 A preprint by Schoenfeld et al. investigates the relationship between iron restriction and the function of tumour-infiltrating lymphocytes in pancreatic ductal adenocarcinoma.",
-      "date": "2026-11-10T00:00:00Z",
-      "date_display": "10 Nov 2026"
-    },
-    {
       "id": "a400e4c103",
       "title": "Parental leave in immunology—15",
       "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00295-4?rss=yes",
@@ -1298,28 +1320,6 @@
       "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "d436612309",
-      "title": "Diabetic retinopathy is a ceramidopathy reversible by anti-ceramide immunotherapy",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00448-1?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Tim F. Dorweiler, Arjun Singh, Aditya Ganju, Todd A. Lydic, Louis C. Glazer, Richard N. Kolesnick, Julia V. Busik",
-      "summary": "(Cell Metabolism 36, 1521–1533.e1–e5; July 2, 2024)",
-      "date": "2026-11-02T00:00:00Z",
-      "date_display": "2 Nov 2026"
-    },
-    {
-      "id": "c510357102",
-      "title": "Trends at 50: a mission that matters",
-      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00244-X?rss=yes",
-      "journal": "Trends in Cancer",
-      "category": "Review Article",
-      "authors": "The Trends Editorial Team",
-      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
-      "date": "2026-10-30T00:00:00Z",
-      "date_display": "30 Oct 2026"
     }
   ]
 }
