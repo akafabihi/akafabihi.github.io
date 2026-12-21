@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-20T11:18:27Z",
+  "updated": "2026-12-21T13:42:49Z",
   "papers": [
+    {
+      "id": "d1dc65f0e9",
+      "title": "Cancer cells share thymidylate to sustain proliferation",
+      "link": "https://www.nature.com/articles/s43018-026-01291-3",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01291-3 Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions. This contact-dependent sharing supports tumor growth in mouse models and may weaken responses to therapies…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "df2d453345",
+      "title": "Putting T cell engagers in motion",
+      "link": "https://www.nature.com/articles/s43018-026-01296-y",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Jingcheng Zhu, Michael J. Mitchell",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01296-y Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity. An aptamer-coated nanoparticle combines light-driven motion with T cell engagement…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "4c2c7210ce",
+      "title": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors",
+      "link": "https://www.nature.com/articles/s43018-026-01288-y",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Yu Zhang, Tingting Cui, Huisi Zhao, Jinsong Ren, Xiaogang Qu",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01288-y Zhang et al. develop a nanorobot binding the TCR–CD3 complex from T cells and nucleolin from cancer cells. Infrared light mechanically co-stimulates T cells and allows penetrance deep within solid tumors, providing a strong antitumor…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "771bae5f0d",
+      "title": "An IgA immunotherapy strategy overcomes the blood–brain barrier to disrupt the glioma–neuron nexus and restrain glioblastoma",
+      "link": "https://www.nature.com/articles/s41423-026-01499-4",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Yue Wang, Yingyi Wang, Lu Gao, Mingyang Lu, Yinghui Li, Han Zhang, Yi Xu, Yu Hu, Hui Chen, Wei He, Jianmin Zhang",
+      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01499-4 An IgA immunotherapy strategy overcomes the blood–brain barrier to disrupt the glioma–neuron nexus and restrain glioblastoma",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "1d142977ea",
+      "title": "HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy",
+      "link": "https://www.nature.com/articles/s41423-026-01501-z",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Ruihao Zhang, Yuan Yang, Longliang Cheng, Jianpeng Yu, Zichao Li, Yining Sun, Ke Song, Zhuoying Yang, Jingtong Lin, Yujing He, Liang Yun, Zehao Zhou, Tianbao Yan, Josef M…",
+      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01501-z HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "c0649f8aea",
+      "title": "The Mediator complex controls Treg lineage commitment, stability and aging-dependent immune tolerance",
+      "link": "https://www.nature.com/articles/s41423-026-01513-9",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Lei Lei, Haiyan Liu, Yanhong Su, Ni Wang, Yuan Kong, Danyang Zheng, Jun Liu, Ning Yuan, Qianhao Wang, Yang Gao, Xin Huang, Cangang Zhang, Dan Zhang, Xiaofeng Yang, Liang Bai…",
+      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01513-9 The Mediator complex controls Treg lineage commitment, stability and aging-dependent immune tolerance",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "28a58966f4",
+      "title": "mTORC1 remodels monocyte-derived S100A6 hi alveolar macrophages for cross-protection and innate immune memory",
+      "link": "https://www.nature.com/articles/s41423-026-01512-w",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Hong-Peng Dong, Luyu Yang, Qingqing Xie, Yanfeng Li, Guixian Liu, Sheng Zhang, Hongwei Pan, Shuai Li, Haiqing Zhang, Chengjiang Gao, Hao Wang, Hao Li, Tao Xu, Xiaopeng Qi",
+      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01512-w mTORC1 remodels monocyte-derived S100A6 hi alveolar macrophages for cross-protection and innate immune memory",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "0e1e62d355",
+      "title": "Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma",
+      "link": "https://www.nature.com/articles/s41423-026-01505-9",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Bon-Hee Gu, Ho Young Jung, Sangjin Lee, Sang-Seok Joo, Chae-Yun Rim, Tae-Yong Kim, Doo Young Choi, Jun-Pyo Choi, Byung-Jae Lee, Myunghoo Kim, Han-Ki Park",
+      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01505-9 Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "90ed62a380",
+      "title": "When life gives you lemons",
+      "link": "https://www.nature.com/articles/s41568-026-01017-8",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Daniela Senft",
+      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01017-8 Glioma-induced acidosis drives collagen deposition in the perivascular space. In a recent study, Cheng, Huang, Liang, Han et al. show that this impairs CD8+ T cell entry into the tumour and limits antitumour immunity.",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "3b08fe4677",
+      "title": "Detecting ovarian cancer early",
+      "link": "https://www.nature.com/articles/s41568-026-01015-w",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Anna Dart",
+      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01015-w Wilhelm et al. identify a non-invasive blood-based RNA marker, termed Tu-stroma, for the detection of premalignant and early stages of high-grade serous carcinoma, which outperforms CA125 in both sensitivity and specificity.",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "29a2389455",
+      "title": "Low complexity, high reward",
+      "link": "https://www.nature.com/articles/s41568-026-01016-9",
+      "journal": "Nature Reviews Cancer",
+      "category": "Review Article",
+      "authors": "Gabrielle Brewer",
+      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01016-9 In a recent study, Schmoellerl, Maerschalk et al. describe a streamlined CRISPR-based sensitizer screening platform for identifying determinants of drug hypersensitivity.",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
     {
       "id": "46b399f620",
       "title": "Commensal skin mites enhance the anticancer effect of immune checkpoint blockade through virtual memory T cells",
@@ -178,17 +299,6 @@
       "date_display": "15 Dec 2026"
     },
     {
-      "id": "ba62fbe860",
-      "title": "Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity",
-      "link": "https://www.nature.com/articles/s41423-026-01493-w",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Tianheng Hou, Richard L. Watson, Alexander H. Bedard, Wei-Yuan Hsieh, Jonathan Quintana, Baolong Su, Amara C. Thind, Juliette N. Uy, Clay F. Semenkovich, Peter J. Bradley, Peter…",
-      "summary": "Cellular & Molecular Immunology, Published online: 15 December 2026; doi:10.1038/s41423-026-01493-w Stearoyl-CoA desaturase-dependent lipid metabolism licenses alternative macrophage activation and plasticity",
-      "date": "2026-12-15T00:00:00Z",
-      "date_display": "15 Dec 2026"
-    },
-    {
       "id": "45c89ffc8b",
       "title": "A First-in-Human, Phase I Trial of MK-6598, an Inhibitor of the Immune Checkpoint IL4I1, with or without Pembrolizumab for Advanced Solid Tumors",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2904/790487/A-First-in-Human-Phase-I-Trial-of-MK-6598-an",
@@ -266,17 +376,6 @@
       "date_display": "11 Dec 2026"
     },
     {
-      "id": "7ad9110720",
-      "title": "Author Correction: A T cell receptor targeting a recurrent driver mutation in FLT3 mediates elimination of primary human acute myeloid leukemia in vivo",
-      "link": "https://www.nature.com/articles/s43018-026-01321-0",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Eirini Giannakopoulou, Madeleine Lehander, Stina Virding Culleton, Weiwen Yang, Yingqian Li, Terhi Karpanen, Tetsuichi Yoshizato, Even H. Rustad, Morten Milek Nielsen, Ravi Chand…",
-      "summary": "Nature Cancer, Published online: 11 December 2026; doi:10.1038/s43018-026-01321-0 Author Correction: A T cell receptor targeting a recurrent driver mutation in FLT3 mediates elimination of primary human acute myeloid leukemia in vivo",
-      "date": "2026-12-11T00:00:00Z",
-      "date_display": "11 Dec 2026"
-    },
-    {
       "id": "2a28a3e21a",
       "title": "Bridging post-sepsis complications with accelerated biological aging for targeted therapies",
       "link": "https://www.nature.com/articles/s41590-026-02712-2",
@@ -297,28 +396,6 @@
       "summary": "Abstract Purpose: HH-101 is an Fc-afucosylated human IgG1 mAb targeting T-cell immunoreceptor with immunoglobulin and immunoreceptor tyrosine-based inhibitory motif domain (TIGIT) with enhanced Fc-mediated effector function. We report its preclinical characterization and first-in-human phase I evaluation. Patients and…",
       "date": "2026-12-11T00:00:00Z",
       "date_display": "11 Dec 2026"
-    },
-    {
-      "id": "13d8c1d9e4",
-      "title": "A foundation model integrates spatial proteomics datasets",
-      "link": "https://www.nature.com/articles/s43018-026-01318-9",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Sha Yu",
-      "summary": "Nature Cancer, Published online: 10 December 2026; doi:10.1038/s43018-026-01318-9 A foundation model integrates spatial proteomics datasets",
-      "date": "2026-12-10T00:00:00Z",
-      "date_display": "10 Dec 2026"
-    },
-    {
-      "id": "171d88239e",
-      "title": "Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial",
-      "link": "https://www.nature.com/articles/s43018-026-01283-3",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Anja Williams, Claire F. Friedman, Omid Hamid, Takami Sato, Diwakar Davar, Stéphane Champiat, Kaïssa Ouali, Fiona Thistlethwaite, Daniel Olson, Raid Aljumaily, Georgina V. Long…",
-      "summary": "Nature Cancer, Published online: 10 December 2026; doi:10.1038/s43018-026-01283-3 Lopez and colleagues show that brenetafusp, a PRAME-targeting ImmTAC bispecific T cell receptor therapy, has manageable toxicity and promising clinical activity in patients with advanced PRAME-expressing malignancies.",
-      "date": "2026-12-10T00:00:00Z",
-      "date_display": "10 Dec 2026"
     },
     {
       "id": "8a0ecc809e",
@@ -350,17 +427,6 @@
       "category": "Original Article",
       "authors": "Yanmin Peng, Chenzhang Feng, Shiyu Peng, Ying Wang, Qian Zhang, Zhuolei Jiao, Huateng Cao, Shajin Huang, Peihuang Tian, Xiujia Sun, Xiaohong Xu, Yu Fu, Ji Hu, Zhe Zhang",
       "summary": "Nature Metabolism, Published online: 09 December 2026; doi:10.1038/s42255-026-01700-y Author Correction: GLP-2 prevents antipsychotics-induced metabolic dysfunction in mice",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
-    },
-    {
-      "id": "210dca7b9f",
-      "title": "LPAR5 at the intersection of dendritic cell survival and immune dysregulation in sepsis",
-      "link": "https://www.nature.com/articles/s41423-026-01510-y",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "John Le, Samithamby Jeyaseelan",
-      "summary": "Cellular & Molecular Immunology, Published online: 09 December 2026; doi:10.1038/s41423-026-01510-y LPAR5 at the intersection of dendritic cell survival and immune dysregulation in sepsis",
       "date": "2026-12-09T00:00:00Z",
       "date_display": "9 Dec 2026"
     },
@@ -574,17 +640,6 @@
       "date_display": "4 Dec 2026"
     },
     {
-      "id": "f1f961dcd1",
-      "title": "TRAP-educated fibroblasts drive immune exclusion through C3a",
-      "link": "https://www.nature.com/articles/s41423-026-01496-7",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Jinwoo Gil, Munki Yoo, SangJoon Lee",
-      "summary": "Cellular & Molecular Immunology, Published online: 04 December 2026; doi:10.1038/s41423-026-01496-7 TRAP-educated fibroblasts drive immune exclusion through C3a",
-      "date": "2026-12-04T00:00:00Z",
-      "date_display": "4 Dec 2026"
-    },
-    {
       "id": "9862ab81c6",
       "title": "MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer",
       "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes",
@@ -638,28 +693,6 @@
       "summary": "Abstract Tertiary lymphoid structures (TLS) are generally associated with favorable outcomes in treatment-naïve pancreatic cancer, but their relevance in advanced disease remains unclear. In this study, we investigated TLS prevalence and histologic features in advanced pancreatic/periampullary cancer in a research…",
       "date": "2026-12-03T00:00:00Z",
       "date_display": "3 Dec 2026"
-    },
-    {
-      "id": "cbfe473999",
-      "title": "Author Correction: Phase I study of CAR-T cells with PD-1 and TCR disruption in mesothelin-positive solid tumors",
-      "link": "https://www.nature.com/articles/s41423-026-01478-9",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Zhenguang Wang, Na Li, Kaichao Feng, Meixia Chen, Yan Zhang, Yang Liu, Qingming Yang, Jing Nie, Na Tang, Xingying Zhang, Chen Cheng, Lianjun Shen, Jiaping He, Xun Ye, Wei Cao…",
-      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01478-9 Author Correction: Phase I study of CAR-T cells with PD-1 and TCR disruption in mesothelin-positive solid tumors",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
-    },
-    {
-      "id": "4cc9974d10",
-      "title": "p38α is a posttranslational switch that links dendritic cell development to functional competence",
-      "link": "https://www.nature.com/articles/s41423-026-01485-w",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Cheng Qian, Xuetao Cao",
-      "summary": "Cellular & Molecular Immunology, Published online: 02 December 2026; doi:10.1038/s41423-026-01485-w p38α is a posttranslational switch that links dendritic cell development to functional competence",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
     },
     {
       "id": "f86d1c37f4",
@@ -904,28 +937,6 @@
       "date_display": "30 Nov 2026"
     },
     {
-      "id": "a1d007b274",
-      "title": "How to choose the wrong mentor",
-      "link": "https://www.nature.com/articles/s41568-026-01010-1",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Itai Yanai",
-      "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-01010-1 Choosing a mentor is one of the most consequential decisions a young scientist can make. In this Comment, Itai Yanai outlines common ways scientists choose a mentor, why these criteria can be misleading and what qualities may…",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
-      "id": "11f76800e6",
-      "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
-      "link": "https://www.nature.com/articles/s41568-026-00999-9",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Alexander I. Salter, Crystal L. Mackall",
-      "summary": "Nature Reviews Cancer, Published online: 30 November 2026; doi:10.1038/s41568-026-00999-9 CAR T cell persistence is a key determinant of durable clinical benefit in some haematological malignancies and may represent a major barrier to efficacy in solid tumours. Here, Salter and Mackall explore the biological…",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
       "id": "025a50072f",
       "title": "Author Correction: Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
       "link": "https://www.nature.com/articles/s41590-026-02759-1",
@@ -944,17 +955,6 @@
       "category": "Review Article",
       "authors": "John M. Tayeri, Sagar P. Bapat",
       "summary": "Nature Reviews Immunology, Published online: 27 November 2026; doi:10.1038/s41577-026-01383-2 Nutritional conditions shape ongoing immune responses and can influence responses to later challenges, even after those conditions have changed. Understanding which dietary exposures have lasting effects, and how such effects…",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
-      "id": "45159d2ddf",
-      "title": "Programmable immunity: Logic-gated CAR T cells for precision cancer therapy",
-      "link": "https://www.nature.com/articles/s41568-026-00994-0",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Maxwell G. Foisey, Sarah Wyman, Kole T. Roybal",
-      "summary": "Nature Reviews Cancer, Published online: 27 November 2026; doi:10.1038/s41568-026-00994-0 Logic-gated CAR T cell therapies utilize Boolean logic to improve the precision and control of antitumour immune responses. In this Review, Foisey, Wyman and Roybal discuss logic-gated CAR T cell design principles, evaluate…",
       "date": "2026-11-27T00:00:00Z",
       "date_display": "27 Nov 2026"
     },
