@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-21T13:42:49Z",
+  "updated": "2026-12-22T13:06:34Z",
   "papers": [
+    {
+      "id": "8ce4c2f3ec",
+      "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
+      "link": "https://www.nature.com/articles/s41590-026-02714-0",
+      "journal": "Nature Immunology",
+      "category": "Original Article",
+      "authors": "Kexin Gai, Jian Shen, Ryan J. Brown, Jie Fan, Ping Xie, Yuqi Zhang, Hongshen Niu, Ashley Bauer, Arjun Kharel, Ziyang Xu, T. Michael Underhill, Bin Zhang, Weiguo Cui",
+      "summary": "Nature Immunology, Published online: 22 December 2026; doi:10.1038/s41590-026-02714-0 Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells.",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "8fc248c241",
+      "title": "Immune aging as a driver and effector of age-related disease",
+      "link": "https://www.nature.com/articles/s41423-026-01506-8",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Huiwen Zhan, Yujun Deng, Xiaona Qiao, Ni Wei, Huiyuan Zhang, Hongbo Hu",
+      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01506-8 Immune aging as a driver and effector of age-related disease",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "4fd06863df",
+      "title": "Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire",
+      "link": "https://www.nature.com/articles/s41423-026-01500-0",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Edyta A. Szurek, Michal P. Kuczma, Shohei Hori, James G. Fox, Leszek Ignatowicz, Anna Cebula",
+      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01500-0 Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "41a391ece4",
+      "title": "GABAergic signaling maintains immune homeostasis by controlling inflammatory damage and promoting Th17 differentiation to resist fungal infection",
+      "link": "https://www.nature.com/articles/s41423-026-01517-5",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Wanwei Sun, Qing Shui, Jian Zhang, Han Wu, Xiaoxi Luan, Kexin Wang, Jingxin Li, Wei Zhao, Xiaopeng Qi, Chunhong Ma, Bingyu Liu, Feng Xu, Chengjiang Gao",
+      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01517-5 GABAergic signaling maintains immune homeostasis by controlling inflammatory damage and promoting Th17 differentiation to resist fungal infection",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "fc52597697",
+      "title": "Cancer research through the prism of 2026",
+      "link": "https://www.nature.com/articles/s43018-026-01320-1",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01320-1 Our December issue focuses on 2026 in cancer research and oncology through news features, commissioned opinion pieces and research articles highlighted by the editorial team.",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "b637ff9244",
+      "title": "A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
+      "link": "https://www.nature.com/articles/s43018-026-01319-8",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Ioanna Pavlaki",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01319-8 A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "315c874a3f",
+      "title": "Targeting KRAS G12D and the next frontier of RAS-directed therapy",
+      "link": "https://www.nature.com/articles/s43018-026-01272-6",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Niamh Coleman, David S. Hong",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01272-6 KRAS G12D-targeted therapies are rapidly reshaping the RAS treatment landscape. Early clinical successes established KRAS G12D as an important target and accelerated the development of diverse therapeutic approaches. In this Clinical…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
     {
       "id": "d1dc65f0e9",
       "title": "Cancer cells share thymidylate to sustain proliferation",
@@ -24,13 +101,35 @@
       "date_display": "21 Dec 2026"
     },
     {
-      "id": "4c2c7210ce",
-      "title": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors",
-      "link": "https://www.nature.com/articles/s43018-026-01288-y",
+      "id": "fada57650c",
+      "title": "AI and the autonomous future of cancer research labs",
+      "link": "https://www.nature.com/articles/s43018-026-01310-3",
       "journal": "Nature Cancer",
       "category": "Original Article",
-      "authors": "Yu Zhang, Tingting Cui, Huisi Zhao, Jinsong Ren, Xiaogang Qu",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01288-y Zhang et al. develop a nanorobot binding the TCR–CD3 complex from T cells and nucleolin from cancer cells. Infrared light mechanically co-stimulates T cells and allows penetrance deep within solid tumors, providing a strong antitumor…",
+      "authors": "Olivier Elemento, Alexandros Sigaras, Benjamin D. Hopkins",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01310-3 In 2026, AI scientists generated hypotheses, selected experiments to test them, and directed robots to run the experiments. Their value for cancer research will depend on a range of factors, from the quality of tumor models to their…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "ba8423d17d",
+      "title": "Calibrating the AI-enabled cancer lab as a new instrument",
+      "link": "https://www.nature.com/articles/s43018-026-01299-9",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Nicolas Servant, Julien Vibert, Sarah Watson, Céline Vallot",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01299-9 Artificial intelligence (AI) is rapidly entering every aspect of cancer research laboratories, from designing experiments to analyzing data and assisting in hypothesis generation. We argue that AI tools should be held to the same…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
+      "id": "d311516286",
+      "title": "Cancer drug approvals and setbacks in 2026",
+      "link": "https://www.nature.com/articles/s43018-026-01304-1",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Melanie Senior",
+      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01304-1 RAS inhibitors, cancer vaccines and degraders take center stage.",
       "date": "2026-12-21T00:00:00Z",
       "date_display": "21 Dec 2026"
     },
@@ -90,6 +189,17 @@
       "date_display": "21 Dec 2026"
     },
     {
+      "id": "18ff41e2dd",
+      "title": "Anti-HER2 CAR NK Cells Show Superior Cytotoxicity Compared with Trastuzumab-Activated NK Cells in HER2-Low Breast Cancer",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2951/790562/Anti-HER2-CAR-NK-Cells-Show-Superior-Cytotoxicity",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Meric Birben, Vera T.C. Valckx, Lynn Janssen, Nicky A. Beelen, Hardikkumar Jetani, Gerard M.J. Bos, Wilfred T.V. Germeraad, Roel G.J. Klein Wolterink",
+      "summary": "Abstract Human epidermal growth factor receptor 2 (HER2) overexpression drives aggressive solid tumors, but mAb therapy efficacy is limited in tumors with low antigen density (HER2 low ). Chimeric antigen receptor (CAR) T cells show promise against solid tumors but have safety limitations, including cytokine release…",
+      "date": "2026-12-21T00:00:00Z",
+      "date_display": "21 Dec 2026"
+    },
+    {
       "id": "90ed62a380",
       "title": "When life gives you lemons",
       "link": "https://www.nature.com/articles/s41568-026-01017-8",
@@ -145,17 +255,6 @@
       "date_display": "18 Dec 2026"
     },
     {
-      "id": "f1dacbb044",
-      "title": "Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p–HBEGF targeting",
-      "link": "https://www.nature.com/articles/s41423-026-01511-x",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Jianqiang Chen, Shuya Qiao, Qing Yu, Wen Lin, Chenyu Wang, Jiajiao Zhou, Danrui Zhao, Po Liu, Yijun Shen, Hu Tan, Huajun Feng, Xuefeng Fei, Zhijian Cai, Jiaoli Wang",
-      "summary": "Cellular & Molecular Immunology, Published online: 18 December 2026; doi:10.1038/s41423-026-01511-x Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p–HBEGF targeting",
-      "date": "2026-12-18T00:00:00Z",
-      "date_display": "18 Dec 2026"
-    },
-    {
       "id": "6d4619e5c8",
       "title": "Longitudinal Single-Cell and Spatial Transcriptomics Reveal Intratumor Heterogeneity, Therapeutic Response, and Comparative Value of Canine Marginal Zone Lymphoma",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2935/790552/Longitudinal-Single-Cell-and-Spatial",
@@ -189,17 +288,6 @@
       "date_display": "17 Dec 2026"
     },
     {
-      "id": "b4ab11d61a",
-      "title": "Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
-      "link": "https://www.nature.com/articles/s41423-026-01502-y",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Mingxia Jiang, Binghe Xu",
-      "summary": "Cellular & Molecular Immunology, Published online: 17 December 2026; doi:10.1038/s41423-026-01502-y Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
-      "date": "2026-12-17T00:00:00Z",
-      "date_display": "17 Dec 2026"
-    },
-    {
       "id": "c038f6126d",
       "title": "Resistance to First-generation TRK Inhibitor Therapy in NTRK Fusion–Positive Adult and Pediatric Cancers Conditions Next-generation TRK Inhibitor Activity: A Phase I Study of Selitrectinib",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2925/790521/Resistance-to-First-generation-TRK-Inhibitor",
@@ -209,28 +297,6 @@
       "summary": "Abstract Purpose: Next-generation tropomyosin receptor kinase (TRK) inhibitor benefit in neurotrophic receptor tyrosine kinase ( NTRK ) fusion–positive cancers has not been prospectively characterized in relation to the wide variety of first-generation TRK inhibitor resistance mechanisms. Data from the global…",
       "date": "2026-12-17T00:00:00Z",
       "date_display": "17 Dec 2026"
-    },
-    {
-      "id": "ea76b41e45",
-      "title": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF -mutant anaplastic thyroid cancer with clonal hematopoiesis",
-      "link": "https://www.nature.com/articles/s43018-026-01294-0",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Vera Tiedje, Pablo Sánchez Vela, Julie L. Yang, Brian R. Untch, Aaron J. Stonestrom, Stephanie Lobaugh, Jillian Greenberg, Matthew Wereski, Yujin Choi, Yingqian Zhan, Laura…",
-      "summary": "Nature Cancer, Published online: 16 December 2026; doi:10.1038/s43018-026-01294-0 Tiedje, Sánchez Vela and colleagues show that TET2-mutant macrophages accumulate in BRAF-mutant anaplastic thyroid cancer and promote BRAF/MEK inhibitor resistance through TGFβ-family ligand overexpression, whose inhibition restored…",
-      "date": "2026-12-16T00:00:00Z",
-      "date_display": "16 Dec 2026"
-    },
-    {
-      "id": "3c5125d78e",
-      "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
-      "link": "https://www.nature.com/articles/s43018-026-01277-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Nikita Bhalerao, Calvin Johnson, Yamini Ogoti, Jessica Peura, Paula Vo, Brennon Berard, Qingbo Chen, Ekaterina D. Korobkina, Faith N. Keller, Maximilian Wengyn, Robert J. Norgard…",
-      "summary": "Nature Cancer, Published online: 16 December 2026; doi:10.1038/s43018-026-01277-1 Bhalerao et al. show in preclinical models that PTHrP secreted by pancreatic ductal adenocarcinoma cells activates adipocyte PTH1R, leading to cancer-associated adipose wasting through the suppression of de novo lipogenesis.",
-      "date": "2026-12-16T00:00:00Z",
-      "date_display": "16 Dec 2026"
     },
     {
       "id": "ad8dec55b8",
@@ -266,17 +332,6 @@
       "date_display": "16 Dec 2026"
     },
     {
-      "id": "e966cfe0ae",
-      "title": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity",
-      "link": "https://www.nature.com/articles/s43018-026-01287-z",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Chao Wang, Yingqin Hou, Jaroslav Zak, Qinheng Zheng, Zeinab Jame-Chenarboo, Kelli A. McCord, Mengyao Wu, Ding Zhang, Shereen Chung, Yujie Shi, Jinfeng Ye, Yunlong Zhao, Brett M…",
-      "summary": "Nature Cancer, Published online: 15 December 2026; doi:10.1038/s43018-026-01287-z Wang et al. demonstrate that Siglec-7 and -9 are transferred from myeloid cells to T cells and contribute to immunosuppression. Using a lysosome-targeting chimera, they achieve lysosomal degradation of these proteins and restore T cell…",
-      "date": "2026-12-15T00:00:00Z",
-      "date_display": "15 Dec 2026"
-    },
-    {
       "id": "d59ba313fd",
       "title": "Nuclear isoleucine catabolism controls histone propionylation and cancer-associated transcription",
       "link": "https://www.nature.com/articles/s42255-026-01664-z",
@@ -284,17 +339,6 @@
       "category": "Original Article",
       "authors": "Christina Demetriadou, Michael C. Noji, Erick Mitchell-Velasquez, Sharan Venkatesh, Austin L. Good, Daniel S. Kantner, Mariola M. Marcinkiewicz, Adam Chatoff, Jennifer L. Pennise…",
       "summary": "Nature Metabolism, Published online: 15 December 2026; doi:10.1038/s42255-026-01664-z Nuclear isoleucine catabolism is shown to modulate histone propionylation and thereby gene expression programmes in pancreatic cancer.",
-      "date": "2026-12-15T00:00:00Z",
-      "date_display": "15 Dec 2026"
-    },
-    {
-      "id": "8a1b8e991b",
-      "title": "NLRP6 inhibits T-cell-intrinsic IL-1β to promote the Th17 response and aggravate inflammatory bowel disease",
-      "link": "https://www.nature.com/articles/s41423-026-01497-6",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Qiaojuan Liu, Yan Liu, Guanman Li, Jianzhong He, Xiaocao Ma, Jialong Liu, Xiaosheng He, Ping Lan, Minhao Wu",
-      "summary": "Cellular & Molecular Immunology, Published online: 15 December 2026; doi:10.1038/s41423-026-01497-6 NLRP6 inhibits T-cell-intrinsic IL-1β to promote the Th17 response and aggravate inflammatory bowel disease",
       "date": "2026-12-15T00:00:00Z",
       "date_display": "15 Dec 2026"
     },
@@ -308,17 +352,6 @@
       "summary": "Abstract Purpose: Interleukin 4 induced 1 (IL4I1) is an immunometabolic enzyme with an immunosuppressive role in the tumor microenvironment. High IL4I1 expression is associated with suppressed antitumor immunity and enhanced metastasis. MK-6598 is a novel, small-molecule inhibitor of IL4I1. This first-in-human study…",
       "date": "2026-12-15T00:00:00Z",
       "date_display": "15 Dec 2026"
-    },
-    {
-      "id": "a7c2b4e94d",
-      "title": "MRG004A, an antibody–drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
-      "link": "https://www.nature.com/articles/s43018-026-01281-5",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Xianjun Yu, Jian Zhang, Si Shi, Jianzhen Shan, Xiaohua Wu, Rujiao Liu, Zhen Liu, Shuiping Gao, Miaoyan Wei, Ping Zhang, Qian Tan, Heshui Wu, Zhiqiang Liu, Hong Zhao, Xiao Chen…",
-      "summary": "Nature Cancer, Published online: 14 December 2026; doi:10.1038/s43018-026-01281-5 Park and colleagues present results from a phase Ia/b study, showing the safety, pharmacokinetics and preliminary antitumor activity of the tissue-factor-targeting antibody–drug conjugate MRG004A in advanced solid tumors and pancreatic…",
-      "date": "2026-12-14T00:00:00Z",
-      "date_display": "14 Dec 2026"
     },
     {
       "id": "57c1f74d39",
@@ -362,17 +395,6 @@
       "authors": "Yoshiaki Yasumizu, Namkwon Kim, Cyprien A. Rivier, Jeonghyeon Moon, Shohei Kojima, Benjamin Meir Jacobs, Heng-Le Chen, Nicholas Buitrago-Pocasangre, Andrew Silberfeld, Elizabeth…",
       "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
       "date": "2026-12-11T08:00:00Z",
-      "date_display": "11 Dec 2026"
-    },
-    {
-      "id": "2a97f60449",
-      "title": "Author Correction: GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors",
-      "link": "https://www.nature.com/articles/s43018-026-01322-z",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Franz J. Zemp, Zackariah Breckenridge, Hyojin Song, Gurveer S. Gill, Taye L. Louie, Kiran Narta, Hongrui Liu, Yeon Suh, Louisa Guignard, Edna Ayerim Mandujano-Tinoco, Nicolás…",
-      "summary": "Nature Cancer, Published online: 11 December 2026; doi:10.1038/s43018-026-01322-z Author Correction: GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors",
-      "date": "2026-12-11T00:00:00Z",
       "date_display": "11 Dec 2026"
     },
     {
@@ -1036,17 +1058,6 @@
       "date_display": "23 Nov 2026"
     },
     {
-      "id": "827600f901",
-      "title": "Beyond antibodies: engineering organ-scale immunity",
-      "link": "https://www.nature.com/articles/s41590-026-02661-w",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Bali Pulendran",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02661-w Vaccines do more than induce antibodies and lymphocytes. Emerging evidence suggests that they can establish tissue-embedded organ-scale immunity, termed integrated organ immunity, that provides broad protection against diverse…",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
       "id": "453477bd53",
       "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00443-7?rss=yes",
@@ -1307,17 +1318,6 @@
       "category": "Original Article",
       "authors": "Qianyi Wan, Jinbao Ye, Xingzhu Liu, Yawen Deng, Zehong Zhang, Haiou Chen, Yi Chen, Haiyang Chen",
       "summary": "We thank Xie and colleagues for discussing our Cell Metabolism study in their letter “From liver to L-cell: Clinical considerations for translating hepatic ALP signaling.” In their secondary analyses of clinical studies, the authors question whether fasting plasma glucagon-like peptide-1 (GLP-1) reflects L-cell…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "4b4290190b",
-      "title": "Trends at 50: a mission that matters",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00240-0?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "The Trends Editorial Team",
-      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
     }
