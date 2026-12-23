@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-22T13:06:34Z",
+  "updated": "2026-12-23T12:49:48Z",
   "papers": [
+    {
+      "id": "e6aa8632dc",
+      "title": "Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma",
+      "link": "https://www.nature.com/articles/s43018-026-01289-x",
+      "journal": "Nature Cancer",
+      "category": "Original Article",
+      "authors": "Jennifer W. L. Cheung, Prachurjya Panda, Katrin Sinning, Nadine Vornberger, Sabine Roth, Andy S. F. Chan, Lea Hammer, Xiang Zhou, Lukas Scheller, Ankit Agrawal, Remi…",
+      "summary": "Nature Cancer, Published online: 23 December 2026; doi:10.1038/s43018-026-01289-x Cheung et al. use spatial transcriptomics to characterize the bone marrow of individuals with multiple myeloma who experience cytopenia after CAR T cell therapy and describe an inflammatory cellular network that induces senescence in…",
+      "date": "2026-12-23T00:00:00Z",
+      "date_display": "23 Dec 2026"
+    },
+    {
+      "id": "75ce707b39",
+      "title": "ABTB1 restrains intestinal inflammation by targeting STAT3",
+      "link": "https://www.nature.com/articles/s41423-026-01503-x",
+      "journal": "Cellular and Molecular Immunology",
+      "category": "Original Article",
+      "authors": "Monica Vizcarra-Soto, Paula Licona-Limón, Porfirio Nava",
+      "summary": "Cellular & Molecular Immunology, Published online: 23 December 2026; doi:10.1038/s41423-026-01503-x ABTB1 restrains intestinal inflammation by targeting STAT3",
+      "date": "2026-12-23T00:00:00Z",
+      "date_display": "23 Dec 2026"
+    },
     {
       "id": "8ce4c2f3ec",
       "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
@@ -9,6 +31,17 @@
       "category": "Original Article",
       "authors": "Kexin Gai, Jian Shen, Ryan J. Brown, Jie Fan, Ping Xie, Yuqi Zhang, Hongshen Niu, Ashley Bauer, Arjun Kharel, Ziyang Xu, T. Michael Underhill, Bin Zhang, Weiguo Cui",
       "summary": "Nature Immunology, Published online: 22 December 2026; doi:10.1038/s41590-026-02714-0 Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells.",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "a34e035fb9",
+      "title": "Author Correction: BDH2-driven lysosome-to-mitochondria iron transfer shapes ferroptosis vulnerability of the melanoma cell states",
+      "link": "https://www.nature.com/articles/s42255-026-01701-x",
+      "journal": "Nature Metabolism",
+      "category": "Original Article",
+      "authors": "Francesca Rizzollo, Abril Escamilla-Ayala, Nicola Fattorelli, Natalia Barbara Lysiak, Sanket More, Pablo Hernández Varas, Lucia Barazzuol, Chris Van den Haute, Joris Van…",
+      "summary": "Nature Metabolism, Published online: 22 December 2026; doi:10.1038/s42255-026-01701-x Author Correction: BDH2-driven lysosome-to-mitochondria iron transfer shapes ferroptosis vulnerability of the melanoma cell states",
       "date": "2026-12-22T00:00:00Z",
       "date_display": "22 Dec 2026"
     },
@@ -42,6 +75,17 @@
       "category": "Original Article",
       "authors": "Wanwei Sun, Qing Shui, Jian Zhang, Han Wu, Xiaoxi Luan, Kexin Wang, Jingxin Li, Wei Zhao, Xiaopeng Qi, Chunhong Ma, Bingyu Liu, Feng Xu, Chengjiang Gao",
       "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01517-5 GABAergic signaling maintains immune homeostasis by controlling inflammatory damage and promoting Th17 differentiation to resist fungal infection",
+      "date": "2026-12-22T00:00:00Z",
+      "date_display": "22 Dec 2026"
+    },
+    {
+      "id": "f979ede3cd",
+      "title": "Identifying Automated Clinical Trial Matching System Barriers and Facilitators",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2965/790575/Identifying-Automated-Clinical-Trial-Matching",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Nina A. Bickell, Radhi Yagnik, Sylvia Lin, Ariana Tao, Jorge Gomez, Bruce Darrow, Karyn Goodman, Amy Tiersten",
+      "summary": "Abstract To identify challenges and strategies to implement an automated approach to recruit patients to cancer clinical trials, we interviewed and had ongoing discussions with stakeholders during design and implementation of an automated algorithm to identify patients at treatment decision points, match them to…",
       "date": "2026-12-22T00:00:00Z",
       "date_display": "22 Dec 2026"
     },
@@ -123,17 +167,6 @@
       "date_display": "21 Dec 2026"
     },
     {
-      "id": "d311516286",
-      "title": "Cancer drug approvals and setbacks in 2026",
-      "link": "https://www.nature.com/articles/s43018-026-01304-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Melanie Senior",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01304-1 RAS inhibitors, cancer vaccines and degraders take center stage.",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
       "id": "771bae5f0d",
       "title": "An IgA immunotherapy strategy overcomes the blood–brain barrier to disrupt the glioma–neuron nexus and restrain glioblastoma",
       "link": "https://www.nature.com/articles/s41423-026-01499-4",
@@ -174,17 +207,6 @@
       "category": "Original Article",
       "authors": "Hong-Peng Dong, Luyu Yang, Qingqing Xie, Yanfeng Li, Guixian Liu, Sheng Zhang, Hongwei Pan, Shuai Li, Haiqing Zhang, Chengjiang Gao, Hao Wang, Hao Li, Tao Xu, Xiaopeng Qi",
       "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01512-w mTORC1 remodels monocyte-derived S100A6 hi alveolar macrophages for cross-protection and innate immune memory",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "0e1e62d355",
-      "title": "Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma",
-      "link": "https://www.nature.com/articles/s41423-026-01505-9",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Bon-Hee Gu, Ho Young Jung, Sangjin Lee, Sang-Seok Joo, Chae-Yun Rim, Tae-Yong Kim, Doo Young Choi, Jun-Pyo Choi, Byung-Jae Lee, Myunghoo Kim, Han-Ki Park",
-      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01505-9 Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma",
       "date": "2026-12-21T00:00:00Z",
       "date_display": "21 Dec 2026"
     },
@@ -648,17 +670,6 @@
       "authors": "Bryan Machani and David R. Martinez",
       "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
       "date": "2026-12-04T08:00:00Z",
-      "date_display": "4 Dec 2026"
-    },
-    {
-      "id": "8116fd9971",
-      "title": "Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes",
-      "link": "https://www.nature.com/articles/s42255-026-01667-w",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Kanako Iwasaki, Priscila Carapeto, Jennifer Hollister-Lock, Christopher Cahill, Anthony B. Lagnado, Sandra Le, Maya Jackson, Diana Jurk, Tamara Tchkonia, Stefan G. Tullius, Susan…",
-      "summary": "Nature Metabolism, Published online: 04 December 2026; doi:10.1038/s42255-026-01667-w Use of senolytic treatments improves transplantation outcomes for islet β cells, including insulin secretion and glucose tolerance in preclinical models of diabetes.",
-      "date": "2026-12-04T00:00:00Z",
       "date_display": "4 Dec 2026"
     },
     {
@@ -1307,17 +1318,6 @@
       "category": "Original Article",
       "authors": "Cong Xie, Weikun Huang, Domenico Tricò, Michael Nauck, Karen L. Jones, Michael Horowitz, Christopher Rayner, Tongzhi Wu",
       "summary": "We read with great interest the study by Ye et al. describing a hitherto unappreciated hepatocyte-to-intestinal stem cell communication pathway in which liver-derived alkaline phosphatase (ALP) suppresses the differentiation of intestinal stem cells into glucagon-like peptide-1 (GLP-1)- and peptide YY (PYY)- producing…",
-      "date": "2026-11-03T00:00:00Z",
-      "date_display": "3 Nov 2026"
-    },
-    {
-      "id": "41ca6c0815",
-      "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
-      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00445-6?rss=yes",
-      "journal": "Cell Metabolism",
-      "category": "Original Article",
-      "authors": "Qianyi Wan, Jinbao Ye, Xingzhu Liu, Yawen Deng, Zehong Zhang, Haiou Chen, Yi Chen, Haiyang Chen",
-      "summary": "We thank Xie and colleagues for discussing our Cell Metabolism study in their letter “From liver to L-cell: Clinical considerations for translating hepatic ALP signaling.” In their secondary analyses of clinical studies, the authors question whether fasting plasma glucagon-like peptide-1 (GLP-1) reflects L-cell…",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
     }
