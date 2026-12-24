@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-23T12:49:48Z",
+  "updated": "2026-12-24T12:54:36Z",
   "papers": [
-    {
-      "id": "e6aa8632dc",
-      "title": "Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma",
-      "link": "https://www.nature.com/articles/s43018-026-01289-x",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Jennifer W. L. Cheung, Prachurjya Panda, Katrin Sinning, Nadine Vornberger, Sabine Roth, Andy S. F. Chan, Lea Hammer, Xiang Zhou, Lukas Scheller, Ankit Agrawal, Remi…",
-      "summary": "Nature Cancer, Published online: 23 December 2026; doi:10.1038/s43018-026-01289-x Cheung et al. use spatial transcriptomics to characterize the bone marrow of individuals with multiple myeloma who experience cytopenia after CAR T cell therapy and describe an inflammatory cellular network that induces senescence in…",
-      "date": "2026-12-23T00:00:00Z",
-      "date_display": "23 Dec 2026"
-    },
     {
       "id": "75ce707b39",
       "title": "ABTB1 restrains intestinal inflammation by targeting STAT3",
@@ -24,6 +13,17 @@
       "date_display": "23 Dec 2026"
     },
     {
+      "id": "d18fd55de8",
+      "title": "Health Risk Factors and Associations between Sleep and Mental Health in Adult Cancer Survivors from the Cancer Prevention Study-3",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2970/790630/Health-Risk-Factors-and-Associations-between-Sleep",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "J. Lee Westmaas, William Yun, Sicha Chantaprasopsuk, Elizabeth Reisinger Walker, Charlie Zhong",
+      "summary": "Abstract Sleep difficulties are common among cancer survivors and may undermine mental health. Prior research has focused on survivors’ sleep quality and duration, but little is known about the roles of chronotype, social jet lag (SJL), and whether health risk factors implicated in cancer risk, sleep problems, and…",
+      "date": "2026-12-23T00:00:00Z",
+      "date_display": "23 Dec 2026"
+    },
+    {
       "id": "8ce4c2f3ec",
       "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
       "link": "https://www.nature.com/articles/s41590-026-02714-0",
@@ -31,17 +31,6 @@
       "category": "Original Article",
       "authors": "Kexin Gai, Jian Shen, Ryan J. Brown, Jie Fan, Ping Xie, Yuqi Zhang, Hongshen Niu, Ashley Bauer, Arjun Kharel, Ziyang Xu, T. Michael Underhill, Bin Zhang, Weiguo Cui",
       "summary": "Nature Immunology, Published online: 22 December 2026; doi:10.1038/s41590-026-02714-0 Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells.",
-      "date": "2026-12-22T00:00:00Z",
-      "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "a34e035fb9",
-      "title": "Author Correction: BDH2-driven lysosome-to-mitochondria iron transfer shapes ferroptosis vulnerability of the melanoma cell states",
-      "link": "https://www.nature.com/articles/s42255-026-01701-x",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Francesca Rizzollo, Abril Escamilla-Ayala, Nicola Fattorelli, Natalia Barbara Lysiak, Sanket More, Pablo Hernández Varas, Lucia Barazzuol, Chris Van den Haute, Joris Van…",
-      "summary": "Nature Metabolism, Published online: 22 December 2026; doi:10.1038/s42255-026-01701-x Author Correction: BDH2-driven lysosome-to-mitochondria iron transfer shapes ferroptosis vulnerability of the melanoma cell states",
       "date": "2026-12-22T00:00:00Z",
       "date_display": "22 Dec 2026"
     },
@@ -88,83 +77,6 @@
       "summary": "Abstract To identify challenges and strategies to implement an automated approach to recruit patients to cancer clinical trials, we interviewed and had ongoing discussions with stakeholders during design and implementation of an automated algorithm to identify patients at treatment decision points, match them to…",
       "date": "2026-12-22T00:00:00Z",
       "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "fc52597697",
-      "title": "Cancer research through the prism of 2026",
-      "link": "https://www.nature.com/articles/s43018-026-01320-1",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01320-1 Our December issue focuses on 2026 in cancer research and oncology through news features, commissioned opinion pieces and research articles highlighted by the editorial team.",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "b637ff9244",
-      "title": "A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
-      "link": "https://www.nature.com/articles/s43018-026-01319-8",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Ioanna Pavlaki",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01319-8 A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "315c874a3f",
-      "title": "Targeting KRAS G12D and the next frontier of RAS-directed therapy",
-      "link": "https://www.nature.com/articles/s43018-026-01272-6",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Niamh Coleman, David S. Hong",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01272-6 KRAS G12D-targeted therapies are rapidly reshaping the RAS treatment landscape. Early clinical successes established KRAS G12D as an important target and accelerated the development of diverse therapeutic approaches. In this Clinical…",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "d1dc65f0e9",
-      "title": "Cancer cells share thymidylate to sustain proliferation",
-      "link": "https://www.nature.com/articles/s43018-026-01291-3",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01291-3 Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions. This contact-dependent sharing supports tumor growth in mouse models and may weaken responses to therapies…",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "df2d453345",
-      "title": "Putting T cell engagers in motion",
-      "link": "https://www.nature.com/articles/s43018-026-01296-y",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Jingcheng Zhu, Michael J. Mitchell",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01296-y Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity. An aptamer-coated nanoparticle combines light-driven motion with T cell engagement…",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "fada57650c",
-      "title": "AI and the autonomous future of cancer research labs",
-      "link": "https://www.nature.com/articles/s43018-026-01310-3",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Olivier Elemento, Alexandros Sigaras, Benjamin D. Hopkins",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01310-3 In 2026, AI scientists generated hypotheses, selected experiments to test them, and directed robots to run the experiments. Their value for cancer research will depend on a range of factors, from the quality of tumor models to their…",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "ba8423d17d",
-      "title": "Calibrating the AI-enabled cancer lab as a new instrument",
-      "link": "https://www.nature.com/articles/s43018-026-01299-9",
-      "journal": "Nature Cancer",
-      "category": "Original Article",
-      "authors": "Nicolas Servant, Julien Vibert, Sarah Watson, Céline Vallot",
-      "summary": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01299-9 Artificial intelligence (AI) is rapidly entering every aspect of cancer research laboratories, from designing experiments to analyzing data and assisting in hypothesis generation. We argue that AI tools should be held to the same…",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
     },
     {
       "id": "771bae5f0d",
@@ -222,39 +134,6 @@
       "date_display": "21 Dec 2026"
     },
     {
-      "id": "90ed62a380",
-      "title": "When life gives you lemons",
-      "link": "https://www.nature.com/articles/s41568-026-01017-8",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Daniela Senft",
-      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01017-8 Glioma-induced acidosis drives collagen deposition in the perivascular space. In a recent study, Cheng, Huang, Liang, Han et al. show that this impairs CD8+ T cell entry into the tumour and limits antitumour immunity.",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "3b08fe4677",
-      "title": "Detecting ovarian cancer early",
-      "link": "https://www.nature.com/articles/s41568-026-01015-w",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Anna Dart",
-      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01015-w Wilhelm et al. identify a non-invasive blood-based RNA marker, termed Tu-stroma, for the detection of premalignant and early stages of high-grade serous carcinoma, which outperforms CA125 in both sensitivity and specificity.",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "29a2389455",
-      "title": "Low complexity, high reward",
-      "link": "https://www.nature.com/articles/s41568-026-01016-9",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Gabrielle Brewer",
-      "summary": "Nature Reviews Cancer, Published online: 21 December 2026; doi:10.1038/s41568-026-01016-9 In a recent study, Schmoellerl, Maerschalk et al. describe a streamlined CRISPR-based sensitizer screening platform for identifying determinants of drug hypersensitivity.",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
       "id": "46b399f620",
       "title": "Commensal skin mites enhance the anticancer effect of immune checkpoint blockade through virtual memory T cells",
       "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.adx5785?af=R",
@@ -263,17 +142,6 @@
       "authors": "Ji Hoon Oh, Tomoaki Yoshida, Moonhwa Kwak, Jonathan H. Badger, Giorgio Trinchieri, Barbara Rehermann",
       "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
       "date": "2026-12-18T08:00:00Z",
-      "date_display": "18 Dec 2026"
-    },
-    {
-      "id": "361ec4170c",
-      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-      "link": "https://www.nature.com/articles/s42255-026-01666-x",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Lídia Cedó, Teresa Villanueva-Carmona, Brenno Astiarraga, Jacqueline A. Koehler, Catalina Núñez-Roa, Pau Caro, M-Mar Rodríguez-Peña, Erika Scholz, Nademah Tamkin, Marta…",
-      "summary": "Nature Metabolism, Published online: 18 December 2026; doi:10.1038/s42255-026-01666-x Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice.",
-      "date": "2026-12-18T00:00:00Z",
       "date_display": "18 Dec 2026"
     },
     {
@@ -321,28 +189,6 @@
       "date_display": "17 Dec 2026"
     },
     {
-      "id": "ad8dec55b8",
-      "title": "Feeding dendritic cell anti-cancer defences",
-      "link": "https://www.nature.com/articles/s42255-026-01676-9",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Christina M. Bebber, Silvia von Karstedt",
-      "summary": "Nature Metabolism, Published online: 16 December 2026; doi:10.1038/s42255-026-01676-9 Dietary fat composition can tune anti-tumour immunity. Awasthi et al. show that n-3, but not n-6, polyunsaturated fatty acids protect dendritic cells from ferroptosis, thereby improving immunotherapeutic approaches.",
-      "date": "2026-12-16T00:00:00Z",
-      "date_display": "16 Dec 2026"
-    },
-    {
-      "id": "2412366a84",
-      "title": "Dietary polyunsaturated fatty acids programme dendritic cell function through NRF2-dependent regulation of ferroptosis",
-      "link": "https://www.nature.com/articles/s42255-026-01674-x",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Deepika Awasthi, Erin K. McMinn, Kaushik Sen, Camilla Salvagno, Yongfeng He, Sung-Min Hwang, Tito A. Sandoval, Chang-Suk Chae, Wiam A. M. Madani, Daniel Min, Chen Tan, Govindaiah…",
-      "summary": "Nature Metabolism, Published online: 16 December 2026; doi:10.1038/s42255-026-01674-x Dietary polyunsaturated fatty acid composition is a modifiable determinant of dendritic cell redox homeostasis and function, thereby shaping antitumour responses to dendritic cell-based immunotherapy and immune checkpoint blockade.",
-      "date": "2026-12-16T00:00:00Z",
-      "date_display": "16 Dec 2026"
-    },
-    {
       "id": "cd9270b3c0",
       "title": "PRELID2 on Chromosome 5q Is Associated with Angiogenic and Oxidative Phosphorylation–Defined Tumor States in Clear-cell Renal Cell Carcinoma",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2914/790501/PRELID2-on-Chromosome-5q-Is-Associated-with",
@@ -352,17 +198,6 @@
       "summary": "Abstract Chromosome 5q gain is among the most frequent copy-number alterations in clear-cell renal cell carcinoma (ccRCC), but the genes that mediate its effects remain unclear. We examined whether the survival association of PRELID2, a nuclear-encoded mitochondrial protein on 5q, depends on the tumor’s angiogenic and…",
       "date": "2026-12-16T00:00:00Z",
       "date_display": "16 Dec 2026"
-    },
-    {
-      "id": "d59ba313fd",
-      "title": "Nuclear isoleucine catabolism controls histone propionylation and cancer-associated transcription",
-      "link": "https://www.nature.com/articles/s42255-026-01664-z",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Christina Demetriadou, Michael C. Noji, Erick Mitchell-Velasquez, Sharan Venkatesh, Austin L. Good, Daniel S. Kantner, Mariola M. Marcinkiewicz, Adam Chatoff, Jennifer L. Pennise…",
-      "summary": "Nature Metabolism, Published online: 15 December 2026; doi:10.1038/s42255-026-01664-z Nuclear isoleucine catabolism is shown to modulate histone propionylation and thereby gene expression programmes in pancreatic cancer.",
-      "date": "2026-12-15T00:00:00Z",
-      "date_display": "15 Dec 2026"
     },
     {
       "id": "45c89ffc8b",
@@ -442,17 +277,6 @@
       "date_display": "11 Dec 2026"
     },
     {
-      "id": "8a0ecc809e",
-      "title": "Metabolomic signatures link dietary patterns to type 2 diabetes risk",
-      "link": "https://www.nature.com/articles/s42255-026-01671-0",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Huan Yun, Jie Hu, Vishal Sarsani, Xavier Loffree, Kai Luo, Buu Truong, Fenglei Wang, Magdalena Sevilla-Gonzalez, Deirdre K. Tobias, Daniela Sotres-Alvarez, Jianwen Cai, Bharat…",
-      "summary": "Nature Metabolism, Published online: 10 December 2026; doi:10.1038/s42255-026-01671-0 Multi-omics analyses across five prospective cohorts identify metabolomic signatures for eight dietary patterns that robustly capture diet-related metabolic variation and are more strongly associated with incident type 2 diabetes…",
-      "date": "2026-12-10T00:00:00Z",
-      "date_display": "10 Dec 2026"
-    },
-    {
       "id": "be9b5fcc5a",
       "title": "Efficacy and Bystander Effects of EGFR-Targeting 40H3 Antibody–Drug Conjugates in Glioblastoma PDX Models",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2861/790432/Efficacy-and-Bystander-Effects-of-EGFR-Targeting",
@@ -462,17 +286,6 @@
       "summary": "Abstract EGFR is amplified and overexpressed in approximately half of glioblastomas (GBM) and is a promising target for antibody–drug conjugate (ADC) therapy in this disease. In this study, five different payloads were screened for cytotoxicity across five GBM patient-derived xenograft (PDX) lines, and two compounds…",
       "date": "2026-12-10T00:00:00Z",
       "date_display": "10 Dec 2026"
-    },
-    {
-      "id": "4618b4be64",
-      "title": "Author Correction: GLP-2 prevents antipsychotics-induced metabolic dysfunction in mice",
-      "link": "https://www.nature.com/articles/s42255-026-01700-y",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Yanmin Peng, Chenzhang Feng, Shiyu Peng, Ying Wang, Qian Zhang, Zhuolei Jiao, Huateng Cao, Shajin Huang, Peihuang Tian, Xiujia Sun, Xiaohong Xu, Yu Fu, Ji Hu, Zhe Zhang",
-      "summary": "Nature Metabolism, Published online: 09 December 2026; doi:10.1038/s42255-026-01700-y Author Correction: GLP-2 prevents antipsychotics-induced metabolic dysfunction in mice",
-      "date": "2026-12-09T00:00:00Z",
-      "date_display": "9 Dec 2026"
     },
     {
       "id": "f9462c908a",
@@ -574,17 +387,6 @@
       "date_display": "8 Dec 2026"
     },
     {
-      "id": "23739cbab7",
-      "title": "Author Correction: A subset of dopamine receptor-expressing neurons in the nucleus accumbens controls feeding and energy homeostasis",
-      "link": "https://www.nature.com/articles/s42255-026-01689-4",
-      "journal": "Nature Metabolism",
-      "category": "Original Article",
-      "authors": "Yiqiong Liu, Ying Wang, Zheng-dong Zhao, Guoguang Xie, Chao Zhang, Renchao Chen, Yi Zhang",
-      "summary": "Nature Metabolism, Published online: 07 December 2026; doi:10.1038/s42255-026-01689-4 Author Correction: A subset of dopamine receptor-expressing neurons in the nucleus accumbens controls feeding and energy homeostasis",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
       "id": "3938998e24",
       "title": "Combined Immune-Related Adverse Events and Prognosis in Patients with Advanced Melanoma Treated with Immune Checkpoint Inhibitors: VigiBase and RIC-Mel Data Analysis",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2821/790359/Combined-Immune-Related-Adverse-Events-and",
@@ -592,39 +394,6 @@
       "category": "Original Article",
       "authors": "Oluwafêmi Julie Marie-Josée Hessou, Charles Dolladille, Amir Khammari, Henri Montaudié, Géraldine Jeudy, Florent Grange, Eve Maubec, Ouidad Zehou, Caroline Gaudy-Marqueste…",
       "summary": "Abstract Immune-related adverse events (irAE) induced by immune checkpoints inhibitors (ICI) should improve survival; however, the impact of multiple and severe irAEs on treatment response remains unclear. This study aimed to assess the association between irAE pairs and response in patients with melanoma. It was a…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "2bdc3991e9",
-      "title": "Publisher Correction: Recent advances in therapeutic cancer vaccines",
-      "link": "https://www.nature.com/articles/s41568-026-01013-y",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Neeha Zaidi, Elizabeth M. Jaffee, Mark Yarchoan",
-      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01013-y Publisher Correction: Recent advances in therapeutic cancer vaccines",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "9577b19fd8",
-      "title": "Decoding cancer cell states with single-cell multiomics",
-      "link": "https://www.nature.com/articles/s41568-026-01011-0",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Victoire Guéroult",
-      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01011-0 In this Tools of the Trade, Victoire Guéroult describes the development and use of OneCell CUT&Tag, a single-cell multiomic approach that integrates cell-surface marker profiling with transcriptomic and epigenomic analysis in the…",
-      "date": "2026-12-07T00:00:00Z",
-      "date_display": "7 Dec 2026"
-    },
-    {
-      "id": "f7ff26ca39",
-      "title": "Overcoming the barriers to clinical translation of engineered extracellular vesicle therapeutics in cancer",
-      "link": "https://www.nature.com/articles/s41568-026-00998-w",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Eva Rohde, David R. F. Carter, Stuart Hunt, Clarissa Gurgel, Peter Jones, Nicole C. Meisner-Kober, Nicholas J. Peake, Leonardo de Oliveira Siquara da Rocha, Pieter Vader, Oscar P…",
-      "summary": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-00998-w Engineered extracellular vesicles can deliver therapeutics, act as decoys to sequester pro-tumorigenic factors, modify the extracellular matrix and present tumour antigens to stimulate immune responses. In this Roadmap, Rohde et…",
       "date": "2026-12-07T00:00:00Z",
       "date_display": "7 Dec 2026"
     },
@@ -805,17 +574,6 @@
       "date_display": "2 Dec 2026"
     },
     {
-      "id": "020d92c4f1",
-      "title": "Circadian profiling of circulating tumour-derived extracellular vesicles with ctEV-CLOCK",
-      "link": "https://www.nature.com/articles/s41568-026-01009-8",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Mingying Chen",
-      "summary": "Nature Reviews Cancer, Published online: 02 December 2026; doi:10.1038/s41568-026-01009-8 In this Tools of the Trade article, Mingying Chen describes the development of ctEV-CLOCK, a strategy for characterizing circulating tumour-derived extracellular vesicles with 12-h temporal resolution in mouse tumour models.",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
-    },
-    {
       "id": "15d5840cfd",
       "title": "Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00472-3?rss=yes",
@@ -878,17 +636,6 @@
       "category": "Original Article",
       "authors": "Yuka Hoshi-Kadonosawa, Daiki Taniyama, William C. Reinhold, Naoko Takebe, Yves Pommier",
       "summary": "Abstract Advanced and treatment-refractory prostate cancer remains a major clinical challenge and requires new therapeutic strategies. The calcium-activated monovalent cation channel transient receptor potential melastatin-4 (TRPM4) regulates cell volume and has been implicated in cancer progression. TRPM4 was…",
-      "date": "2026-12-01T00:00:00Z",
-      "date_display": "1 Dec 2026"
-    },
-    {
-      "id": "f4005faac9",
-      "title": "METTL1 meets its match",
-      "link": "https://www.nature.com/articles/s41568-026-01008-9",
-      "journal": "Nature Reviews Cancer",
-      "category": "Review Article",
-      "authors": "Daniela Senft",
-      "summary": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and…",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
     },
@@ -1320,6 +1067,259 @@
       "summary": "We read with great interest the study by Ye et al. describing a hitherto unappreciated hepatocyte-to-intestinal stem cell communication pathway in which liver-derived alkaline phosphatase (ALP) suppresses the differentiation of intestinal stem cells into glucagon-like peptide-1 (GLP-1)- and peptide YY (PYY)- producing…",
       "date": "2026-11-03T00:00:00Z",
       "date_display": "3 Nov 2026"
+    },
+    {
+      "id": "41ca6c0815",
+      "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00445-6?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Qianyi Wan, Jinbao Ye, Xingzhu Liu, Yawen Deng, Zehong Zhang, Haiou Chen, Yi Chen, Haiyang Chen",
+      "summary": "We thank Xie and colleagues for discussing our Cell Metabolism study in their letter “From liver to L-cell: Clinical considerations for translating hepatic ALP signaling.” In their secondary analyses of clinical studies, the authors question whether fasting plasma glucagon-like peptide-1 (GLP-1) reflects L-cell…",
+      "date": "2026-11-03T00:00:00Z",
+      "date_display": "3 Nov 2026"
+    },
+    {
+      "id": "4b4290190b",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00240-0?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
+      "date": "2026-11-03T00:00:00Z",
+      "date_display": "3 Nov 2026"
+    },
+    {
+      "id": "d436612309",
+      "title": "Diabetic retinopathy is a ceramidopathy reversible by anti-ceramide immunotherapy",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00448-1?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Tim F. Dorweiler, Arjun Singh, Aditya Ganju, Todd A. Lydic, Louis C. Glazer, Richard N. Kolesnick, Julia V. Busik",
+      "summary": "(Cell Metabolism 36, 1521–1533.e1–e5; July 2, 2024)",
+      "date": "2026-11-02T00:00:00Z",
+      "date_display": "2 Nov 2026"
+    },
+    {
+      "id": "c510357102",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00244-X?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
+      "date": "2026-10-30T00:00:00Z",
+      "date_display": "30 Oct 2026"
+    },
+    {
+      "id": "3acc98eb5e",
+      "title": "Ultrastructure of multiciliated cell basal bodies revealed by expansion microscopy",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00207-2?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "M.H. Laporte",
+      "summary": "van Grinsven et al. combine tenfold expansion microscopy with a volumetric fluorescence averaging tool to map the human airway basal body at nanoscale resolution. They resolve the 3D organization of more than 20 proteins and assess the function of a subset of proteins in the organization of the apical microtubule…",
+      "date": "2026-10-30T00:00:00Z",
+      "date_display": "30 Oct 2026"
+    },
+    {
+      "id": "e22c0cce68",
+      "title": "Trends at 50: a mission that matters",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00300-5?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "The Trends Editorial Team",
+      "summary": "What makes a great review article in your field? As more research is published every day, it has become increasingly difficult to keep up with the latest developments and to ensure that you are hearing from the leading scientists driving these innovations and advances. How do you know what is new and what is valuable?",
+      "date": "2026-10-29T00:00:00Z",
+      "date_display": "29 Oct 2026"
+    },
+    {
+      "id": "cb865ead5c",
+      "title": "Neutrophils: ain’t nobody gonna break my stride",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00298-X?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Filipe R.M.B. Oliveira, Rose Binley-Ewing, Paul Kubes",
+      "summary": "A recent report by Deygas et al. shows how neutrophils navigate narrow skin capillaries without slowing down. They squeeze through tiny channels while maintaining velocity, a feat that neutrophils, but not other immune cells, seem to possess. This spotlight highlights these findings and discusses why neutrophils…",
+      "date": "2026-10-29T00:00:00Z",
+      "date_display": "29 Oct 2026"
+    },
+    {
+      "id": "9120afa196",
+      "title": "Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00439-0?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Taisuke Kondo, Makoto Ando, Josquin Moraly, Justyn DuSold, Abdallah Abdelmaksoud, Hannah W. Song, Lakshmi Balagopalan, Dongya Jia, Laetitia Racine, Andy D. Tran, Sooraj Achar…",
+      "summary": "Kondo, Ando, Moraly, et al. discover an association between fever burden and reduced CAR T cell response in pediatric leukemia patients and uncover a hyperthermia-induced metabolic bottleneck linking impaired arginine metabolism to translational dysfunction. Arginine restores translation and effector function, with…",
+      "date": "2026-10-28T00:00:00Z",
+      "date_display": "28 Oct 2026"
+    },
+    {
+      "id": "8ef5786264",
+      "title": "Emerging roles of microtubules in directional cardiomyocyte remodeling",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00210-2?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Emily A. Scarborough, Keita Uchida, Benjamin L. Prosser",
+      "summary": "Past research has long hinted at a connection between microtubules and the growth of the heart. Here, we highlight a new role for microtubules in directing cardiomyocyte hypertrophy by altering protein translation and intercellular adhesion and discuss how these findings illuminate open questions in cardiac remodeling.",
+      "date": "2026-10-28T00:00:00Z",
+      "date_display": "28 Oct 2026"
+    },
+    {
+      "id": "bbc779395b",
+      "title": "Macrophage lipid signaling drives glioblastoma invasion and represents a therapeutic vulnerability",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00472-1?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Carla Pallarés-Moratalla, Mélanie Guyot, Krish Skandha Gopalan, Bernhard Robl, Jakub Idkowiak, Jonas Dehairs, Nina Ravoet, Tim F.E. Hendriks, Kinga Anna Nowak, Nikolina Dubroja…",
+      "summary": "Pallarés-Moratalla et al. identify a lipid-mediated paracrine circuit where glioblastoma (GBM) cells reprogram tumor-associated microglia/macrophages (TAMs) via CSF1R-PI3K to induce lysophosphatidylcholine (LPC) secretion and conversion to lysophosphatidic acids (LPAs) that drive GBM invasion. Disruption of the…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "e1e90d3452",
+      "title": "CPS + EG and Neo-Bioscore predict individual outcomes but not trial results after neoadjuvant therapy for early breast cancer",
+      "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00437-X?rss=yes",
+      "journal": "Cancer Cell",
+      "category": "Original Article",
+      "authors": "Fabio Conforti, Valentina Nekljudova, Johannes Holtschmidt, Isabella Sala, Eleonora Pagan, Christine Solbach, Michael Untch, Carsten Denkert, Vincenzo Bagnardi, Marzia Bendoni…",
+      "summary": "Using data from 8,359 patients across nine randomized trials, Conforti et al. show that CPS + EG and Neo-Bioscore predict individual outcomes after neoadjuvant chemotherapy for early breast cancer but do not reliably predict long-term treatment effects at the trial level, highlighting their clinical value and…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "c235472a40",
+      "title": "Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00436-5?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Zexu Wei, Ranran Yu, Junnan Xu, Chenyu Tao, Aixia Zhang, Longjie Li, Xiaoshan Zhang, Jin He, Jiajun Yu, Xuhuang Xiao, Jiahui Guo, Tong Wang, Wei Gong, Yanbo Wang, Chen-Yu Zhang…",
+      "summary": "Maternal postnatal depression enriches specific microRNAs in breastmilk small extracellular vesicles. Through breastfeeding, these microRNAs are delivered to the offspring hypothalamus, where they suppress mGluR8 in neurons projecting to the hippocampus, thereby disrupting calcium activity and newborn neuron…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "072f3b609c",
+      "title": "AI-guided discovery and expansion of the human bile acid landscape",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00437-7?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Tianbiao Yang, Changliang Yao, Junliang Kuang, Lu Wang, Aihua Zhao, Dan Zheng, Yuanyuan Chen, Lu Liu, Qingpeng Zhang, Tianlu Chen, Ke Lan, Zhanguo Wang, Jeremy K. Nicholson…",
+      "summary": "Yang et al. develop MetLLM, a transformer-based model that learns bile acid structural modification patterns, and MetSpace, an AI-guided chemical-space resource of 3,900 prioritized candidates. Integrated with LC-HRMS/MS, this framework expands bile acid discovery in human feces and identifies MS2141, which modulates…",
+      "date": "2026-10-27T00:00:00Z",
+      "date_display": "27 Oct 2026"
+    },
+    {
+      "id": "5d69d75628",
+      "title": "Human brain cellular xenografts in neuroimmunology and beyond",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00398-5?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Nicola Fattorelli, Anna Martinez-Muriana, V. Hugh Perry, Renzo Mancuso",
+      "summary": "Human brain cellular xenograft (HBCX) models are emerging as a system to study human brain physiology and pathology in vivo. Mancuso and colleagues discuss how HBCXs enable in vivo interrogation of human-specific brain cell biology, neuroimmunology, disease modeling, and genetic risk and their potential for functional…",
+      "date": "2026-10-26T00:00:00Z",
+      "date_display": "26 Oct 2026"
+    },
+    {
+      "id": "b2e3df248e",
+      "title": "A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00401-2?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Thomas K. Pedersen, Tanvi Jain, Åsa Segerstolpe, Crystal Lin, Angela R. Shih, Luezhen Yuan, Orr Ashenberg, Marco E. Kaper, Shaina W. Twardus, Rocco Ricciardi, Helena Lau, James J…",
+      "summary": "Our understanding of how commensal-specific CD4+ T cells respond to intestinal inflammation is limited. Pedersen et al. define the phenotypic diversity of human CD4+ T cells recognizing a defined Bacteroidales epitope across disease settings. This revealed a TMIGD2hi Th17 phenotype that expands in inflamed tissue…",
+      "date": "2026-10-26T00:00:00Z",
+      "date_display": "26 Oct 2026"
+    },
+    {
+      "id": "88fd99d9b7",
+      "title": "NF-κB phosphorylation controls enhancer selection to shape the inflammatory gene program",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00400-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Felipe Batista Leão, Dev Bhatt, Lauren Vaughn, Will Liao, Dillon Maloney, Vincent Guichard, Brea Hampton, Alexander Yang, Thomas S. Postler, Ruxiao Yang-Fischer, Jingyao Zhao…",
+      "summary": "Activation of the NF-κB pathway triggers diverse inflammatory outcomes despite similar upstream signaling. Leão et al. show that Ser276 phosphorylation of the p65 subunit of NF-κB p65 promotes CBP/p300 recruitment, enabling latent enhancer engagement and activation, and revealing an enhancer-selection mechanism that…",
+      "date": "2026-10-23T00:00:00Z",
+      "date_display": "23 Oct 2026"
+    },
+    {
+      "id": "6c46c11ab3",
+      "title": "Lipid droplet targeting at single-molecule resolution",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00209-6?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Veijo T. Salo, Elina Ikonen",
+      "summary": "Lipid droplet proteins can move from the endoplasmic reticulum to droplets through persistent membrane connections. A new single-molecule study reveals that accumulation is not only about access: protein sequence features tune residence on the droplet surface, revealing how confined mobility can lead to accumulation…",
+      "date": "2026-10-21T00:00:00Z",
+      "date_display": "21 Oct 2026"
+    },
+    {
+      "id": "cced255821",
+      "title": "Single-cell analyses of global cohorts outline determinants of immune aging and link the ratio of GZMK+ to GZMB+ Tem cells to health trajectories",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00387-0?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Marina Terekhova, Maksim Kleverov, Thomas Francis, Dmitrii Usoltsev, Pavla Bohacova, Laura Arthur, Petr Tsurinov, Denis Kleverov, Luke Trinity, Kamila Husarcikova, Ivan Molotkov…",
+      "summary": "Terekhova et al. assemble a single-cell PBMC atlas of 8 datasets, 2,609 individuals, and over 12 million cells to dissect variable and conserved features of human immune aging. CD8+ Tem GZMK+ to GZMB+ ratio distinguishes healthy from disease-associated trajectories and predicts mortality risk. This work provides a…",
+      "date": "2026-10-09T00:00:00Z",
+      "date_display": "9 Oct 2026"
+    },
+    {
+      "id": "227d9e3068",
+      "title": "Enhancer of zeste homolog 2 links epigenetic plasticity to cholesterol metabolism",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00217-7?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Cheng Wang, Hongwen Zhu, Xiongjun Wang",
+      "summary": "Enhancer of zeste homolog 2 (EZH2) is the catalytic subunit of Polycomb repressive complex 2 (PRC2), which mediates transcriptional repression. Kim and colleagues uncover a PRC2-independent EZH2-sterol regulatory element-binding protein 2 (SREBP2) axis that drives cholesterol biosynthesis, revealing an…",
+      "date": "2026-10-08T00:00:00Z",
+      "date_display": "8 Oct 2026"
+    },
+    {
+      "id": "2e05e1542e",
+      "title": "Protecting axonal mitochondria prevents chemotherapy-driven neuropathy",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00216-5?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Lorenzo Galluzzi, Jorge Gómez-Deza",
+      "summary": "Peripheral neuropathy is a poorly understood yet extraordinarily relevant obstacle to the effective implementation of cytotoxic chemotherapy in patients with cancer. Recent findings from Heles et al. demonstrate that safe neuroactive molecules that promote mitochondrial fitness in axons effectively prevent peripheral…",
+      "date": "2026-10-08T00:00:00Z",
+      "date_display": "8 Oct 2026"
+    },
+    {
+      "id": "7032616073",
+      "title": "Handles on chromosome architecture",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00187-X?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Thomas Verin-Debant, Christophe Chapard, Frédéric Beckouët",
+      "summary": "Cohesin organizes genome folding through loop extrusion, a process regulated by cofactors including NIPBL and PDS5. Recent studies by Wutz et al. and Shah et al. demonstrate that NIPBL promotes loop expansion in mammalian cells, whereas PDS5 restricts loop growth by facilitating NIPBL dissociation from cohesin…",
+      "date": "2026-10-01T00:00:00Z",
+      "date_display": "1 Oct 2026"
+    },
+    {
+      "id": "5a41509ce5",
+      "title": "Aire is a cell-intrinsic regulator of natural IgM-secreting cells",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00378-X?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Amina Sayed, Tomoyoshi Yamano, Madlen Steinert, Elisabetta Petrozziello, Iliana Siamishi, Christine Federle, Rahvira Kalaycii, Sebastian Schulz, Katharina Pracht, Linus Rinke, Van…",
+      "summary": "The autoimmune regulator (Aire) promotes T cell tolerance through promiscuous gene expression in medullary thymic epithelial cells, but growing evidence suggests that it has functions beyond its canonical role in thymic tolerance. Sayed et al. demonstrate that Aire acts as a cell-intrinsic regulator of T-independent…",
+      "date": "2026-09-30T00:00:00Z",
+      "date_display": "30 Sep 2026"
+    },
+    {
+      "id": "ceed668672",
+      "title": "Beyond T cells: B cells in immune checkpoint blockade",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00258-9?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Yumin Kim, In Kang, Heung Kyu Lee",
+      "summary": "Immune checkpoint blockade is usually framed as a T cell-directed therapy. Recent studies challenge this view by showing that B cells, plasma cells, and tumor-reactive antibodies are reshaped by programmed cell death protein-1 and cytotoxic T-lymphocyte-associated protein-4 blockade and can contribute to efficacy…",
+      "date": "2026-09-30T00:00:00Z",
+      "date_display": "30 Sep 2026"
     }
   ]
 }
