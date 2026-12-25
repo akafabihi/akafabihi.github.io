@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-24T12:54:36Z",
+  "updated": "2026-12-25T12:46:02Z",
   "papers": [
     {
-      "id": "75ce707b39",
-      "title": "ABTB1 restrains intestinal inflammation by targeting STAT3",
-      "link": "https://www.nature.com/articles/s41423-026-01503-x",
-      "journal": "Cellular and Molecular Immunology",
+      "id": "47782d3150",
+      "title": "Hormone Signaling Regulates Immune Tolerance and Metastatic Progression in Colorectal Cancer Ovarian Metastases",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2979/790653/Hormone-Signaling-Regulates-Immune-Tolerance-and",
+      "journal": "Cancer Research",
       "category": "Original Article",
-      "authors": "Monica Vizcarra-Soto, Paula Licona-Limón, Porfirio Nava",
-      "summary": "Cellular & Molecular Immunology, Published online: 23 December 2026; doi:10.1038/s41423-026-01503-x ABTB1 restrains intestinal inflammation by targeting STAT3",
-      "date": "2026-12-23T00:00:00Z",
-      "date_display": "23 Dec 2026"
+      "authors": "Madelief M. Kieboom, Paulien Rauwerdink, Andre Verheem, Susanne J. van Schelven, Tessa O.M. Spaapen, Emma Wassenaar, Lisa G. Magermans, Liza A. Wijler, Mihaela G. Raicu, Richard…",
+      "summary": "Abstract The presence of ovarian metastases in women with colorectal cancer is associated with a poor prognosis. We aimed to identify drivers of aggressive ovarian metastasis behavior, model ovarian metastasis growth in vivo , and rationally develop and test novel treatment strategies. We performed genetic, molecular…",
+      "date": "2026-12-24T00:00:00Z",
+      "date_display": "24 Dec 2026"
     },
     {
       "id": "d18fd55de8",
@@ -24,50 +24,6 @@
       "date_display": "23 Dec 2026"
     },
     {
-      "id": "8ce4c2f3ec",
-      "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
-      "link": "https://www.nature.com/articles/s41590-026-02714-0",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Kexin Gai, Jian Shen, Ryan J. Brown, Jie Fan, Ping Xie, Yuqi Zhang, Hongshen Niu, Ashley Bauer, Arjun Kharel, Ziyang Xu, T. Michael Underhill, Bin Zhang, Weiguo Cui",
-      "summary": "Nature Immunology, Published online: 22 December 2026; doi:10.1038/s41590-026-02714-0 Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells.",
-      "date": "2026-12-22T00:00:00Z",
-      "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "8fc248c241",
-      "title": "Immune aging as a driver and effector of age-related disease",
-      "link": "https://www.nature.com/articles/s41423-026-01506-8",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Huiwen Zhan, Yujun Deng, Xiaona Qiao, Ni Wei, Huiyuan Zhang, Hongbo Hu",
-      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01506-8 Immune aging as a driver and effector of age-related disease",
-      "date": "2026-12-22T00:00:00Z",
-      "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "4fd06863df",
-      "title": "Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire",
-      "link": "https://www.nature.com/articles/s41423-026-01500-0",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Edyta A. Szurek, Michal P. Kuczma, Shohei Hori, James G. Fox, Leszek Ignatowicz, Anna Cebula",
-      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01500-0 Beyond tTregs and pTregs: a microbiota-encoded functional dichotomy in the colonic regulatory T-cell repertoire",
-      "date": "2026-12-22T00:00:00Z",
-      "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "41a391ece4",
-      "title": "GABAergic signaling maintains immune homeostasis by controlling inflammatory damage and promoting Th17 differentiation to resist fungal infection",
-      "link": "https://www.nature.com/articles/s41423-026-01517-5",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Wanwei Sun, Qing Shui, Jian Zhang, Han Wu, Xiaoxi Luan, Kexin Wang, Jingxin Li, Wei Zhao, Xiaopeng Qi, Chunhong Ma, Bingyu Liu, Feng Xu, Chengjiang Gao",
-      "summary": "Cellular & Molecular Immunology, Published online: 22 December 2026; doi:10.1038/s41423-026-01517-5 GABAergic signaling maintains immune homeostasis by controlling inflammatory damage and promoting Th17 differentiation to resist fungal infection",
-      "date": "2026-12-22T00:00:00Z",
-      "date_display": "22 Dec 2026"
-    },
-    {
       "id": "f979ede3cd",
       "title": "Identifying Automated Clinical Trial Matching System Barriers and Facilitators",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2965/790575/Identifying-Automated-Clinical-Trial-Matching",
@@ -77,50 +33,6 @@
       "summary": "Abstract To identify challenges and strategies to implement an automated approach to recruit patients to cancer clinical trials, we interviewed and had ongoing discussions with stakeholders during design and implementation of an automated algorithm to identify patients at treatment decision points, match them to…",
       "date": "2026-12-22T00:00:00Z",
       "date_display": "22 Dec 2026"
-    },
-    {
-      "id": "771bae5f0d",
-      "title": "An IgA immunotherapy strategy overcomes the blood–brain barrier to disrupt the glioma–neuron nexus and restrain glioblastoma",
-      "link": "https://www.nature.com/articles/s41423-026-01499-4",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Yue Wang, Yingyi Wang, Lu Gao, Mingyang Lu, Yinghui Li, Han Zhang, Yi Xu, Yu Hu, Hui Chen, Wei He, Jianmin Zhang",
-      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01499-4 An IgA immunotherapy strategy overcomes the blood–brain barrier to disrupt the glioma–neuron nexus and restrain glioblastoma",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "1d142977ea",
-      "title": "HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy",
-      "link": "https://www.nature.com/articles/s41423-026-01501-z",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Ruihao Zhang, Yuan Yang, Longliang Cheng, Jianpeng Yu, Zichao Li, Yining Sun, Ke Song, Zhuoying Yang, Jingtong Lin, Yujing He, Liang Yun, Zehao Zhou, Tianbao Yan, Josef M…",
-      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01501-z HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "c0649f8aea",
-      "title": "The Mediator complex controls Treg lineage commitment, stability and aging-dependent immune tolerance",
-      "link": "https://www.nature.com/articles/s41423-026-01513-9",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Lei Lei, Haiyan Liu, Yanhong Su, Ni Wang, Yuan Kong, Danyang Zheng, Jun Liu, Ning Yuan, Qianhao Wang, Yang Gao, Xin Huang, Cangang Zhang, Dan Zhang, Xiaofeng Yang, Liang Bai…",
-      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01513-9 The Mediator complex controls Treg lineage commitment, stability and aging-dependent immune tolerance",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
-    },
-    {
-      "id": "28a58966f4",
-      "title": "mTORC1 remodels monocyte-derived S100A6 hi alveolar macrophages for cross-protection and innate immune memory",
-      "link": "https://www.nature.com/articles/s41423-026-01512-w",
-      "journal": "Cellular and Molecular Immunology",
-      "category": "Original Article",
-      "authors": "Hong-Peng Dong, Luyu Yang, Qingqing Xie, Yanfeng Li, Guixian Liu, Sheng Zhang, Hongwei Pan, Shuai Li, Haiqing Zhang, Chengjiang Gao, Hao Wang, Hao Li, Tao Xu, Xiaopeng Qi",
-      "summary": "Cellular & Molecular Immunology, Published online: 21 December 2026; doi:10.1038/s41423-026-01512-w mTORC1 remodels monocyte-derived S100A6 hi alveolar macrophages for cross-protection and innate immune memory",
-      "date": "2026-12-21T00:00:00Z",
-      "date_display": "21 Dec 2026"
     },
     {
       "id": "18ff41e2dd",
@@ -156,28 +68,6 @@
       "date_display": "18 Dec 2026"
     },
     {
-      "id": "fac3ff3ad3",
-      "title": "Killer lipids",
-      "link": "https://www.nature.com/articles/s41577-026-01389-w",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Lucy Bird",
-      "summary": "Nature Reviews Immunology, Published online: 18 December 2026; doi:10.1038/s41577-026-01389-w CD8+ T cells can kill tumour cells through an unexpected mechanism involving secreted phosphatidylethanolamine lipids, which trigger endoplasmic reticulum stress and target cell death, and could be harnessed to enhance…",
-      "date": "2026-12-18T00:00:00Z",
-      "date_display": "18 Dec 2026"
-    },
-    {
-      "id": "f53e5df201",
-      "title": "Author Correction: Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis",
-      "link": "https://www.nature.com/articles/s41590-026-02794-y",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Santosh K. Panda, Patrick F. Rodrigues, Jose L. Fachi, Yizhou A. Liu, Shitong Wu, Raki Sudan, Hao-Wei Chang, Wandy L. Beatty, Tihana Trsan, Mohammad Habibi, Brian N. Finck, Susan…",
-      "summary": "Nature Immunology, Published online: 17 December 2026; doi:10.1038/s41590-026-02794-y Author Correction: Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis",
-      "date": "2026-12-17T00:00:00Z",
-      "date_display": "17 Dec 2026"
-    },
-    {
       "id": "c038f6126d",
       "title": "Resistance to First-generation TRK Inhibitor Therapy in NTRK Fusion–Positive Adult and Pediatric Cancers Conditions Next-generation TRK Inhibitor Activity: A Phase I Study of Selitrectinib",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2925/790521/Resistance-to-First-generation-TRK-Inhibitor",
@@ -211,17 +101,6 @@
       "date_display": "15 Dec 2026"
     },
     {
-      "id": "57c1f74d39",
-      "title": "Author Correction: Chimeric antigen receptor-engineered ILC2s for targeted immune regulation",
-      "link": "https://www.nature.com/articles/s41590-026-02777-z",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Siavash Mashhouri, Sinthuja Jegatheeswaran, Sarah J. Colpitts, Jessica A. Mathews, Kyle T. Reid, Megan K. Levings, Sarah Q. Crome",
-      "summary": "Nature Immunology, Published online: 14 December 2026; doi:10.1038/s41590-026-02777-z Author Correction: Chimeric antigen receptor-engineered ILC2s for targeted immune regulation",
-      "date": "2026-12-14T00:00:00Z",
-      "date_display": "14 Dec 2026"
-    },
-    {
       "id": "eace11f906",
       "title": "DDR2 Plays an Endothelial Cell–Intrinsic Role during Breast Tumor Angiogenesis and Metastasis",
       "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2885/790461/DDR2-Plays-an-Endothelial-Cell-Intrinsic-Role",
@@ -252,17 +131,6 @@
       "authors": "Yoshiaki Yasumizu, Namkwon Kim, Cyprien A. Rivier, Jeonghyeon Moon, Shohei Kojima, Benjamin Meir Jacobs, Heng-Le Chen, Nicholas Buitrago-Pocasangre, Andrew Silberfeld, Elizabeth…",
       "summary": "Science Immunology, Volume 11, Issue 126, December 2026.",
       "date": "2026-12-11T08:00:00Z",
-      "date_display": "11 Dec 2026"
-    },
-    {
-      "id": "2a28a3e21a",
-      "title": "Bridging post-sepsis complications with accelerated biological aging for targeted therapies",
-      "link": "https://www.nature.com/articles/s41590-026-02712-2",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Krystallenia Paniskaki, Athanasios Ziogas, Evangelos Giamarellos-Bourboulis, Jaap ten Oever, Mihai G. Netea",
-      "summary": "Nature Immunology, Published online: 11 December 2026; doi:10.1038/s41590-026-02712-2 Netea and colleagues review persistent inflammation, immunosuppression and catabolism syndrome (PICS), focusing on potential strategies to counteract the acceleration of immune aging induced by sepsis or severe infections, either…",
-      "date": "2026-12-11T00:00:00Z",
       "date_display": "11 Dec 2026"
     },
     {
@@ -706,50 +574,6 @@
       "date_display": "1 Dec 2026"
     },
     {
-      "id": "2f6d0f7e06",
-      "title": "IgA: guardian of both the microbiota and the epithelium",
-      "link": "https://www.nature.com/articles/s41577-026-01381-4",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Lucy Bird",
-      "summary": "Nature Reviews Immunology, Published online: 30 November 2026; doi:10.1038/s41577-026-01381-4 Beyond controlling the microbiota, IgA directly restrains intestinal epithelial proliferation through DMBT1, revealing an unexpected mechanism that protects against colorectal cancer.",
-      "date": "2026-11-30T00:00:00Z",
-      "date_display": "30 Nov 2026"
-    },
-    {
-      "id": "025a50072f",
-      "title": "Author Correction: Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
-      "link": "https://www.nature.com/articles/s41590-026-02759-1",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Alicia G. Aguilar-Navarro, Gibran Edun, Mark Gower, Joan Kant, Ximing Li, Dustin Yang, Mursal Nader, Minerva Fernandez, Soheil Jahangiri, Emily Tsao, Pratik Joshi, Pathum…",
-      "summary": "Nature Immunology, Published online: 27 November 2026; doi:10.1038/s41590-026-02759-1 Author Correction: Prefibrotic bone marrow microenvironment is a hallmark of clonal hematopoiesis",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
-      "id": "5ea02cc037",
-      "title": "The immune system reads and remembers the nutritional environment",
-      "link": "https://www.nature.com/articles/s41577-026-01383-2",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "John M. Tayeri, Sagar P. Bapat",
-      "summary": "Nature Reviews Immunology, Published online: 27 November 2026; doi:10.1038/s41577-026-01383-2 Nutritional conditions shape ongoing immune responses and can influence responses to later challenges, even after those conditions have changed. Understanding which dietary exposures have lasting effects, and how such effects…",
-      "date": "2026-11-27T00:00:00Z",
-      "date_display": "27 Nov 2026"
-    },
-    {
-      "id": "03f474382a",
-      "title": "Author Correction: An IFNγ-dependent immune–endocrine circuit lowers blood glucose to potentiate the innate antiviral immune response",
-      "link": "https://www.nature.com/articles/s41590-026-02757-3",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Marko Šestan, Sanja Mikašinović, Ante Benić, Stephan Wueest, Christoforos Dimitropoulos, Karlo Mladenić, Mia Krapić, Lea Hiršl, Yossef Glantzspiegel, Ana Rasteiro, Maria…",
-      "summary": "Nature Immunology, Published online: 25 November 2026; doi:10.1038/s41590-026-02757-3 Author Correction: An IFNγ-dependent immune–endocrine circuit lowers blood glucose to potentiate the innate antiviral immune response",
-      "date": "2026-11-25T00:00:00Z",
-      "date_display": "25 Nov 2026"
-    },
-    {
       "id": "48443b5089",
       "title": "ZMYND8 acts as an epigenetic rheostat restraining TGF-β-induced Foxp3 transcription and peripheral Treg cell differentiation",
       "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00446-2?rss=yes",
@@ -781,39 +605,6 @@
       "summary": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallarés Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential…",
       "date": "2026-11-25T00:00:00Z",
       "date_display": "25 Nov 2026"
-    },
-    {
-      "id": "821c6bde1d",
-      "title": "Diverse humoral responses along the lymphatic chain",
-      "link": "https://www.nature.com/articles/s41577-026-01382-3",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Ash Hagerman, Clint Robbins",
-      "summary": "Nature Reviews Immunology, Published online: 24 November 2026; doi:10.1038/s41577-026-01382-3 A preprint by Chao et al. reports that the position of draining lymph nodes along the lymphatic chain affects the B cell response to vaccination in mice.",
-      "date": "2026-11-24T00:00:00Z",
-      "date_display": "24 Nov 2026"
-    },
-    {
-      "id": "231963df1a",
-      "title": "Diet leaves a memory",
-      "link": "https://www.nature.com/articles/s41590-026-02733-x",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Stephanie Houston",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02733-x Diet leaves a memory",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
-    },
-    {
-      "id": "ac0fb1da35",
-      "title": "Infection thresholds",
-      "link": "https://www.nature.com/articles/s41590-026-02734-w",
-      "journal": "Nature Immunology",
-      "category": "Original Article",
-      "authors": "Ioana Staicu",
-      "summary": "Nature Immunology, Published online: 23 November 2026; doi:10.1038/s41590-026-02734-w Infection thresholds",
-      "date": "2026-11-23T00:00:00Z",
-      "date_display": "23 Nov 2026"
     },
     {
       "id": "453477bd53",
@@ -915,17 +706,6 @@
       "date_display": "17 Nov 2026"
     },
     {
-      "id": "eb47d8371f",
-      "title": "Microbial targeting of inhibitory immune receptors in human disease",
-      "link": "https://www.nature.com/articles/s41577-026-01367-2",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Alex J. McCarthy, Ofer Mandelboim, Hisashi Arase",
-      "summary": "Nature Reviews Immunology, Published online: 17 November 2026; doi:10.1038/s41577-026-01367-2 This Review discusses the different strategies microbial pathogens use to target inhibitory immune receptors. By exploiting inhibitory immune receptors, microbes can promote cell entry, suppress innate and adaptive immune…",
-      "date": "2026-11-17T00:00:00Z",
-      "date_display": "17 Nov 2026"
-    },
-    {
       "id": "2ee3dd9337",
       "title": "Microbial bile acid deconjugation counters metabolic decline in aging",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00453-5?rss=yes",
@@ -933,17 +713,6 @@
       "category": "Original Article",
       "authors": "Ana Carolina Dantas Machado, Wuling Zhong, Anand R. Saran, Baylee J. Russell, Erica Maissy, Stephany Flores Ramos, Antonio F.M. Pinto, Juan Pablo Zuniga-Hertz, R. Alexander…",
       "summary": "Dantas Machado et al. show that aged mice and human centenarians share a signature of increased microbial bile acid deconjugation. Enhancing this activity using engineered native bacteria improves metabolic health in aged mice, suggesting that deconjugation may represent a protective adaptation that can be harnessed…",
-      "date": "2026-11-16T00:00:00Z",
-      "date_display": "16 Nov 2026"
-    },
-    {
-      "id": "a58b997a78",
-      "title": "Cytokines in brain development",
-      "link": "https://www.nature.com/articles/s41577-026-01369-0",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Richard M. Jin, Ari B. Molofsky, Anna V. Molofsky",
-      "summary": "Nature Reviews Immunology, Published online: 16 November 2026; doi:10.1038/s41577-026-01369-0 Cytokines are emerging as fundamental regulators of brain development, integrating immune, environmental and genetic signals to shape neural circuits. This Review examines how diverse cytokine pathways influence neurogenesis…",
       "date": "2026-11-16T00:00:00Z",
       "date_display": "16 Nov 2026"
     },
@@ -970,17 +739,6 @@
       "date_display": "13 Nov 2026"
     },
     {
-      "id": "9a5115fb81",
-      "title": "Dendritic cell metabolism in cancer and immunity",
-      "link": "https://www.nature.com/articles/s41577-026-01368-1",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Zhiyuan You, Jiyeon Kim, Hongbo Chi",
-      "summary": "Nature Reviews Immunology, Published online: 13 November 2026; doi:10.1038/s41577-026-01368-1 This Review explores how nutrients, metabolites and metabolic programmes shape the immunogenic and tolerogenic functions of dendritic cells (DCs). The authors summarize how DC metabolism affects their functions in various…",
-      "date": "2026-11-13T00:00:00Z",
-      "date_display": "13 Nov 2026"
-    },
-    {
       "id": "e3c696dc72",
       "title": "16-h fasting optimizes cancer immunotherapy in mice and humans",
       "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00490-0?rss=yes",
@@ -988,17 +746,6 @@
       "category": "Original Article",
       "authors": "Sheng Chen, Tianyi Hu, Kaixiang Zhu, Yue Liu, Yidong Yang, Xiangyuan Li, Jinjie He, Wenyu Cui, Zhexu Chi, Weiwei Yu, Duojiao Chen, Zhen Wang, Jian Zhang, Ruya Sun, Dehang Yang…",
       "summary": "(Cell Metabolism 38, 944–962.e1–e14; May 5, 2026)",
-      "date": "2026-11-11T00:00:00Z",
-      "date_display": "11 Nov 2026"
-    },
-    {
-      "id": "4c69371b31",
-      "title": "l -carnitine links red meat consumption to inflammation",
-      "link": "https://www.nature.com/articles/s41577-026-01375-2",
-      "journal": "Nature Reviews Immunology",
-      "category": "Review Article",
-      "authors": "Alexandra Flemming",
-      "summary": "Nature Reviews Immunology, Published online: 11 November 2026; doi:10.1038/s41577-026-01375-2 Red meat has long been associated with inflammatory disease. New research identifies l-carnitine as a potential molecular link between diet and inflammation.",
       "date": "2026-11-11T00:00:00Z",
       "date_display": "11 Nov 2026"
     },
@@ -1320,6 +1067,259 @@
       "summary": "Immune checkpoint blockade is usually framed as a T cell-directed therapy. Recent studies challenge this view by showing that B cells, plasma cells, and tumor-reactive antibodies are reshaped by programmed cell death protein-1 and cytotoxic T-lymphocyte-associated protein-4 blockade and can contribute to efficacy…",
       "date": "2026-09-30T00:00:00Z",
       "date_display": "30 Sep 2026"
+    },
+    {
+      "id": "7523ef0784",
+      "title": "Germinal center interleukin-4 microniches drive tissue divergence of IgE memory B cell responses",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00350-X?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Sergio Villazala-Merino, Lucas Bertoia, Romain Fenouil, Mohammed Zghaebi, Myriam Moussa, Samuel Origlio, Claude Gregoire, Laura Almada, Mara Esposito, Stefano A.P. Colombo…",
+      "summary": "IgE recall responses sustain allergic disease, but their anatomical regulation remains poorly understood. Villazala-Merino et al. identify Tfh cell-derived IL-4 microniches within germinal centers as an anatomical checkpoint that favors IgE recall responses in lymphoid organs while limiting their generation in the…",
+      "date": "2026-09-23T00:00:00Z",
+      "date_display": "23 Sep 2026"
+    },
+    {
+      "id": "d07544017b",
+      "title": "Adipocytes: Hidden forces of the immune system?",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00372-4?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Julia Zinngrebe, Konstantin M.J. Sparrer, Pamela Fischer-Posovszky",
+      "summary": "Zinngrebe et al. propose that adipocyte immunity represents an underappreciated component of host defense, with adipocyte functions extending far beyond energy storage to pathogen sensing and antimicrobial activity. At pathogen entry sites, adipocytes provide local host defense to contain microbial infections and…",
+      "date": "2026-09-23T00:00:00Z",
+      "date_display": "23 Sep 2026"
+    },
+    {
+      "id": "85588cce71",
+      "title": "Sensory neuronal mTORC1 kinase signaling establishes neuroimmune memory that initiates allergic immunity",
+      "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00349-3?rss=yes",
+      "journal": "Immunity",
+      "category": "Original Article",
+      "authors": "Xueping Zhu, Haibo Yang, Haoting Zhan, Isabela J. Kernin, Dean R. Buttaci, Ngoc Le, Cai Han, Parth R. Naik, Peri R. Matatia, Sarah Zaghouani, Lillian R. Delacruz, Lukas M…",
+      "summary": "How cumulative environmental allergen exposures are encoded by peripheral sensory neurons to shape immune responsiveness is unclear. Zhu et al. show that protease allergens induce an mTORC1-dependent, metabolically trained state in sensory neurons that amplifies later neuroimmune responses to allergens and enables…",
+      "date": "2026-09-22T00:00:00Z",
+      "date_display": "22 Sep 2026"
+    },
+    {
+      "id": "bb74a76d91",
+      "title": "Macrophage-directed therapeutic strategies in cancer",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00191-3?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Shweta Joshi, Judith Varner",
+      "summary": "Tumor-associated macrophages (TAMs) are a major component of the tumor microenvironment and exhibit remarkable functional plasticity, acting as either immunosuppressive cells that promote tumor progression or immunostimulatory cells that can support antitumor immunity, depending on the prevailing microenvironmental…",
+      "date": "2026-09-21T00:00:00Z",
+      "date_display": "21 Sep 2026"
+    },
+    {
+      "id": "3acf8a52da",
+      "title": "Next-generation tumor-agnostic targets on the horizon",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00205-0?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Niamh Coleman, Jia Liu, Juliana Beal, Vivek Subbiah",
+      "summary": "Tumor-agnostic drug development reframes oncology around shared molecular dependencies rather than tissue origin, enabling efficient development for rare, actionable drivers across tumors. Since the first tumor-agnostic approval in 2017 for immunotherapy in microsatellite instability-high or mismatch repair-deficient…",
+      "date": "2026-09-21T00:00:00Z",
+      "date_display": "21 Sep 2026"
+    },
+    {
+      "id": "42ac5d5b15",
+      "title": "Fusion-product control in hematologic cancers",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00204-9?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Min Zhang, Li Yu",
+      "summary": "Oncogenic fusions both drive hematologic cancers and enable precise measurable residual disease tracking, yet whether residual fusion products can be therapeutically controlled remains incompletely defined. Emerging genomic, RNA, and proteostasis strategies now frame fusion control as a layer-matched therapeutic…",
+      "date": "2026-09-14T00:00:00Z",
+      "date_display": "14 Sep 2026"
+    },
+    {
+      "id": "c4172b359b",
+      "title": "Blocking PD-L2 prevents senescent cell accumulation and age-related dysfunction",
+      "link": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00339-6?rss=yes",
+      "journal": "Cell Metabolism",
+      "category": "Original Article",
+      "authors": "Selim Chaib, Larissa G.P. Langhi Prata, Masayoshi Suda, Andres Sola, Thomas J. Mitchell, Zacharias P. Anastasiadis, Hawley E. Kunz, Jia Nie, Stella G. Victorelli, Ricardo Lozano…",
+      "summary": "Chaib et al. identify PD-L2 as a senescence-associated immune checkpoint that promotes senescent cell persistence during aging; soluble PD-L2 also increases with aging and declines after senolytic treatment in humans. PD-L2 blockade reduces senescent cell burden and improves metabolic and physical function in aged…",
+      "date": "2026-09-10T00:00:00Z",
+      "date_display": "10 Sep 2026"
+    },
+    {
+      "id": "96813dbbbc",
+      "title": "The emerging cellular metal ions–immune axis in cancer",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00169-8?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Sha Qin, Minmin Xiang, Tania Tao, Shuang Liu, Desheng Xiao, Yongguang Tao",
+      "summary": "Cancer immunotherapy is frequently hindered by the immunosuppressive tumor microenvironment. Although metal ions have been viewed as essential nutrients or cytotoxic payloads, emerging evidence reveals that they are potent immune modulators that orchestrate the cancer-immunity cycle. Here, we synthesize how ionic…",
+      "date": "2026-09-10T00:00:00Z",
+      "date_display": "10 Sep 2026"
+    },
+    {
+      "id": "3fcdee349c",
+      "title": "Heterotypic tumor microenvironments mirror dynamic wound-healing process",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00203-7?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Liqun Yu, Xiang H.-F. Zhang",
+      "summary": "Tumors co-opt normal wound-healing programs to shape their immune microenvironment, yet how distinct immune states arise and influence therapy remains unclear. Here, we synthesize emerging evidence that tumors become locked in either proinflammatory or pro-resolution phases, defined by neutrophil- or…",
+      "date": "2026-09-09T00:00:00Z",
+      "date_display": "9 Sep 2026"
+    },
+    {
+      "id": "1886dbe4e0",
+      "title": "Understanding HLA risk in immune-mediated inflammatory diseases requires antigen discovery",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00216-4?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Hesham ElAbd, Aya K.H. Mahdy, Andre Franke",
+      "summary": "Certain human leukocyte antigen (HLA) alleles occur more often in people with immune-mediated inflammatory diseases (IMIDs) than in unaffected individuals, making HLA one of the strongest inherited contributors to IMID risk. Yet how these alleles promote disease remains unclear. We argue that HLA risk has often been…",
+      "date": "2026-09-07T00:00:00Z",
+      "date_display": "7 Sep 2026"
+    },
+    {
+      "id": "1c6f18e844",
+      "title": "Cancer-associated synonymous mutations target mRNA structures and protein activity",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00190-1?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Robin Fahraeus",
+      "summary": "The role of adaptive mRNA structures in regulating gene expression in mammalian cells remains poorly understood. Synonymous mutations have been linked to a range of diseases, including cancer, yet their impact on cell biology remains largely unexplored. This opinion focuses on how cancer-associated synonymous…",
+      "date": "2026-09-07T00:00:00Z",
+      "date_display": "7 Sep 2026"
+    },
+    {
+      "id": "a06cc1cf39",
+      "title": "Exploiting DNA damage tolerance for precision oncology",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00188-3?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Audesh Bhat, Ganesh P. Lahane, Raj K. Pandita, Albino Bacolla, Bettina Hoden, Kenneth S. Ramos, Sunil Krishnan, Partha S. Sarkar, Arti Dhar, John A. Tainer, Tej K. Pandita",
+      "summary": "Unresolved DNA lesions trigger replication stress, forcing cancer cells to hijack DNA damage tolerance (DDT) networks, specifically translesion synthesis (TLS) and template switching, to sustain replication. While DDT prevents lethal fork collapse, error-prone TLS drives mutagenesis, tumor evolution, chemoresistance…",
+      "date": "2026-09-04T00:00:00Z",
+      "date_display": "4 Sep 2026"
+    },
+    {
+      "id": "f945138089",
+      "title": "ER-associated sorting links proteostasis to photosynthesis",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00167-4?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Elin Zatterman, Flavie Soubigou, Adrien Rousseau",
+      "summary": "Proteotoxic stress challenges multiple organelles, but how plants coordinate proteasome capacity with organellar function remains unclear. Langin et al. reveal that endoplasmic reticulum (ER)-associated sorting of NAC53/78 toggles these transcription factors between ER-associated degradation and nuclear activation…",
+      "date": "2026-09-04T00:00:00Z",
+      "date_display": "4 Sep 2026"
+    },
+    {
+      "id": "b75b044940",
+      "title": "RBM15 in leukemogenesis: an emerging regulator at the interface of RNA biology and hematopoiesis",
+      "link": "https://www.cell.com/trends/cancer/fulltext/S2405-8033(26)00186-X?rss=yes",
+      "journal": "Trends in Cancer",
+      "category": "Review Article",
+      "authors": "Jether Amos Espinosa, Madeline Y. Mayday, Abigail R. Robb, Gina Lee, Diane S. Krause",
+      "summary": "RNA-binding motif protein 15 (RBM15) is a key regulator of hematopoiesis and leukemogenesis, linking RNA metabolism, epitranscriptomic regulation, and lineage specification. Identified through the RBM15::MKL1 fusion in acute megakaryoblastic leukemia (AMKL), RBM15 functions within the N6-methyladenosine (m6A) writer…",
+      "date": "2026-09-01T00:00:00Z",
+      "date_display": "1 Sep 2026"
+    },
+    {
+      "id": "b77224fad9",
+      "title": "Micrometastasis as a distinct immunobiological state and therapeutic target",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00189-4?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Silvia Avalle, Toni Celià-Terrassa",
+      "summary": "Metastasis is an inefficient cellular process in which most disseminated tumor cells fail to form secondary lesions in distant tissues due to hostile conditions, such as protective immune surveillance. The few cells that survive these threats can seed subclinical metastatic lesions, known as micrometastases, which are…",
+      "date": "2026-08-28T00:00:00Z",
+      "date_display": "28 Aug 2026"
+    },
+    {
+      "id": "63e9e552b9",
+      "title": "Vitamins tune cell death thresholds",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00158-3?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Rui Kang, Guido Kroemer, Daolin Tang",
+      "summary": "Vitamins are essential micronutrients traditionally viewed as passive cofactors that sustain cellular homeostasis. Emerging evidence challenges this notion, identifying vitamins as active regulators of cell fate that tune the threshold for regulated cell death. Through coordinated control of redox balance, metabolic…",
+      "date": "2026-08-21T00:00:00Z",
+      "date_display": "21 Aug 2026"
+    },
+    {
+      "id": "bb389dd2ef",
+      "title": "Antigen presentation at the blood–brain barrier amplifies neuroinflammation",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00185-7?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Sidar Aydin, Javier Pareja, Roland Liblau, Britta Engelhardt",
+      "summary": "Immune surveillance of the central nervous system (CNS) is regulated by the brain barriers. Antigen presentation at the blood–brain barrier (BBB) has been proposed to promote antigen-specific T-cell entry into the CNS, largely based on in vitro studies. Recent in vivo and transcriptomic studies call for a reassessment…",
+      "date": "2026-08-06T00:00:00Z",
+      "date_display": "6 Aug 2026"
+    },
+    {
+      "id": "fb3bc6ec96",
+      "title": "Emergency granulopoiesis and innate immune memory in inflammatory bowel disease",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00183-3?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Sílvia Pires, Randy S. Longman",
+      "summary": "Emerging evidence now points to innate tissue immunity as a critical orchestrator of both local tissue adaptation and long-range hematopoietic reprogramming, including the amplification of emergency granulopoiesis through bone marrow progenitor remodeling. These findings position the intestine as an instructive niche…",
+      "date": "2026-08-04T00:00:00Z",
+      "date_display": "4 Aug 2026"
+    },
+    {
+      "id": "f8175cbbd3",
+      "title": "Microtubule function in pluripotent mouse embryonic stem cells",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00136-4?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Lieke Stockmann, Sreya Basu, Niels Galjart",
+      "summary": "Cultured mouse embryonic stem cells can be maintained in a naïve pluripotent state, meaning the cells can give rise to all lineages of the embryo proper while self-renewing through rapid proliferation. This review summarizes recent advances in our understanding of the role of the microtubule (MT) cytoskeleton in…",
+      "date": "2026-08-04T00:00:00Z",
+      "date_display": "4 Aug 2026"
+    },
+    {
+      "id": "db93da4400",
+      "title": "Targeting the fate of exhausted CD8+ T cells",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00181-X?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Daniel T. Utzschneider, Stephen J. Turner",
+      "summary": "CD8+ T cell exhaustion is increasingly recognized as a regulated adaptation to chronic antigenic stimulation rather than a simple immune failure. Indeed, recent studies reveal that exhaustion is imprinted early after T cell activation, integrating transcriptional and epigenetic cues to balance effector function with…",
+      "date": "2026-07-31T00:00:00Z",
+      "date_display": "31 Jul 2026"
+    },
+    {
+      "id": "7d0b0d4a59",
+      "title": "Mitochondrial Ca2+ signaling: A metabolic rheostat defining tumor and immune cell fate",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00137-7?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Amélie E. Bura, Andrea Rolong, Christophe Paget, Maxime Guéguinou",
+      "summary": "Mitochondrial calcium (mtCa2+) has long been framed as a bioenergetic regulator, yet evidence redefines it as a relevant immunometabolic switch. Within the tumor microenvironment, the mitochondrial calcium uniporter (MCU) complex and the NCLX–TMEM65 efflux axis maintain a ‘Goldilocks zone’ of Ca2+ homeostasis. This…",
+      "date": "2026-06-25T00:00:00Z",
+      "date_display": "25 Jun 2026"
+    },
+    {
+      "id": "8aff79ec0d",
+      "title": "Promoting intestinal regeneration without tumor risk in immune-mediated inflammatory diseases",
+      "link": "https://www.cell.com/trends/immunology/fulltext/S1471-4906(26)00129-8?rss=yes",
+      "journal": "Trends in Immunology",
+      "category": "Review Article",
+      "authors": "Angélica Díaz-Basabe, Ning He, Eduardo J. Villablanca",
+      "summary": "Immune-mediated inflammatory disorders, such as inflammatory bowel diseases, are characterized by chronic inflammation and damage to the intestinal barrier. Several of the current therapeutic strategies for inflammatory diseases attempt to decrease inflammation but cause side effects in a significant fraction of…",
+      "date": "2026-06-09T00:00:00Z",
+      "date_display": "9 Jun 2026"
+    },
+    {
+      "id": "fa8703250d",
+      "title": "A 2026 perspective on neural stem cells and glial plasticity",
+      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00083-8?rss=yes",
+      "journal": "Trends in Cell Biology",
+      "category": "Review Article",
+      "authors": "Francesca Puletti, Carla Lloret-Fernández, Anne Lorenz, Chenyun Cao, Richard J. Poole, Roberta Azzarelli",
+      "summary": "Neural stem cells (NSCs) span a continuum of cellular states that share fundamental properties with their differentiated glial progeny. Recent single-cell studies have refined our understanding of the diversity within both NSC and glial populations, revealing a highly dynamic and interconnected landscape of cell…",
+      "date": "2026-06-04T00:00:00Z",
+      "date_display": "4 Jun 2026"
     }
   ]
 }
