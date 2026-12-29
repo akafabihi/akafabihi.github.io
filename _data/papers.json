@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-28T14:59:32Z",
+  "updated": "2026-12-29T14:07:54Z",
   "papers": [
+    {
+      "id": "c38c3b8c2f",
+      "title": "Epigenetic Age and Clinical Efficacy of Atezolizumab Checkpoint Inhibitor Treatment in Metastatic Non–Small Cell Lung Cancer and Urothelial Bladder Cancer",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2991/790672/Epigenetic-Age-and-Clinical-Efficacy-of",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Vylyny Chat, Cameron Adams, Aurelie Felez, Marie Waldvogel, Nicole Bienz, Victor Alejandro Iglesias, Minu K. Srivastava, Barzin Y. Nabet, Sanjeev Mariathasan, Stephen Leslie…",
+      "summary": "Abstract Biological aging involves a systemic immune remodeling and is not perfectly captured by chronologic age. This alteration may modulate the efficacy of immune checkpoint inhibition (ICI) treatments. We assessed the impact of epigenetic age (eAge)—a molecular biomarker of biological aging—on ICI treatment…",
+      "date": "2026-12-28T00:00:00Z",
+      "date_display": "28 Dec 2026"
+    },
     {
       "id": "47782d3150",
       "title": "Hormone Signaling Regulates Immune Tolerance and Metastatic Progression in Colorectal Cancer Ovarian Metastases",
@@ -1309,17 +1320,6 @@
       "summary": "Immune-mediated inflammatory disorders, such as inflammatory bowel diseases, are characterized by chronic inflammation and damage to the intestinal barrier. Several of the current therapeutic strategies for inflammatory diseases attempt to decrease inflammation but cause side effects in a significant fraction of…",
       "date": "2026-06-09T00:00:00Z",
       "date_display": "9 Jun 2026"
-    },
-    {
-      "id": "fa8703250d",
-      "title": "A 2026 perspective on neural stem cells and glial plasticity",
-      "link": "https://www.cell.com/trends/cell-biology/fulltext/S0962-8924(26)00083-8?rss=yes",
-      "journal": "Trends in Cell Biology",
-      "category": "Review Article",
-      "authors": "Francesca Puletti, Carla Lloret-Fernández, Anne Lorenz, Chenyun Cao, Richard J. Poole, Roberta Azzarelli",
-      "summary": "Neural stem cells (NSCs) span a continuum of cellular states that share fundamental properties with their differentiated glial progeny. Recent single-cell studies have refined our understanding of the diversity within both NSC and glial populations, revealing a highly dynamic and interconnected landscape of cell…",
-      "date": "2026-06-04T00:00:00Z",
-      "date_display": "4 Jun 2026"
     }
   ]
 }
