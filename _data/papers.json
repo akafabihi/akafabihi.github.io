@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T13:18:23Z",
+  "updated": "2026-12-31T13:37:00Z",
   "papers": [
+    {
+      "id": "24203ad21e",
+      "title": "A Phase I Trial of Pembrolizumab plus Ziv-Aflibercept in Patients with Advanced Solid Tumors: Results of the Sarcoma Expansion Cohort",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/3012/790747/A-Phase-I-Trial-of-Pembrolizumab-plus-Ziv",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Arjun Mittra, Geraldine O’Sullivan Coyne, Anita Giobbie-Hurder, Jennifer Zlott, Albiruni Razak, Andrew S. Brohl, Daniel J. Renouf, Katherine V. Ferry-Galow, Kristin K. Fino…",
+      "summary": "Abstract Purpose: Growing knowledge about the benefits and interplay of antiangiogenic agents and immunotherapy in the treatment of sarcomas prompted us to conduct a phase I trial of pembrolizumab in combination with ziv-aflibercept that included a cohort of patients with soft-tissue and bone sarcomas. Patients and…",
+      "date": "2026-12-30T00:00:00Z",
+      "date_display": "30 Dec 2026"
+    },
     {
       "id": "d6a5c4a1a7",
       "title": "Age-Related Dermal Microenvironment Promotes Skin Squamous Cell Cancer Initiation and Progression",
@@ -911,17 +922,6 @@
       "category": "Original Article",
       "authors": "Guanlin Wang, Tong-Jin Zhao, Peng Li",
       "summary": "Wang et al. propose “digital metabolism,” a six-layer framework that combines mechanistic knowledge with artificial intelligence to connect metabolism from molecules to whole-body physiology. They outline how this approach could advance the understanding of metabolic disease and guide the development of personalized…",
-      "date": "2026-12-01T00:00:00Z",
-      "date_display": "1 Dec 2026"
-    },
-    {
-      "id": "149d6100a8",
-      "title": "TRPM4 Promotes ErSO-Mediated Oncosis-like Cell Death in Prostate Cancer Cells",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2776/790283/TRPM4-Promotes-ErSO-Mediated-Oncosis-like-Cell",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Yuka Hoshi-Kadonosawa, Daiki Taniyama, William C. Reinhold, Naoko Takebe, Yves Pommier",
-      "summary": "Abstract Advanced and treatment-refractory prostate cancer remains a major clinical challenge and requires new therapeutic strategies. The calcium-activated monovalent cation channel transient receptor potential melastatin-4 (TRPM4) regulates cell volume and has been implicated in cancer progression. TRPM4 was…",
       "date": "2026-12-01T00:00:00Z",
       "date_display": "1 Dec 2026"
     },
