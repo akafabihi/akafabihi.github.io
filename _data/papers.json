@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T13:37:00Z",
+  "updated": "2027-01-01T14:04:41Z",
   "papers": [
+    {
+      "id": "961586a9a9",
+      "title": "Beyond Persistent Poverty: A Population-Based Study of Social Vulnerability and Gastrointestinal Cancer Survival",
+      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/3022/790975/Beyond-Persistent-Poverty-A-Population-Based-Study",
+      "journal": "Cancer Research",
+      "category": "Original Article",
+      "authors": "Mackenzie E. Fowler, B. Grey Vandeberg, Hayden D. Reeves, Elizabeth Baker, Gabriela R. Oates, Lucia D. Juarez, Grant R. Williams, R. Blake Buchalter, Kelley Pettee Gabriel",
+      "summary": "Abstract Persistent poverty (PP) areas face higher mortality from gastrointestinal (GI) cancers than non-PP areas. No studies examine the mechanism underlying this disparity. We evaluate how social, environmental, rurality, and cancer care access affect the association between PP and GI cancer survival. Data included…",
+      "date": "2026-12-31T00:00:00Z",
+      "date_display": "31 Dec 2026"
+    },
     {
       "id": "24203ad21e",
       "title": "A Phase I Trial of Pembrolizumab plus Ziv-Aflibercept in Patients with Advanced Solid Tumors: Results of the Sarcoma Expansion Cohort",
@@ -781,17 +792,6 @@
       "summary": "Abstract Tertiary lymphoid structures (TLS) are generally associated with favorable outcomes in treatment-naïve pancreatic cancer, but their relevance in advanced disease remains unclear. In this study, we investigated TLS prevalence and histologic features in advanced pancreatic/periampullary cancer in a research…",
       "date": "2026-12-03T00:00:00Z",
       "date_display": "3 Dec 2026"
-    },
-    {
-      "id": "f86d1c37f4",
-      "title": "Cardiopulmonary Fitness and Neurocognitive Function in Long-term Childhood Hodgkin Lymphoma Survivors",
-      "link": "https://aacrjournals.org/cancerrescommun/article/6/12/2788/790297/Cardiopulmonary-Fitness-and-Neurocognitive",
-      "journal": "Cancer Research",
-      "category": "Original Article",
-      "authors": "Matthew Wogksch, Daniel A. Mulrooney, Kirsten K. Ness, Melissa M. Hudson, Tara Henderson, Noah D. Sabin, Marwan Al Sharman, Zachary T. Wooten, Kevin R. Krull, Nicholas S. Phillips",
-      "summary": "Abstract Survivors of childhood Hodgkin lymphoma are at risk of cardiopulmonary morbidity, which can affect physical fitness and neurocognitive outcomes. This cross-sectional analysis examined whether poor cardiopulmonary fitness is associated with neurocognitive impairment. Aerobic fitness tests [metabolic…",
-      "date": "2026-12-02T00:00:00Z",
-      "date_display": "2 Dec 2026"
     },
     {
       "id": "00708d8fb0",
